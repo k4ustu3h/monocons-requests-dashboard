@@ -5,11 +5,6 @@
   "total_batches": 7,
   "links": [
     {
-      "id": "tz.co.wadau.nyimbozakristo/tz.co.wadau.nyimbozakristo.SplashScreenActivity",
-      "existing_drawable": "apple_music",
-      "name": "Nyimbo za Kristo"
-    },
-    {
       "id": "com.mp3player.musicplayer.offlinemusicplayer.mp3music/com.mp3player.musicplayer.offlinemusicplayer.mp3music.newUI.presentation.activities.EntranceActivity",
       "existing_drawable": "apple_music",
       "name": "Offline Music Player",
@@ -54,11 +49,6 @@
       "id": "com.bintianqi.owndroid/com.bintianqi.owndroid.AliasActivity",
       "existing_drawable": "netguard",
       "name": "OwnDroid"
-    },
-    {
-      "id": "com.anthonyla.paperize/com.anthonyla.paperize.feature.wallpaper.presentation.MainActivity",
-      "existing_drawable": "paperize",
-      "name": "Paperize"
     },
     {
       "id": "com.xsdev.pdfreader.pdfeditor.pdf.document/com.rpdev.docreadermainV2.SplashActivity",
@@ -311,6 +301,20 @@
       "name": "Slow Motion Frame Video Player",
       "installs": "1,000,000+",
       "drawable": "slow_motion_frame_video_player"
+    },
+    {
+      "id": "kr.sira.calculator/kr.sira.calculator.SplashActivity",
+      "existing_drawable": "generic_calculator_plus_minus_multi_equal",
+      "name": "Smart Calculator by Smart Tools",
+      "installs": "5,000+",
+      "drawable": "smart_calculator_by_smart_tools"
+    },
+    {
+      "id": "com.peoplefun.wordsolitaire/com.unity3d.player.UnityPlayerActivity",
+      "existing_drawable": "generic_solitaire",
+      "name": "Solitaire",
+      "installs": "1,000,000+",
+      "drawable": "solitaire"
     }
   ]
 }

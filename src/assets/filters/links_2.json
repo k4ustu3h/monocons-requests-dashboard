@@ -5,11 +5,6 @@
   "total_batches": 7,
   "links": [
     {
-      "id": "com.huaqin.FM/com.huaqin.FM.FM",
-      "existing_drawable": "generic_fm_radio",
-      "name": "Asus FM Radio"
-    },
-    {
       "id": "com.musicplayer.playermusic/com.musicplayer.playermusic.activities.AudifyStartActivity",
       "existing_drawable": "just_player",
       "name": "Audify Player",
@@ -323,6 +318,11 @@
       "name": "FlexCalc",
       "installs": "1,000,000+",
       "drawable": "flexcalc"
+    },
+    {
+      "id": "com.freemusic.offline.bus/com.project.gugu.music.ui.activity.SplashActivity",
+      "existing_drawable": "apple_music",
+      "name": "Free Music"
     }
   ]
 }

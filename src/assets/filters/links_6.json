@@ -5,20 +5,6 @@
   "total_batches": 7,
   "links": [
     {
-      "id": "kr.sira.calculator/kr.sira.calculator.SplashActivity",
-      "existing_drawable": "generic_calculator_plus_minus_multi_equal",
-      "name": "Smart Calculator by Smart Tools",
-      "installs": "5,000+",
-      "drawable": "smart_calculator_by_smart_tools"
-    },
-    {
-      "id": "com.peoplefun.wordsolitaire/com.unity3d.player.UnityPlayerActivity",
-      "existing_drawable": "generic_solitaire",
-      "name": "Solitaire",
-      "installs": "1,000,000+",
-      "drawable": "solitaire"
-    },
-    {
       "id": "com.solo.link.music.player.pro/com.jober.music.player.ui.activity.SplashActivity",
       "existing_drawable": "apple_music",
       "name": "SoloPro",
@@ -113,13 +99,6 @@
       "drawable": "the_reverse_audio"
     },
     {
-      "id": "com.thegosa.miuithemes/com.thegosa.miuithemes.NewDesign",
-      "existing_drawable": "themes_by_vivo",
-      "name": "Themes",
-      "installs": "50,000,000+",
-      "drawable": "themes"
-    },
-    {
       "id": "com.transsion.theme/com.transsion.theme.XThemeMain",
       "existing_drawable": "themes",
       "name": "Themes"
@@ -137,13 +116,6 @@
       "name": "Trans Voice",
       "installs": "10,000+",
       "drawable": "trans_voice"
-    },
-    {
-      "id": "com.truecaller/com.truecaller.ui.TrueCallerUI",
-      "existing_drawable": "generic_dialer",
-      "name": "Truecaller",
-      "installs": "1,000,000,000+",
-      "drawable": "truecaller"
     },
     {
       "id": "com.hk.s.all.video.player/com.hk.s.all.video.player.HlsPlay",
@@ -251,11 +223,6 @@
       "name": "vivo Notes"
     },
     {
-      "id": "eu.reply.cordless.uk/com.vodafone.gh.app.ui.StartAppActivity",
-      "existing_drawable": "vodafone_station",
-      "name": "Vodafone Station"
-    },
-    {
       "id": "com.raytechnoto.glab.voicerecorder/com.google.android.archive.ReactivateActivity",
       "existing_drawable": "generic_microphone",
       "name": "Voice Recorder",
@@ -325,6 +292,31 @@
       "name": "XposedSmsCode",
       "installs": "1,000+",
       "drawable": "xposedsmscode"
+    },
+    {
+      "id": "de.yaacc/de.yaacc.browser.TabBrowserActivity",
+      "existing_drawable": "generic_player",
+      "name": "YAACC"
+    },
+    {
+      "id": "anddea.yrf.tube.music/com.google.android.apps.youtube.music.activities.MusicActivity",
+      "existing_drawable": "generic_player",
+      "name": "YouTube Music"
+    },
+    {
+      "id": "app.morphe.android.apps.youtube.music/app.morphe.android.apps.youtube.music.morphe_custom_1",
+      "existing_drawable": "generic_player",
+      "name": "YouTube Music"
+    },
+    {
+      "id": "com.morphe.youtube.music/com.morphe.youtube.music.morphe_original_1",
+      "existing_drawable": "generic_player",
+      "name": "YouTube Music"
+    },
+    {
+      "id": "ytm.morphe.noname.exe/ytm.morphe.noname.exe.morphe_original_1",
+      "existing_drawable": "generic_player",
+      "name": "YouTube Music"
     }
   ]
 }
