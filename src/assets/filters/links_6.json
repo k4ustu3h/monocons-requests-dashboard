@@ -5,6 +5,34 @@
   "total_batches": 7,
   "links": [
     {
+      "id": "com.illusions.skyworthuniversalremotecontrol/com.illusions.skyworthuniversalremotecontrol.remotecontrol.SplashActivity",
+      "existing_drawable": "generic_power",
+      "name": "Skyworth TV Remote",
+      "installs": "500,000+",
+      "drawable": "skyworth_tv_remote"
+    },
+    {
+      "id": "com.proframeapps.videoframeplayer/com.proframeapps.videoframeplayer.ui.MainActivity",
+      "existing_drawable": "just_player",
+      "name": "Slow Motion Frame Video Player",
+      "installs": "1,000,000+",
+      "drawable": "slow_motion_frame_video_player"
+    },
+    {
+      "id": "kr.sira.calculator/kr.sira.calculator.SplashActivity",
+      "existing_drawable": "generic_calculator_plus_minus_multi_equal",
+      "name": "Smart Calculator by Smart Tools",
+      "installs": "5,000+",
+      "drawable": "smart_calculator_by_smart_tools"
+    },
+    {
+      "id": "com.peoplefun.wordsolitaire/com.unity3d.player.UnityPlayerActivity",
+      "existing_drawable": "generic_solitaire",
+      "name": "Solitaire",
+      "installs": "1,000,000+",
+      "drawable": "solitaire"
+    },
+    {
       "id": "com.solo.link.music.player.pro/com.jober.music.player.ui.activity.SplashActivity",
       "existing_drawable": "apple_music",
       "name": "SoloPro",
@@ -297,26 +325,6 @@
       "id": "de.yaacc/de.yaacc.browser.TabBrowserActivity",
       "existing_drawable": "generic_player",
       "name": "YAACC"
-    },
-    {
-      "id": "anddea.yrf.tube.music/com.google.android.apps.youtube.music.activities.MusicActivity",
-      "existing_drawable": "generic_player",
-      "name": "YouTube Music"
-    },
-    {
-      "id": "app.morphe.android.apps.youtube.music/app.morphe.android.apps.youtube.music.morphe_custom_1",
-      "existing_drawable": "generic_player",
-      "name": "YouTube Music"
-    },
-    {
-      "id": "com.morphe.youtube.music/com.morphe.youtube.music.morphe_original_1",
-      "existing_drawable": "generic_player",
-      "name": "YouTube Music"
-    },
-    {
-      "id": "ytm.morphe.noname.exe/ytm.morphe.noname.exe.morphe_original_1",
-      "existing_drawable": "generic_player",
-      "name": "YouTube Music"
     }
   ]
 }

@@ -286,6 +286,24 @@
       "drawable": "fpt_play"
     },
     {
+      "id": "com.kwai.kuaishou.video.live/com.yxcorp.gifshow.homepage.HomeActivity",
+      "existing_drawable": "kwai",
+      "name": "Kwai",
+      "components": [
+        "com.kwai.kuaishou.video.live/com.yxcorp.gifshow.homepage.HomeActivity",
+        "com.kwai.kuaishou.video.live/com.yxcorp.gifshow.tiny.TinyLaunchActivity"
+      ]
+    },
+    {
+      "id": "com.smile.gifmaker/com.yxcorp.gifshow.MainActivity",
+      "existing_drawable": "kwai",
+      "name": "Kwai",
+      "components": [
+        "com.smile.gifmaker/com.yxcorp.gifshow.HomeActivity",
+        "com.smile.gifmaker/com.yxcorp.gifshow.MainActivity"
+      ]
+    },
+    {
       "id": "in.co.metro.customerappmetro/in.co.metro.customerappmetro.DefaultIcon",
       "existing_drawable": "metro",
       "name": "Metro",
@@ -496,18 +514,6 @@
       "name": "AppLock VIP",
       "installs": "1,000,000+",
       "drawable": "applock_vip"
-    },
-    {
-      "id": "com.tomclaw.appsend_rb/com.tomclaw.appsend_rb.screen.apps.AppsActivity",
-      "existing_drawable": "appsend",
-      "name": "AppSend",
-      "installs": "10,000+",
-      "drawable": "appsend"
-    },
-    {
-      "id": "com.huaqin.FM/com.huaqin.FM.FM",
-      "existing_drawable": "generic_fm_radio",
-      "name": "Asus FM Radio"
     }
   ]
 }

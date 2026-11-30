@@ -5,6 +5,30 @@
   "total_batches": 7,
   "links": [
     {
+      "id": "foundation.e.message/com.moez.QKSMS.feature.main.MainActivity",
+      "existing_drawable": "messages",
+      "name": "Messages"
+    },
+    {
+      "id": "net.bitplane.android.microphone/net.bitplane.android.microphone.MicrophoneActivity",
+      "existing_drawable": "generic_microphone",
+      "name": "Microphone"
+    },
+    {
+      "id": "com.microsoft.emmx.dev/com.google.android.apps.chrome.Main",
+      "existing_drawable": "microsoft_edge",
+      "name": "Microsoft Edge Dev",
+      "installs": "500,000+",
+      "drawable": "microsoft_edge_dev"
+    },
+    {
+      "id": "umito.android.minipiano/umito.android.shared.minipiano.splashscreen.SplashScreenActivity",
+      "existing_drawable": "generic_piano",
+      "name": "Mini Piano",
+      "installs": "10,000,000+",
+      "drawable": "mini_piano"
+    },
+    {
       "id": "bored.codebyk.mintcalc/bored.codebyk.mintcalc.MainActivity",
       "existing_drawable": "zcalc",
       "name": "Mint Calculator"
@@ -289,30 +313,6 @@
       "name": "Notepad",
       "installs": "10,000,000+",
       "drawable": "notepad"
-    },
-    {
-      "id": "com.applus.notepad.note/com.applus.notepad.Splash",
-      "existing_drawable": "samsung_notes",
-      "name": "Notes",
-      "installs": "5,000,000+",
-      "drawable": "notes"
-    },
-    {
-      "id": "com.rkkvishva.nothing_dialer/com.rkkvishva.nothing_dialer.LauncherAliasRed",
-      "existing_drawable": "generic_dialer",
-      "name": "Nothing Dialer",
-      "installs": "10,000+",
-      "drawable": "nothing_dialer"
-    },
-    {
-      "id": "cn.nubia.myfile/zte.com.cn.filer.FileMgrActivity",
-      "existing_drawable": "generic_files",
-      "name": "Nubia File Manager"
-    },
-    {
-      "id": "tz.co.wadau.nyimbozakristo/tz.co.wadau.nyimbozakristo.SplashScreenActivity",
-      "existing_drawable": "apple_music",
-      "name": "Nyimbo za Kristo"
     }
   ]
 }
