@@ -2273,6 +2273,7 @@
     "io.github.dorumrr.de1984/io.github.dorumrr.de1984.ui.MainActivity",
     "com.wageworks.ezreceipts/com.wageworks.ezreceipts.a_framework.ui.LoginHostActivity",
     "org.msufcu.mobile/org.msufcu.mobile.activities.SplashActivity",
+    "org.scrib.transcriber/org.scrib.transcriber.MainActivity",
     "com.sega.persona5.the.phantomx.en/com.unity3d.player.P5XUnityPlayerActivity",
     "com.att.mobile.android.vvm/com.att.mobile.android.vvm.screen.WelcomeActivity",
     "com.koa.mobileapp/com.example.koa_mobile_application_v4.MainActivity",
@@ -2281,6 +2282,7 @@
     "com.scannerradio/com.scannerradio.ui.main.MainActivity",
     "com.termux.x11/com.termux.x11.MainActivity",
     "org.hlwd.bible/org.hlwd.bible.MainActivity",
+    "app.getknit.knit/app.getknit.knit.MainActivity",
     "helium314.localbackend/org.fitchfamily.android.dejavu.SettingsActivity",
     "uk.noammm.aamods/uk.noammm.aamods.SettingsActivity",
     "com.unicalculator.app/com.unicalculator.app.MainActivity",
@@ -2312,7 +2314,10 @@
     "top.nkbe.npatch/top.nkbe.npatch.ui.activity.MainActivity",
     "com.pennymac.app/com.pennymac.mobilepaydev.MainActivity",
     "com.endroid.latch/com.endroid.latch.MainActivity",
+    "com.vayunmathur.health/com.vayunmathur.health.MainActivity",
+    "org.birthdayadapter/fr.heinisch.birthdayadapter.ui.BaseActivity",
     "com.github.mistermo_vibecode.voiceplus/voice.app.features.MainActivity",
+    "org.woheller69.ttsengine/com.k2fsa.sherpa.onnx.tts.engine.MainActivity",
     "com.brother.ptouch.colorlabeleditor2/com.brother.ptouch.colorlabeleditor2.module.splash.SplashActivity",
     "com.cat.hole.puzzle.aos/co.ab180.airbridge.unity.AirbridgeActivity",
     "com.tollway/com.tollway.MainActivity",
@@ -2326,7 +2331,9 @@
     "com.drdisagree.iconify/com.drdisagree.iconify.app.MainActivity",
     "com.github.nicorac.bcrgui/com.github.nicorac.bcrgui.MainActivity",
     "com.nianticlabs.pikmin/com.nianticproject.ichigo.IchigoUnityPlayerActivity",
+    "com.orgzlyrevived/com.orgzly.android.ui.LauncherActivity",
     "com.trustdevice.android.demo/cn.tongdun.android.activitys.SplashActivity",
+    "com.iyps/com.iyps.activities.MainActivity",
     "com.fca.myconnect.ram.nafta/com.fcagroup.global.myuconnect.activity.SplashActivity",
     "org.pbskids.video/org.pbskids.video.ui.root.MainActivity"
   ],
@@ -2351,6 +2358,7 @@
     "com.hihonor.android.totemweather/com.hihonor.android.totemweather.WeatherHome",
     "com.omobio.etisalatone/com.omobio.etisalatone.MainActivity",
     "com.hihonor.filemanager/com.hihonor.filemanager.common.view.activity.SplashActivity",
+    "com.inspiredandroid.braincup/com.inspiredandroid.braincup.MainActivity",
     "com.sl.koko.bnpl/com.sl.koko.bnpl.activity.MainActivity",
     "net.combank.passbook/net.combank.passbook.ui.launcher.LauncherActivity",
     "com.hihonor.android.remotecontroller/com.hihonor.android.remotecontroller.app.RemoteControllerActivity",
@@ -2358,6 +2366,7 @@
     "com.hihonor.magichome/com.hihonor.magichome.oversea.app.WelcomeActivity",
     "com.hihonor.health/com.hihonor.health.splash.SplashActivity",
     "com.hnb.digital.payApp/com.hnb.digital.payApp.Splash",
+    "com.prayer_times/com.prayer_times.MainActivity",
     "com.hnb.DigitalApp/com.hnb.DigitalApp.Splash",
     "com.hihonor.magicvoice/com.hihonor.magicvoice.aipanel.ui.activity.AiPanelWelcomeActivity",
     "co.app.id_mgTSMMMKrj/co.app.id_mgTSMMMKrj.MainActivity",
@@ -2425,7 +2434,8 @@
     "com.google.android.cellbroadcastreceiver/com.android.cellbroadcastreceiver.CellBroadcastListLauncherActivity"
   ],
   "scr-201": [
-    "org.astermail.android/org.astermail.android.MainActivity"
+    "org.astermail.android/org.astermail.android.MainActivity",
+    "com.anisync.android/com.anisync.android.LauncherIconInk"
   ],
   "scr-202": [
     "com.moffatman.chan/com.moffatman.chan.MainActivity",
@@ -2480,6 +2490,7 @@
     "com.samsung.android.displayassistant/com.samsung.android.displayassistant.presentation.ui.main.DisplayAssistantMainActivity",
     "vladyslavpohrebniakov.uninstaller/vladyslavpohrebniakov.uninstaller.main.MainActivity",
     "com.agc.toolKit/com.agc.gcam_tools.MainActivity",
+    "com.enjoyingfoss.feeel/io.flutter.embedding.android.FlutterActivity",
     "com.mm.android.direct.g_CMOB_XU/com.mm.android.base.devicemain.SplashActivity",
     "com.ahmadrezagh671.nasamediaexplorer/com.ahmadrezagh671.nasamediaexplorer.MainActivity",
     "net.kollnig.missioncontrol.play/eu.faircode.netguard.ActivityMain",
@@ -2548,9 +2559,11 @@
     "com.lionscribe.hebdate/com.lionscribe.hebdate.MainAppLaunch"
   ],
   "scr-206": [
+    "eu.weblibre.gecko/eu.weblibre.gecko.MainActivity",
     "org.astermail.android/org.astermail.android.MainActivity",
     "com.etrisad.zenith/com.etrisad.zenith.MainActivity",
     "com.bilingify.readest/com.bilingify.readest.MainActivity",
+    "com.wasimaster.wmkeyboard/com.wasimaster.wmkeyboard.app.LauncherFullName",
     "in.visheshraghuvanshi.gitaverse/in.visheshraghuvanshi.gitaverse.MainActivity",
     "com.samsung.android.app.sketchbook/com.samsung.android.app.sketchbook.application.DrawingActivity",
     "com.streak.app/com.streak.app.MainActivityDefault"
@@ -2755,6 +2768,7 @@
     "com.smartpack.packagemanager/com.smartpack.packagemanager.activities.StartActivity",
     "com.sunilpaulmathew.snotz/com.sunilpaulmathew.snotz.activities.StartActivity",
     "com.paranoiaworks.unicus.android.sse/com.paranoiaworks.unicus.android.sse.LauncherActivity",
+    "it.belloworld.mercurygram/org.telegram.messenger.VintageIcon",
     "com.oranges.instadownload/com.vakarux.instadownload.MainActivity"
   ],
   "scr-228": [

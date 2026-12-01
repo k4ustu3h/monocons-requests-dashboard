@@ -5,6 +5,37 @@
   "total_batches": 7,
   "links": [
     {
+      "id": "com.atomczak.notepat/com.atomczak.notepat.MainActivity",
+      "existing_drawable": "samsung_notes",
+      "name": "Notepad",
+      "installs": "10,000,000+",
+      "drawable": "notepad"
+    },
+    {
+      "id": "com.applus.notepad.note/com.applus.notepad.Splash",
+      "existing_drawable": "samsung_notes",
+      "name": "Notes",
+      "installs": "5,000,000+",
+      "drawable": "notes"
+    },
+    {
+      "id": "com.rkkvishva.nothing_dialer/com.rkkvishva.nothing_dialer.LauncherAliasRed",
+      "existing_drawable": "generic_dialer",
+      "name": "Nothing Dialer",
+      "installs": "10,000+",
+      "drawable": "nothing_dialer"
+    },
+    {
+      "id": "cn.nubia.myfile/zte.com.cn.filer.FileMgrActivity",
+      "existing_drawable": "generic_files",
+      "name": "Nubia File Manager"
+    },
+    {
+      "id": "tz.co.wadau.nyimbozakristo/tz.co.wadau.nyimbozakristo.SplashScreenActivity",
+      "existing_drawable": "apple_music",
+      "name": "Nyimbo za Kristo"
+    },
+    {
       "id": "com.mp3player.musicplayer.offlinemusicplayer.mp3music/com.mp3player.musicplayer.offlinemusicplayer.mp3music.newUI.presentation.activities.EntranceActivity",
       "existing_drawable": "apple_music",
       "name": "Offline Music Player",
@@ -49,6 +80,20 @@
       "id": "com.bintianqi.owndroid/com.bintianqi.owndroid.AliasActivity",
       "existing_drawable": "netguard",
       "name": "OwnDroid"
+    },
+    {
+      "id": "ca.pcfinancial.bank/com.pcf.phoenix.deeplink.DeeplinkActivity",
+      "existing_drawable": "pc_optimum",
+      "name": "PC Financial",
+      "installs": "1,000,000+",
+      "drawable": "pc_financial"
+    },
+    {
+      "id": "com.loblaw.pchealth/com.loblaw.pchealth.main.MainActivity",
+      "existing_drawable": "pc_optimum",
+      "name": "PC Health",
+      "installs": "1,000,000+",
+      "drawable": "pc_health"
     },
     {
       "id": "com.xsdev.pdfreader.pdfeditor.pdf.document/com.rpdev.docreadermainV2.SplashActivity",
@@ -266,55 +311,6 @@
       "id": "com.lighttigerxiv.simple.mp/com.lighttigerxiv.simple.mp.compose.activities.main.MainActivity",
       "existing_drawable": "just_player",
       "name": "SimpleMP"
-    },
-    {
-      "id": "com.bskyb.skygo/com.bskyb.skygo.features.startup.StartupActivity",
-      "existing_drawable": "just_player",
-      "name": "Sky Go",
-      "installs": "10,000,000+",
-      "drawable": "sky_go"
-    },
-    {
-      "id": "de.sky.bw/com.bskyb.skygo.features.startup.StartupActivity",
-      "existing_drawable": "just_player",
-      "name": "Sky Go",
-      "installs": "5,000,000+",
-      "drawable": "sky_go"
-    },
-    {
-      "id": "it.sky.anywhere/com.bskyb.skygo.features.startup.StartupActivity",
-      "existing_drawable": "just_player",
-      "name": "Sky Go",
-      "installs": "5,000,000+",
-      "drawable": "sky_go"
-    },
-    {
-      "id": "com.illusions.skyworthuniversalremotecontrol/com.illusions.skyworthuniversalremotecontrol.remotecontrol.SplashActivity",
-      "existing_drawable": "generic_power",
-      "name": "Skyworth TV Remote",
-      "installs": "500,000+",
-      "drawable": "skyworth_tv_remote"
-    },
-    {
-      "id": "com.proframeapps.videoframeplayer/com.proframeapps.videoframeplayer.ui.MainActivity",
-      "existing_drawable": "just_player",
-      "name": "Slow Motion Frame Video Player",
-      "installs": "1,000,000+",
-      "drawable": "slow_motion_frame_video_player"
-    },
-    {
-      "id": "kr.sira.calculator/kr.sira.calculator.SplashActivity",
-      "existing_drawable": "generic_calculator_plus_minus_multi_equal",
-      "name": "Smart Calculator by Smart Tools",
-      "installs": "5,000+",
-      "drawable": "smart_calculator_by_smart_tools"
-    },
-    {
-      "id": "com.peoplefun.wordsolitaire/com.unity3d.player.UnityPlayerActivity",
-      "existing_drawable": "generic_solitaire",
-      "name": "Solitaire",
-      "installs": "1,000,000+",
-      "drawable": "solitaire"
     }
   ]
 }

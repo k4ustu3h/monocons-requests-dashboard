@@ -5,6 +5,57 @@
   "total_batches": 7,
   "links": [
     {
+      "id": "com.miui.weather2/com.miui.weather2.WeatherBaseScreen",
+      "existing_drawable": "weather",
+      "name": "Xiaomi Weather",
+      "installs": "1,000,000,000+",
+      "drawable": "xiaomi_weather"
+    },
+    {
+      "id": "com.github.tianma8023.xposed.smscode/com.github.tianma8023.xposed.smscode.HomeActivityAlias",
+      "existing_drawable": "sms_organizer",
+      "name": "XposedSmsCode",
+      "installs": "1,000+",
+      "drawable": "xposedsmscode"
+    },
+    {
+      "id": "de.yaacc/de.yaacc.browser.TabBrowserActivity",
+      "existing_drawable": "generic_player",
+      "name": "YAACC"
+    },
+    {
+      "id": "anddea.yrf.tube.music/com.google.android.apps.youtube.music.activities.MusicActivity",
+      "existing_drawable": "generic_player",
+      "name": "YouTube Music"
+    },
+    {
+      "id": "app.morphe.android.apps.youtube.music/app.morphe.android.apps.youtube.music.morphe_custom_1",
+      "existing_drawable": "generic_player",
+      "name": "YouTube Music"
+    },
+    {
+      "id": "com.morphe.youtube.music/com.morphe.youtube.music.morphe_original_1",
+      "existing_drawable": "generic_player",
+      "name": "YouTube Music"
+    },
+    {
+      "id": "ytm.morphe.noname.exe/ytm.morphe.noname.exe.morphe_original_1",
+      "existing_drawable": "generic_player",
+      "name": "YouTube Music"
+    },
+    {
+      "id": "com.zozoplayer/com.zozoplayer.ui.activities.MainActivity",
+      "existing_drawable": "generic_player",
+      "name": "ZoZo Player",
+      "installs": "1,000,000+",
+      "drawable": "zozo_player"
+    },
+    {
+      "id": "com.zte.videoplayer/com.zte.videoplayer.stock.VideoStockBrowserActivity",
+      "existing_drawable": "jiocinema",
+      "name": "ZTE Video Player"
+    },
+    {
       "id": "com.pervayapomosh/com.pervayapomosh.MainActivity",
       "existing_drawable": "generic_aid",
       "name": "\u041f\u0435\u0440\u0432\u0430\u044f \u041f\u043e\u043c\u043e\u0449\u044c ~~ First Aid",
