@@ -5,6 +5,27 @@
   "total_batches": 7,
   "links": [
     {
+      "id": "com.bskyb.skygo/com.bskyb.skygo.features.startup.StartupActivity",
+      "existing_drawable": "just_player",
+      "name": "Sky Go",
+      "installs": "10,000,000+",
+      "drawable": "sky_go"
+    },
+    {
+      "id": "de.sky.bw/com.bskyb.skygo.features.startup.StartupActivity",
+      "existing_drawable": "just_player",
+      "name": "Sky Go",
+      "installs": "5,000,000+",
+      "drawable": "sky_go"
+    },
+    {
+      "id": "it.sky.anywhere/com.bskyb.skygo.features.startup.StartupActivity",
+      "existing_drawable": "just_player",
+      "name": "Sky Go",
+      "installs": "5,000,000+",
+      "drawable": "sky_go"
+    },
+    {
       "id": "com.illusions.skyworthuniversalremotecontrol/com.illusions.skyworthuniversalremotecontrol.remotecontrol.SplashActivity",
       "existing_drawable": "generic_power",
       "name": "Skyworth TV Remote",
@@ -306,25 +327,6 @@
       "id": "me.teble.xposed.autodaily/me.teble.xposed.autodaily.activity.common.MainActivityAlias",
       "existing_drawable": "tasky",
       "name": "XAutoDaily"
-    },
-    {
-      "id": "com.miui.weather2/com.miui.weather2.WeatherBaseScreen",
-      "existing_drawable": "weather",
-      "name": "Xiaomi Weather",
-      "installs": "1,000,000,000+",
-      "drawable": "xiaomi_weather"
-    },
-    {
-      "id": "com.github.tianma8023.xposed.smscode/com.github.tianma8023.xposed.smscode.HomeActivityAlias",
-      "existing_drawable": "sms_organizer",
-      "name": "XposedSmsCode",
-      "installs": "1,000+",
-      "drawable": "xposedsmscode"
-    },
-    {
-      "id": "de.yaacc/de.yaacc.browser.TabBrowserActivity",
-      "existing_drawable": "generic_player",
-      "name": "YAACC"
     }
   ]
 }

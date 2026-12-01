@@ -21,17 +21,6 @@
       ]
     },
     {
-      "id": "com.pashapuma.pix.material.you.iconpack/com.pashapuma.pix.material.you.iconpack.MiniFolderLauncherIcon",
-      "existing_drawable": "pix_material_you_icon_pack",
-      "name": "\u200bFolder",
-      "components": [
-        "com.pashapuma.pix.material.you.iconpack/com.jojoy.delegate.JojoyInstallerActivity",
-        "com.pashapuma.pix.material.you.iconpack/com.pashapuma.pix.material.you.iconpack.MiniFolderLauncherIcon"
-      ],
-      "installs": "10,000+",
-      "drawable": "com_pashapuma_pix_material_you_iconpack"
-    },
-    {
       "id": "remix.myplayer/remix.myplayer.ui.activity.ComposeActivity",
       "existing_drawable": "music_player",
       "name": "APlayer",
@@ -39,21 +28,9 @@
       "drawable": "aplayer"
     },
     {
-      "id": "com.hihonor.calendar/com.android.calendar.AllInOneActivity",
-      "existing_drawable": "calendar",
-      "name": "Calendar"
-    },
-    {
       "id": "com.sh.smart.caller/com.android.dialer.ContactMainActivity",
       "existing_drawable": "generic_dialer",
       "name": "Contacts"
-    },
-    {
-      "id": "com.mauriciotogneri.fileexplorer/com.mauriciotogneri.fileexplorer.activities.MainActivity",
-      "existing_drawable": "generic_files",
-      "name": "File Explorer",
-      "installs": "1,000,000+",
-      "drawable": "file_explorer"
     },
     {
       "id": "com.files.shortcut/com.files.Archivos",

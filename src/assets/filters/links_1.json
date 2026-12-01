@@ -286,24 +286,6 @@
       "drawable": "fpt_play"
     },
     {
-      "id": "com.kwai.kuaishou.video.live/com.yxcorp.gifshow.homepage.HomeActivity",
-      "existing_drawable": "kwai",
-      "name": "Kwai",
-      "components": [
-        "com.kwai.kuaishou.video.live/com.yxcorp.gifshow.homepage.HomeActivity",
-        "com.kwai.kuaishou.video.live/com.yxcorp.gifshow.tiny.TinyLaunchActivity"
-      ]
-    },
-    {
-      "id": "com.smile.gifmaker/com.yxcorp.gifshow.MainActivity",
-      "existing_drawable": "kwai",
-      "name": "Kwai",
-      "components": [
-        "com.smile.gifmaker/com.yxcorp.gifshow.HomeActivity",
-        "com.smile.gifmaker/com.yxcorp.gifshow.MainActivity"
-      ]
-    },
-    {
       "id": "in.co.metro.customerappmetro/in.co.metro.customerappmetro.DefaultIcon",
       "existing_drawable": "metro",
       "name": "Metro",
@@ -313,6 +295,28 @@
       ],
       "installs": "1,000,000+",
       "drawable": "metro"
+    },
+    {
+      "id": "com.claro.miclaro/com.claro.app.view.SplashKTVC",
+      "existing_drawable": "mi_claro",
+      "name": "Mi Claro",
+      "components": [
+        "com.claro.miclaro/com.claro.app.view.SplashKTVC",
+        "com.claro.miclaro/com.claro.miclaro.view.SplashKTVC"
+      ],
+      "installs": "10,000,000+",
+      "drawable": "mi_claro"
+    },
+    {
+      "id": "com.claroecuador.miclaro/com.claro.app.view.SplashKTVC",
+      "existing_drawable": "mi_claro",
+      "name": "Mi Claro",
+      "components": [
+        "com.claroecuador.miclaro/com.claro.app.view.SplashKTVC",
+        "com.claroecuador.miclaro/com.claroecuador.miclaro.view.SplashKTVC"
+      ],
+      "installs": "10,000,000+",
+      "drawable": "mi_claro"
     },
     {
       "id": "com.microsoft.emmx.canary/com.microsoft.ruby.Main3",
