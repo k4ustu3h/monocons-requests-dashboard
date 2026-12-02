@@ -297,28 +297,6 @@
       "drawable": "metro"
     },
     {
-      "id": "com.claro.miclaro/com.claro.app.view.SplashKTVC",
-      "existing_drawable": "mi_claro",
-      "name": "Mi Claro",
-      "components": [
-        "com.claro.miclaro/com.claro.app.view.SplashKTVC",
-        "com.claro.miclaro/com.claro.miclaro.view.SplashKTVC"
-      ],
-      "installs": "10,000,000+",
-      "drawable": "mi_claro"
-    },
-    {
-      "id": "com.claroecuador.miclaro/com.claro.app.view.SplashKTVC",
-      "existing_drawable": "mi_claro",
-      "name": "Mi Claro",
-      "components": [
-        "com.claroecuador.miclaro/com.claro.app.view.SplashKTVC",
-        "com.claroecuador.miclaro/com.claroecuador.miclaro.view.SplashKTVC"
-      ],
-      "installs": "10,000,000+",
-      "drawable": "mi_claro"
-    },
-    {
       "id": "com.microsoft.emmx.canary/com.microsoft.ruby.Main3",
       "existing_drawable": "microsoft_edge",
       "name": "Microsoft Edge Canary",
@@ -475,13 +453,6 @@
       "drawable": "algar_telecom"
     },
     {
-      "id": "dev.goodwy.phone/dev.goodwy.phone.activities.SplashActivity.Original",
-      "existing_drawable": "generic_dialer",
-      "name": "Alight Phone",
-      "installs": "100,000+",
-      "drawable": "alight_phone"
-    },
-    {
       "id": "com.crazylabs.amaze.game/com.unity3d.player.UnityPlayerActivity",
       "existing_drawable": "amaze",
       "name": "AMAZE!",
@@ -518,6 +489,25 @@
       "name": "AppLock VIP",
       "installs": "1,000,000+",
       "drawable": "applock_vip"
+    },
+    {
+      "id": "com.tomclaw.appsend_rb/com.tomclaw.appsend_rb.screen.apps.AppsActivity",
+      "existing_drawable": "appsend",
+      "name": "AppSend",
+      "installs": "10,000+",
+      "drawable": "appsend"
+    },
+    {
+      "id": "com.huaqin.FM/com.huaqin.FM.FM",
+      "existing_drawable": "generic_fm_radio",
+      "name": "Asus FM Radio"
+    },
+    {
+      "id": "com.musicplayer.playermusic/com.musicplayer.playermusic.activities.AudifyStartActivity",
+      "existing_drawable": "just_player",
+      "name": "Audify Player",
+      "installs": "50,000,000+",
+      "drawable": "audify_player"
     }
   ]
 }
