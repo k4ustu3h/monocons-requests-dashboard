@@ -1,0 +1,4212 @@
+{
+  "version": 1,
+  "generated_at": "2026-12-07T10:09:16Z",
+  "linter_sha256": "f88a5004dc3ec58b5df5d749e6278e35680c3881ed78fb957065d3d3047b35f9",
+  "criteria": "Same as the review bot: every FAIL finding, plus REVIEW findings for Q02 and Q04. Naming issues are excluded.",
+  "summary": {
+    "checked_icons": 2305,
+    "problem_icons": 169,
+    "pending_changes": 0,
+    "groups": {
+      "C02": 139,
+      "C02O01": 2,
+      "C02Q04": 8,
+      "C04": 3,
+      "C07": 1,
+      "O01": 5,
+      "Q04": 11
+    },
+    "total_icons": 2305,
+    "complete": true,
+    "start_file": "_1111.svg",
+    "last_file": "zulip.svg"
+  },
+  "icons": [
+    {
+      "file": "adobe_express.svg",
+      "source": "svgs/adobe_express.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×153.9 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×153.9 px",
+          "feedback": "icon size: 154×153.9 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "alt.svg",
+      "source": "svgs/alt.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×152.2 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×152.2 px",
+          "feedback": "icon size: 154×152.2 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "ambient_music_mod.svg",
+      "source": "svgs/ambient_music_mod.svg",
+      "group": "C02Q04",
+      "problems": [
+        "C02",
+        "Q04"
+      ],
+      "feedback": [
+        "icon size: 108×99 px",
+        "alignment: off"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 108×99 px",
+          "feedback": "icon size: 108×99 px",
+          "advisory": false
+        },
+        {
+          "rule_id": "Q04",
+          "rule_name": "Visual alignment",
+          "category": "Quality",
+          "status": "FAIL",
+          "outcome_id": "GEOMETRIC_OFF",
+          "outcome_name": "Icon off the geometric center",
+          "message": "alignment: off",
+          "feedback": "alignment: off",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "amuse.svg",
+      "source": "svgs/amuse.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×152.1 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×152.1 px",
+          "feedback": "icon size: 154×152.1 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "android_beta_feedback.svg",
+      "source": "svgs/android_beta_feedback.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×137.1 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×137.1 px",
+          "feedback": "icon size: 154×137.1 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "ant_radio_service.svg",
+      "source": "svgs/ant_radio_service.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×151.8 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×151.8 px",
+          "feedback": "icon size: 154×151.8 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "any_do.svg",
+      "source": "svgs/any_do.svg",
+      "group": "C02Q04",
+      "problems": [
+        "C02",
+        "Q04"
+      ],
+      "feedback": [
+        "icon size: 85.5×62.6 px",
+        "alignment: off"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 85.5×62.6 px",
+          "feedback": "icon size: 85.5×62.6 px",
+          "advisory": false
+        },
+        {
+          "rule_id": "Q04",
+          "rule_name": "Visual alignment",
+          "category": "Quality",
+          "status": "FAIL",
+          "outcome_id": "GEOMETRIC_OFF",
+          "outcome_name": "Icon off the geometric center",
+          "message": "alignment: off",
+          "feedback": "alignment: off",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "app_manager_fm.svg",
+      "source": "svgs/app_manager_fm.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×123.2 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×123.2 px",
+          "feedback": "icon size: 154×123.2 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "arrows.svg",
+      "source": "svgs/arrows.svg",
+      "group": "C02Q04",
+      "problems": [
+        "C02",
+        "Q04"
+      ],
+      "feedback": [
+        "icon size: 141.5×139.4 px",
+        "alignment: off"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 141.5×139.4 px",
+          "feedback": "icon size: 141.5×139.4 px",
+          "advisory": false
+        },
+        {
+          "rule_id": "Q04",
+          "rule_name": "Visual alignment",
+          "category": "Quality",
+          "status": "FAIL",
+          "outcome_id": "GEOMETRIC_OFF",
+          "outcome_name": "Icon off the geometric center",
+          "message": "alignment: off",
+          "feedback": "alignment: off",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "artflow.svg",
+      "source": "svgs/artflow.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×153.9 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×153.9 px",
+          "feedback": "icon size: 154×153.9 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "asus_clock.svg",
+      "source": "svgs/asus_clock.svg",
+      "group": "C02Q04",
+      "problems": [
+        "C02",
+        "Q04"
+      ],
+      "feedback": [
+        "icon size: 116.1×44.1 px",
+        "alignment: off"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 116.1×44.1 px",
+          "feedback": "icon size: 116.1×44.1 px",
+          "advisory": false
+        },
+        {
+          "rule_id": "Q04",
+          "rule_name": "Visual alignment",
+          "category": "Quality",
+          "status": "FAIL",
+          "outcome_id": "GEOMETRIC_OFF",
+          "outcome_name": "Icon off the geometric center",
+          "message": "alignment: off",
+          "feedback": "alignment: off",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "attapoll.svg",
+      "source": "svgs/attapoll.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×153.8 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×153.8 px",
+          "feedback": "icon size: 154×153.8 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "beatbridge.svg",
+      "source": "svgs/beatbridge.svg",
+      "group": "Q04",
+      "problems": [
+        "Q04"
+      ],
+      "feedback": [
+        "alignment: off"
+      ],
+      "issues": [
+        {
+          "rule_id": "Q04",
+          "rule_name": "Visual alignment",
+          "category": "Quality",
+          "status": "FAIL",
+          "outcome_id": "GEOMETRIC_OFF",
+          "outcome_name": "Icon off the geometric center",
+          "message": "alignment: off",
+          "feedback": "alignment: off",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "bgram.svg",
+      "source": "svgs/bgram.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×152 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×152 px",
+          "feedback": "icon size: 154×152 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "black_house.svg",
+      "source": "svgs/black_house.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×153.7 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×153.7 px",
+          "feedback": "icon size: 154×153.7 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "booking.svg",
+      "source": "svgs/booking.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×151.1 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×151.1 px",
+          "feedback": "icon size: 154×151.1 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "bookmyshow.svg",
+      "source": "svgs/bookmyshow.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×151.4 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×151.4 px",
+          "feedback": "icon size: 154×151.4 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "boost.svg",
+      "source": "svgs/boost.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154.1×152.6 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154.1×152.6 px",
+          "feedback": "icon size: 154.1×152.6 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "bubble_notice.svg",
+      "source": "svgs/bubble_notice.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×152.9 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×152.9 px",
+          "feedback": "icon size: 154×152.9 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "central_power.svg",
+      "source": "svgs/central_power.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×151.4 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×151.4 px",
+          "feedback": "icon size: 154×151.4 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "cieid.svg",
+      "source": "svgs/cieid.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×152.3 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×152.3 px",
+          "feedback": "icon size: 154×152.3 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "cinepolis.svg",
+      "source": "svgs/cinepolis.svg",
+      "group": "Q04",
+      "problems": [
+        "Q04"
+      ],
+      "feedback": [
+        "alignment: off"
+      ],
+      "issues": [
+        {
+          "rule_id": "Q04",
+          "rule_name": "Visual alignment",
+          "category": "Quality",
+          "status": "FAIL",
+          "outcome_id": "GEOMETRIC_OFF",
+          "outcome_name": "Icon off the geometric center",
+          "message": "alignment: off",
+          "feedback": "alignment: off",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "cinopsys.svg",
+      "source": "svgs/cinopsys.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×137.4 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×137.4 px",
+          "feedback": "icon size: 154×137.4 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "coinbase.svg",
+      "source": "svgs/coinbase.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×153.7 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×153.7 px",
+          "feedback": "icon size: 154×153.7 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "compose_material_catalog.svg",
+      "source": "svgs/compose_material_catalog.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×150.4 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×150.4 px",
+          "feedback": "icon size: 154×150.4 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "crave.svg",
+      "source": "svgs/crave.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×152.9 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×152.9 px",
+          "feedback": "icon size: 154×152.9 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "crunchyroll.svg",
+      "source": "svgs/crunchyroll.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×152 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×152 px",
+          "feedback": "icon size: 154×152 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "cube_escape_collection.svg",
+      "source": "svgs/cube_escape_collection.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×134.1 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×134.1 px",
+          "feedback": "icon size: 154×134.1 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "desk_clock.svg",
+      "source": "svgs/desk_clock.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×134.7 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×134.7 px",
+          "feedback": "icon size: 154×134.7 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "disky.svg",
+      "source": "svgs/disky.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 156.9×153.5 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 156.9×153.5 px",
+          "feedback": "icon size: 156.9×153.5 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "dnsnet.svg",
+      "source": "svgs/dnsnet.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 155.6×155.3 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 155.6×155.3 px",
+          "feedback": "icon size: 155.6×155.3 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "domilopment_apk_extractor.svg",
+      "source": "svgs/domilopment_apk_extractor.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×153.7 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×153.7 px",
+          "feedback": "icon size: 154×153.7 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "dominos_pizza.svg",
+      "source": "svgs/dominos_pizza.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×152.4 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×152.4 px",
+          "feedback": "icon size: 154×152.4 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "dronedeploy.svg",
+      "source": "svgs/dronedeploy.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×153 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×153 px",
+          "feedback": "icon size: 154×153 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "duolingo_abc.svg",
+      "source": "svgs/duolingo_abc.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×151 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×151 px",
+          "feedback": "icon size: 154×151 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "efootball.svg",
+      "source": "svgs/efootball.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×147.1 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×147.1 px",
+          "feedback": "icon size: 154×147.1 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "emoticon_dictionary.svg",
+      "source": "svgs/emoticon_dictionary.svg",
+      "group": "Q04",
+      "problems": [
+        "Q04"
+      ],
+      "feedback": [
+        "alignment: off"
+      ],
+      "issues": [
+        {
+          "rule_id": "Q04",
+          "rule_name": "Visual alignment",
+          "category": "Quality",
+          "status": "FAIL",
+          "outcome_id": "GEOMETRIC_OFF",
+          "outcome_name": "Icon off the geometric center",
+          "message": "alignment: off",
+          "feedback": "alignment: off",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "enel.svg",
+      "source": "svgs/enel.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×152.8 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×152.8 px",
+          "feedback": "icon size: 154×152.8 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "ente_auth.svg",
+      "source": "svgs/ente_auth.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 155.9×153.1 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 155.9×153.1 px",
+          "feedback": "icon size: 155.9×153.1 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "ewelink.svg",
+      "source": "svgs/ewelink.svg",
+      "group": "C02Q04",
+      "problems": [
+        "C02",
+        "Q04"
+      ],
+      "feedback": [
+        "icon size: 68×67.4 px",
+        "alignment: off"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 68×67.4 px",
+          "feedback": "icon size: 68×67.4 px",
+          "advisory": false
+        },
+        {
+          "rule_id": "Q04",
+          "rule_name": "Visual alignment",
+          "category": "Quality",
+          "status": "FAIL",
+          "outcome_id": "GEOMETRIC_OFF",
+          "outcome_name": "Icon off the geometric center",
+          "message": "alignment: off",
+          "feedback": "alignment: off",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "exiferaser.svg",
+      "source": "svgs/exiferaser.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×150 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×150 px",
+          "feedback": "icon size: 154×150 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "exodus.svg",
+      "source": "svgs/exodus.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×151.2 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×151.2 px",
+          "feedback": "icon size: 154×151.2 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "exteragram.svg",
+      "source": "svgs/exteragram.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×152.5 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×152.5 px",
+          "feedback": "icon size: 154×152.5 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "firefox_klar.svg",
+      "source": "svgs/firefox_klar.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×151.8 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×151.8 px",
+          "feedback": "icon size: 154×151.8 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "firefox_lockwise.svg",
+      "source": "svgs/firefox_lockwise.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×153.1 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×153.1 px",
+          "feedback": "icon size: 154×153.1 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "flashfood.svg",
+      "source": "svgs/flashfood.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×149.3 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×149.3 px",
+          "feedback": "icon size: 154×149.3 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "flo_period.svg",
+      "source": "svgs/flo_period.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×151.2 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×151.2 px",
+          "feedback": "icon size: 154×151.2 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "flud.svg",
+      "source": "svgs/flud.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 160.5×107.8 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 160.5×107.8 px",
+          "feedback": "icon size: 160.5×107.8 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "forest.svg",
+      "source": "svgs/forest.svg",
+      "group": "Q04",
+      "problems": [
+        "Q04"
+      ],
+      "feedback": [
+        "alignment: off"
+      ],
+      "issues": [
+        {
+          "rule_id": "Q04",
+          "rule_name": "Visual alignment",
+          "category": "Quality",
+          "status": "FAIL",
+          "outcome_id": "GEOMETRIC_OFF",
+          "outcome_name": "Icon off the geometric center",
+          "message": "alignment: off",
+          "feedback": "alignment: off",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "fossify_messages.svg",
+      "source": "svgs/fossify_messages.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×143.3 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×143.3 px",
+          "feedback": "icon size: 154×143.3 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "gayosso_contigo.svg",
+      "source": "svgs/gayosso_contigo.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×145.5 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×145.5 px",
+          "feedback": "icon size: 154×145.5 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "generic_book.svg",
+      "source": "svgs/generic_book.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×123.2 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×123.2 px",
+          "feedback": "icon size: 154×123.2 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "generic_email.svg",
+      "source": "svgs/generic_email.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×123.2 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×123.2 px",
+          "feedback": "icon size: 154×123.2 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "generic_photo_library.svg",
+      "source": "svgs/generic_photo_library.svg",
+      "group": "C04",
+      "problems": [
+        "C04"
+      ],
+      "feedback": [
+        "square icon size: 160×160 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C04",
+          "rule_name": "Square size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "SQUARE_TOO_BIG",
+          "outcome_name": "Square icon too large",
+          "message": "square icon size: 160×160 px",
+          "feedback": "square icon size: 160×160 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "generic_science.svg",
+      "source": "svgs/generic_science.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 160.5×160 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 160.5×160 px",
+          "feedback": "icon size: 160.5×160 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "genius.svg",
+      "source": "svgs/genius.svg",
+      "group": "C02Q04",
+      "problems": [
+        "C02",
+        "Q04"
+      ],
+      "feedback": [
+        "icon size: 134.2×128.7 px",
+        "alignment: off"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 134.2×128.7 px",
+          "feedback": "icon size: 134.2×128.7 px",
+          "advisory": false
+        },
+        {
+          "rule_id": "Q04",
+          "rule_name": "Visual alignment",
+          "category": "Quality",
+          "status": "FAIL",
+          "outcome_id": "GEOMETRIC_OFF",
+          "outcome_name": "Icon off the geometric center",
+          "message": "alignment: off",
+          "feedback": "alignment: off",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "geotag_video_camera.svg",
+      "source": "svgs/geotag_video_camera.svg",
+      "group": "C07",
+      "problems": [
+        "C07"
+      ],
+      "feedback": [
+        "<path> has unauthorized stroke 'geotag_video_camera.svg'. Must be monochrome (black, none, or gradients)."
+      ],
+      "issues": [
+        {
+          "rule_id": "C07",
+          "rule_name": "Monochrome colors",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "UNAUTHORIZED_STROKE",
+          "outcome_name": "Unauthorized stroke",
+          "message": "<path> has unauthorized stroke 'geotag_video_camera.svg'. Must be monochrome (black, none, or gradients).",
+          "feedback": "<path> has unauthorized stroke 'geotag_video_camera.svg'. Must be monochrome (black, none, or gradients).",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "github.svg",
+      "source": "svgs/github.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×150.2 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×150.2 px",
+          "feedback": "icon size: 154×150.2 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "glider.svg",
+      "source": "svgs/glider.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 159.9×151.4 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 159.9×151.4 px",
+          "feedback": "icon size: 159.9×151.4 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "gmail.svg",
+      "source": "svgs/gmail.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×123.4 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×123.4 px",
+          "feedback": "icon size: 154×123.4 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "google_flow.svg",
+      "source": "svgs/google_flow.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 142.7×119.9 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 142.7×119.9 px",
+          "feedback": "icon size: 142.7×119.9 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "google_news.svg",
+      "source": "svgs/google_news.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×123.2 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×123.2 px",
+          "feedback": "icon size: 154×123.2 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "google_play_store.svg",
+      "source": "svgs/google_play_store.svg",
+      "group": "Q04",
+      "problems": [
+        "Q04"
+      ],
+      "feedback": [
+        "alignment: off"
+      ],
+      "issues": [
+        {
+          "rule_id": "Q04",
+          "rule_name": "Visual alignment",
+          "category": "Quality",
+          "status": "FAIL",
+          "outcome_id": "GEOMETRIC_OFF",
+          "outcome_name": "Icon off the geometric center",
+          "message": "alignment: off",
+          "feedback": "alignment: off",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "google_sheets.svg",
+      "source": "svgs/google_sheets.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×123.2 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×123.2 px",
+          "feedback": "icon size: 154×123.2 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "google_slides.svg",
+      "source": "svgs/google_slides.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×123.2 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×123.2 px",
+          "feedback": "icon size: 154×123.2 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "google_voice.svg",
+      "source": "svgs/google_voice.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×152 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×152 px",
+          "feedback": "icon size: 154×152 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "graphing_calc.svg",
+      "source": "svgs/graphing_calc.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×152.9 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×152.9 px",
+          "feedback": "icon size: 154×152.9 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "hangman.svg",
+      "source": "svgs/hangman.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×148.4 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×148.4 px",
+          "feedback": "icon size: 154×148.4 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "hiby_music.svg",
+      "source": "svgs/hiby_music.svg",
+      "group": "Q04",
+      "problems": [
+        "Q04"
+      ],
+      "feedback": [
+        "alignment: off"
+      ],
+      "issues": [
+        {
+          "rule_id": "Q04",
+          "rule_name": "Visual alignment",
+          "category": "Quality",
+          "status": "FAIL",
+          "outcome_id": "GEOMETRIC_OFF",
+          "outcome_name": "Icon off the geometric center",
+          "message": "alignment: off",
+          "feedback": "alignment: off",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "hma_oss.svg",
+      "source": "svgs/hma_oss.svg",
+      "group": "Q04",
+      "problems": [
+        "Q04"
+      ],
+      "feedback": [
+        "alignment: off"
+      ],
+      "issues": [
+        {
+          "rule_id": "Q04",
+          "rule_name": "Visual alignment",
+          "category": "Quality",
+          "status": "FAIL",
+          "outcome_id": "GEOMETRIC_OFF",
+          "outcome_name": "Icon off the geometric center",
+          "message": "alignment: off",
+          "feedback": "alignment: off",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "hyperos_services_and_feedback.svg",
+      "source": "svgs/hyperos_services_and_feedback.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×132.6 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×132.6 px",
+          "feedback": "icon size: 154×132.6 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "ibis_paint.svg",
+      "source": "svgs/ibis_paint.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×150.3 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×150.3 px",
+          "feedback": "icon size: 154×150.3 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "ing.svg",
+      "source": "svgs/ing.svg",
+      "group": "O01",
+      "problems": [
+        "O01"
+      ],
+      "feedback": [
+        "size: 17.2 KB"
+      ],
+      "issues": [
+        {
+          "rule_id": "O01",
+          "rule_name": "SVG size",
+          "category": "Optimization",
+          "status": "FAIL",
+          "outcome_id": "TOO_LARGE",
+          "outcome_name": "SVG too large",
+          "message": "size: 17.2 KB",
+          "feedback": "size: 17.2 KB",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "iptv_extreme_pro.svg",
+      "source": "svgs/iptv_extreme_pro.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×153.8 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×153.8 px",
+          "feedback": "icon size: 154×153.8 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "irctc.svg",
+      "source": "svgs/irctc.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×151.6 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×151.6 px",
+          "feedback": "icon size: 154×151.6 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "itsme.svg",
+      "source": "svgs/itsme.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×150.9 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×150.9 px",
+          "feedback": "icon size: 154×150.9 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "kashcal.svg",
+      "source": "svgs/kashcal.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×150.8 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×150.8 px",
+          "feedback": "icon size: 154×150.8 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "keepassdx.svg",
+      "source": "svgs/keepassdx.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×153.8 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×153.8 px",
+          "feedback": "icon size: 154×153.8 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "kompact.svg",
+      "source": "svgs/kompact.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×152.1 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×152.1 px",
+          "feedback": "icon size: 154×152.1 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "linkedin.svg",
+      "source": "svgs/linkedin.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×153.7 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×153.7 px",
+          "feedback": "icon size: 154×153.7 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "live_transcribe.svg",
+      "source": "svgs/live_transcribe.svg",
+      "group": "C04",
+      "problems": [
+        "C04"
+      ],
+      "feedback": [
+        "square icon size: 160×160 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C04",
+          "rule_name": "Square size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "SQUARE_TOO_BIG",
+          "outcome_name": "Square icon too large",
+          "message": "square icon size: 160×160 px",
+          "feedback": "square icon size: 160×160 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "liverpool.svg",
+      "source": "svgs/liverpool.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×132.8 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×132.8 px",
+          "feedback": "icon size: 154×132.8 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "mappls.svg",
+      "source": "svgs/mappls.svg",
+      "group": "O01",
+      "problems": [
+        "O01"
+      ],
+      "feedback": [
+        "size: 12.3 KB"
+      ],
+      "issues": [
+        {
+          "rule_id": "O01",
+          "rule_name": "SVG size",
+          "category": "Optimization",
+          "status": "FAIL",
+          "outcome_id": "TOO_LARGE",
+          "outcome_name": "SVG too large",
+          "message": "size: 12.3 KB",
+          "feedback": "size: 12.3 KB",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "memrise.svg",
+      "source": "svgs/memrise.svg",
+      "group": "O01",
+      "problems": [
+        "O01"
+      ],
+      "feedback": [
+        "size: 10.0 KB"
+      ],
+      "issues": [
+        {
+          "rule_id": "O01",
+          "rule_name": "SVG size",
+          "category": "Optimization",
+          "status": "FAIL",
+          "outcome_id": "TOO_LARGE",
+          "outcome_name": "SVG too large",
+          "message": "size: 10.0 KB",
+          "feedback": "size: 10.0 KB",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "metrolist.svg",
+      "source": "svgs/metrolist.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 160.4×149.6 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 160.4×149.6 px",
+          "feedback": "icon size: 160.4×149.6 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "microsoft_edge.svg",
+      "source": "svgs/microsoft_edge.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×153.5 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×153.5 px",
+          "feedback": "icon size: 154×153.5 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "microsoft_outlook.svg",
+      "source": "svgs/microsoft_outlook.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×153.9 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×153.9 px",
+          "feedback": "icon size: 154×153.9 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "minecraft.svg",
+      "source": "svgs/minecraft.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×153.7 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×153.7 px",
+          "feedback": "icon size: 154×153.7 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "mj_pdf.svg",
+      "source": "svgs/mj_pdf.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 159.9×159.9 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 159.9×159.9 px",
+          "feedback": "icon size: 159.9×159.9 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "ml_manager.svg",
+      "source": "svgs/ml_manager.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×150.2 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×150.2 px",
+          "feedback": "icon size: 154×150.2 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "momentum.svg",
+      "source": "svgs/momentum.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×148.1 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×148.1 px",
+          "feedback": "icon size: 154×148.1 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "morphe.svg",
+      "source": "svgs/morphe.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×133.5 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×133.5 px",
+          "feedback": "icon size: 154×133.5 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "mpvex.svg",
+      "source": "svgs/mpvex.svg",
+      "group": "Q04",
+      "problems": [
+        "Q04"
+      ],
+      "feedback": [
+        "alignment: off"
+      ],
+      "issues": [
+        {
+          "rule_id": "Q04",
+          "rule_name": "Visual alignment",
+          "category": "Quality",
+          "status": "FAIL",
+          "outcome_id": "GEOMETRIC_OFF",
+          "outcome_name": "Icon off the geometric center",
+          "message": "alignment: off",
+          "feedback": "alignment: off",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "music_player_go.svg",
+      "source": "svgs/music_player_go.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×153.7 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×153.7 px",
+          "feedback": "icon size: 154×153.7 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "musixmatch.svg",
+      "source": "svgs/musixmatch.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×141.5 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×141.5 px",
+          "feedback": "icon size: 154×141.5 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "musixmatch_pro.svg",
+      "source": "svgs/musixmatch_pro.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×141.5 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×141.5 px",
+          "feedback": "icon size: 154×141.5 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "my_vodafone.svg",
+      "source": "svgs/my_vodafone.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×152.8 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×152.8 px",
+          "feedback": "icon size: 154×152.8 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "national_train_enquiry_system.svg",
+      "source": "svgs/national_train_enquiry_system.svg",
+      "group": "O01",
+      "problems": [
+        "O01"
+      ],
+      "feedback": [
+        "size: 19.0 KB"
+      ],
+      "issues": [
+        {
+          "rule_id": "O01",
+          "rule_name": "SVG size",
+          "category": "Optimization",
+          "status": "FAIL",
+          "outcome_id": "TOO_LARGE",
+          "outcome_name": "SVG too large",
+          "message": "size: 19.0 KB",
+          "feedback": "size: 19.0 KB",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "nconnect_parent.svg",
+      "source": "svgs/nconnect_parent.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×152.9 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×152.9 px",
+          "feedback": "icon size: 154×152.9 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "niconico_video.svg",
+      "source": "svgs/niconico_video.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×152.5 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×152.5 px",
+          "feedback": "icon size: 154×152.5 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "nightwave_plaza.svg",
+      "source": "svgs/nightwave_plaza.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×152 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×152 px",
+          "feedback": "icon size: 154×152 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "nord_android.svg",
+      "source": "svgs/nord_android.svg",
+      "group": "Q04",
+      "problems": [
+        "Q04"
+      ],
+      "feedback": [
+        "alignment: off"
+      ],
+      "issues": [
+        {
+          "rule_id": "Q04",
+          "rule_name": "Visual alignment",
+          "category": "Quality",
+          "status": "FAIL",
+          "outcome_id": "GEOMETRIC_OFF",
+          "outcome_name": "Icon off the geometric center",
+          "message": "alignment: off",
+          "feedback": "alignment: off",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "notesnook.svg",
+      "source": "svgs/notesnook.svg",
+      "group": "C02Q04",
+      "problems": [
+        "C02",
+        "Q04"
+      ],
+      "feedback": [
+        "icon size: 819.1×696.7 px",
+        "alignment: off"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 819.1×696.7 px",
+          "feedback": "icon size: 819.1×696.7 px",
+          "advisory": false
+        },
+        {
+          "rule_id": "Q04",
+          "rule_name": "Visual alignment",
+          "category": "Quality",
+          "status": "FAIL",
+          "outcome_id": "GEOMETRIC_OFF",
+          "outcome_name": "Icon off the geometric center",
+          "message": "alignment: off",
+          "feedback": "alignment: off",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "nothing_x.svg",
+      "source": "svgs/nothing_x.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×153.9 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×153.9 px",
+          "feedback": "icon size: 154×153.9 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "onstream.svg",
+      "source": "svgs/onstream.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×153.6 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×153.6 px",
+          "feedback": "icon size: 154×153.6 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "openai.svg",
+      "source": "svgs/openai.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×151.9 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×151.9 px",
+          "feedback": "icon size: 154×151.9 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "opera_gx.svg",
+      "source": "svgs/opera_gx.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×153.2 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×153.2 px",
+          "feedback": "icon size: 154×153.2 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "otp_bank.svg",
+      "source": "svgs/otp_bank.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×153.8 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×153.8 px",
+          "feedback": "icon size: 154×153.8 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "overlayer.svg",
+      "source": "svgs/overlayer.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×152.1 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×152.1 px",
+          "feedback": "icon size: 154×152.1 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "pagbank.svg",
+      "source": "svgs/pagbank.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×153.3 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×153.3 px",
+          "feedback": "icon size: 154×153.3 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "pcapdroid.svg",
+      "source": "svgs/pcapdroid.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×151.5 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×151.5 px",
+          "feedback": "icon size: 154×151.5 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "pipepipe.svg",
+      "source": "svgs/pipepipe.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 161.2×160 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 161.2×160 px",
+          "feedback": "icon size: 161.2×160 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "plato.svg",
+      "source": "svgs/plato.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×139.3 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×139.3 px",
+          "feedback": "icon size: 154×139.3 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "playo.svg",
+      "source": "svgs/playo.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×153.8 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×153.8 px",
+          "feedback": "icon size: 154×153.8 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "podverse.svg",
+      "source": "svgs/podverse.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×153.6 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×153.6 px",
+          "feedback": "icon size: 154×153.6 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "pokemon_go.svg",
+      "source": "svgs/pokemon_go.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×153 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×153 px",
+          "feedback": "icon size: 154×153 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "postcard_creator.svg",
+      "source": "svgs/postcard_creator.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×153.1 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×153.1 px",
+          "feedback": "icon size: 154×153.1 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "prequel.svg",
+      "source": "svgs/prequel.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 139.4×139.2 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 139.4×139.2 px",
+          "feedback": "icon size: 139.4×139.2 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "proton_mail.svg",
+      "source": "svgs/proton_mail.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×126.2 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×126.2 px",
+          "feedback": "icon size: 154×126.2 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "pulse.svg",
+      "source": "svgs/pulse.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×153.4 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×153.4 px",
+          "feedback": "icon size: 154×153.4 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "qalculate.svg",
+      "source": "svgs/qalculate.svg",
+      "group": "Q04",
+      "problems": [
+        "Q04"
+      ],
+      "feedback": [
+        "alignment: off"
+      ],
+      "issues": [
+        {
+          "rule_id": "Q04",
+          "rule_name": "Visual alignment",
+          "category": "Quality",
+          "status": "FAIL",
+          "outcome_id": "GEOMETRIC_OFF",
+          "outcome_name": "Icon off the geometric center",
+          "message": "alignment: off",
+          "feedback": "alignment: off",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "qksms.svg",
+      "source": "svgs/qksms.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×153.4 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×153.4 px",
+          "feedback": "icon size: 154×153.4 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "quickedit.svg",
+      "source": "svgs/quickedit.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×153.9 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×153.9 px",
+          "feedback": "icon size: 154×153.9 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "quora.svg",
+      "source": "svgs/quora.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×153.9 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×153.9 px",
+          "feedback": "icon size: 154×153.9 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "quran.svg",
+      "source": "svgs/quran.svg",
+      "group": "C02O01",
+      "problems": [
+        "C02",
+        "O01"
+      ],
+      "feedback": [
+        "icon size: 154×153.8 px",
+        "size: 17.7 KB"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×153.8 px",
+          "feedback": "icon size: 154×153.8 px",
+          "advisory": false
+        },
+        {
+          "rule_id": "O01",
+          "rule_name": "SVG size",
+          "category": "Optimization",
+          "status": "FAIL",
+          "outcome_id": "TOO_LARGE",
+          "outcome_name": "SVG too large",
+          "message": "size: 17.7 KB",
+          "feedback": "size: 17.7 KB",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "realme_clone_phone.svg",
+      "source": "svgs/realme_clone_phone.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×123 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×123 px",
+          "feedback": "icon size: 154×123 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "resume.svg",
+      "source": "svgs/resume.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×145.9 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×145.9 px",
+          "feedback": "icon size: 154×145.9 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "s_secure.svg",
+      "source": "svgs/s_secure.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×153.7 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×153.7 px",
+          "feedback": "icon size: 154×153.7 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "samsung_keys_cafe.svg",
+      "source": "svgs/samsung_keys_cafe.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×153.9 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×153.9 px",
+          "feedback": "icon size: 154×153.9 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "samsung_routines_plus.svg",
+      "source": "svgs/samsung_routines_plus.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×152 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×152 px",
+          "feedback": "icon size: 154×152 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "screen_time_atharok.svg",
+      "source": "svgs/screen_time_atharok.svg",
+      "group": "C04",
+      "problems": [
+        "C04"
+      ],
+      "feedback": [
+        "square icon size: 160×160 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C04",
+          "rule_name": "Square size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "SQUARE_TOO_BIG",
+          "outcome_name": "Square icon too large",
+          "message": "square icon size: 160×160 px",
+          "feedback": "square icon size: 160×160 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "sd_maid_2_se.svg",
+      "source": "svgs/sd_maid_2_se.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×152.9 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×152.9 px",
+          "feedback": "icon size: 154×152.9 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "seekee.svg",
+      "source": "svgs/seekee.svg",
+      "group": "C02Q04",
+      "problems": [
+        "C02",
+        "Q04"
+      ],
+      "feedback": [
+        "icon size: 112.5×102.7 px",
+        "alignment: off"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 112.5×102.7 px",
+          "feedback": "icon size: 112.5×102.7 px",
+          "advisory": false
+        },
+        {
+          "rule_id": "Q04",
+          "rule_name": "Visual alignment",
+          "category": "Quality",
+          "status": "FAIL",
+          "outcome_id": "GEOMETRIC_OFF",
+          "outcome_name": "Icon off the geometric center",
+          "message": "alignment: off",
+          "feedback": "alignment: off",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "settings_google_shortcuts_launcher.svg",
+      "source": "svgs/settings_google_shortcuts_launcher.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×153.9 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×153.9 px",
+          "feedback": "icon size: 154×153.9 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "shopeepay.svg",
+      "source": "svgs/shopeepay.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×140.8 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×140.8 px",
+          "feedback": "icon size: 154×140.8 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "simple_keyboard.svg",
+      "source": "svgs/simple_keyboard.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×151 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×151 px",
+          "feedback": "icon size: 154×151 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "simplenote.svg",
+      "source": "svgs/simplenote.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×153.5 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×153.5 px",
+          "feedback": "icon size: 154×153.5 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "siriusxm.svg",
+      "source": "svgs/siriusxm.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×153.2 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×153.2 px",
+          "feedback": "icon size: 154×153.2 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "snapchat.svg",
+      "source": "svgs/snapchat.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×152.3 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×152.3 px",
+          "feedback": "icon size: 154×152.3 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "snapdrop.svg",
+      "source": "svgs/snapdrop.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×153.9 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×153.9 px",
+          "feedback": "icon size: 154×153.9 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "snapenhance.svg",
+      "source": "svgs/snapenhance.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×152.6 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×152.6 px",
+          "feedback": "icon size: 154×152.6 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "spectre.svg",
+      "source": "svgs/spectre.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 159.7×129 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 159.7×129 px",
+          "feedback": "icon size: 159.7×129 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "starbucks.svg",
+      "source": "svgs/starbucks.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×152.8 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×152.8 px",
+          "feedback": "icon size: 154×152.8 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "steam.svg",
+      "source": "svgs/steam.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×153.7 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×153.7 px",
+          "feedback": "icon size: 154×153.7 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "stepsapp.svg",
+      "source": "svgs/stepsapp.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×153.7 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×153.7 px",
+          "feedback": "icon size: 154×153.7 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "stone_story.svg",
+      "source": "svgs/stone_story.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×151.1 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×151.1 px",
+          "feedback": "icon size: 154×151.1 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "substratum_lite.svg",
+      "source": "svgs/substratum_lite.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×153.6 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×153.6 px",
+          "feedback": "icon size: 154×153.6 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "sumone.svg",
+      "source": "svgs/sumone.svg",
+      "group": "C02O01",
+      "problems": [
+        "C02",
+        "O01"
+      ],
+      "feedback": [
+        "icon size: 154×150.8 px",
+        "size: 12.8 KB"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×150.8 px",
+          "feedback": "icon size: 154×150.8 px",
+          "advisory": false
+        },
+        {
+          "rule_id": "O01",
+          "rule_name": "SVG size",
+          "category": "Optimization",
+          "status": "FAIL",
+          "outcome_id": "TOO_LARGE",
+          "outcome_name": "SVG too large",
+          "message": "size: 12.8 KB",
+          "feedback": "size: 12.8 KB",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "sweech.svg",
+      "source": "svgs/sweech.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×152.8 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×152.8 px",
+          "feedback": "icon size: 154×152.8 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "tachiyomi.svg",
+      "source": "svgs/tachiyomi.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×150.2 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×150.2 px",
+          "feedback": "icon size: 154×150.2 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "talklife.svg",
+      "source": "svgs/talklife.svg",
+      "group": "O01",
+      "problems": [
+        "O01"
+      ],
+      "feedback": [
+        "size: 11.4 KB"
+      ],
+      "issues": [
+        {
+          "rule_id": "O01",
+          "rule_name": "SVG size",
+          "category": "Optimization",
+          "status": "FAIL",
+          "outcome_id": "TOO_LARGE",
+          "outcome_name": "SVG too large",
+          "message": "size: 11.4 KB",
+          "feedback": "size: 11.4 KB",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "tapatalk_pro.svg",
+      "source": "svgs/tapatalk_pro.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×151 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×151 px",
+          "feedback": "icon size: 154×151 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "task_mate.svg",
+      "source": "svgs/task_mate.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×150 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×150 px",
+          "feedback": "icon size: 154×150 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "tasker.svg",
+      "source": "svgs/tasker.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×153.2 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×153.2 px",
+          "feedback": "icon size: 154×153.2 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "taskmanager.svg",
+      "source": "svgs/taskmanager.svg",
+      "group": "Q04",
+      "problems": [
+        "Q04"
+      ],
+      "feedback": [
+        "alignment: off"
+      ],
+      "issues": [
+        {
+          "rule_id": "Q04",
+          "rule_name": "Visual alignment",
+          "category": "Quality",
+          "status": "FAIL",
+          "outcome_id": "GEOMETRIC_OFF",
+          "outcome_name": "Icon off the geometric center",
+          "message": "alignment: off",
+          "feedback": "alignment: off",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "trello.svg",
+      "source": "svgs/trello.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×153.8 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×153.8 px",
+          "feedback": "icon size: 154×153.8 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "viper4android.svg",
+      "source": "svgs/viper4android.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×153.2 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×153.2 px",
+          "feedback": "icon size: 154×153.2 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "whatsapp.svg",
+      "source": "svgs/whatsapp.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×153.3 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×153.3 px",
+          "feedback": "icon size: 154×153.3 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "whatsapp_business.svg",
+      "source": "svgs/whatsapp_business.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×153.3 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×153.3 px",
+          "feedback": "icon size: 154×153.3 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "wulkanowy_dzienniczek.svg",
+      "source": "svgs/wulkanowy_dzienniczek.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×151 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×151 px",
+          "feedback": "icon size: 154×151 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "xiaomi_scanner.svg",
+      "source": "svgs/xiaomi_scanner.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×152.6 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×152.6 px",
+          "feedback": "icon size: 154×152.6 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "yandex_weather.svg",
+      "source": "svgs/yandex_weather.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×153.7 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×153.7 px",
+          "feedback": "icon size: 154×153.7 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "ymusic.svg",
+      "source": "svgs/ymusic.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×153.8 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×153.8 px",
+          "feedback": "icon size: 154×153.8 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "zepp_life.svg",
+      "source": "svgs/zepp_life.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×153.5 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×153.5 px",
+          "feedback": "icon size: 154×153.5 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "zerotier_fix.svg",
+      "source": "svgs/zerotier_fix.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×153.4 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×153.4 px",
+          "feedback": "icon size: 154×153.4 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "zoho_books.svg",
+      "source": "svgs/zoho_books.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×153.9 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×153.9 px",
+          "feedback": "icon size: 154×153.9 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "zoho_oneauth.svg",
+      "source": "svgs/zoho_oneauth.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×153.5 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×153.5 px",
+          "feedback": "icon size: 154×153.5 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "zoho_social.svg",
+      "source": "svgs/zoho_social.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×153.9 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×153.9 px",
+          "feedback": "icon size: 154×153.9 px",
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "file": "zoho_todo.svg",
+      "source": "svgs/zoho_todo.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "feedback": [
+        "icon size: 154×152 px"
+      ],
+      "issues": [
+        {
+          "rule_id": "C02",
+          "rule_name": "Icon size",
+          "category": "Core",
+          "status": "FAIL",
+          "outcome_id": "WRONG_SIZE",
+          "outcome_name": "Wrong icon size",
+          "message": "icon size: 154×152 px",
+          "feedback": "icon size: 154×152 px",
+          "advisory": false
+        }
+      ]
+    }
+  ]
+}
