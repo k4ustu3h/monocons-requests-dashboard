@@ -5,11 +5,6 @@
   "total_batches": 7,
   "links": [
     {
-      "id": "bored.codebyk.mintcalc/bored.codebyk.mintcalc.MainActivity",
-      "existing_drawable": "zcalc",
-      "name": "Mint Calculator"
-    },
-    {
       "id": "com.mizuvoip.mizudroid.app/com.mizuvoip.mizudroid.app.TabAct",
       "existing_drawable": "generic_dialer",
       "name": "MizuDroid",
@@ -313,6 +308,13 @@
       "id": "tz.co.wadau.nyimbozakristo/tz.co.wadau.nyimbozakristo.SplashScreenActivity",
       "existing_drawable": "apple_music",
       "name": "Nyimbo za Kristo"
+    },
+    {
+      "id": "com.mp3player.musicplayer.offlinemusicplayer.mp3music/com.mp3player.musicplayer.offlinemusicplayer.mp3music.newUI.presentation.activities.EntranceActivity",
+      "existing_drawable": "apple_music",
+      "name": "Offline Music Player",
+      "installs": "1,000,000+",
+      "drawable": "offline_music_player"
     }
   ]
 }

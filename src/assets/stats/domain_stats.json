@@ -1,14 +1,14 @@
 {
   "com": {
     "requests": 870,
-    "done": 6833,
-    "total": 7703,
+    "done": 6836,
+    "total": 7706,
     "global": 0,
     "global_installs": 0
   },
   "org": {
-    "requests": 60,
-    "done": 937,
+    "requests": 59,
+    "done": 938,
     "total": 997,
     "global": 0,
     "global_installs": 0
@@ -76,19 +76,19 @@
     "global": 162,
     "global_installs": 2578771225
   },
-  "us": {
-    "requests": 158,
-    "done": 11,
-    "total": 169,
-    "global": 158,
-    "global_installs": 1891598065
-  },
   "io": {
     "requests": 39,
     "done": 129,
     "total": 168,
     "global": 0,
     "global_installs": 0
+  },
+  "us": {
+    "requests": 156,
+    "done": 11,
+    "total": 167,
+    "global": 156,
+    "global_installs": 1891598065
   },
   "mx": {
     "requests": 130,
@@ -538,6 +538,13 @@
     "global": 0,
     "global_installs": 0
   },
+  "chat": {
+    "requests": 0,
+    "done": 7,
+    "total": 7,
+    "global": 0,
+    "global_installs": 0
+  },
   "cu": {
     "requests": 0,
     "done": 7,
@@ -584,13 +591,6 @@
     "requests": 0,
     "done": 7,
     "total": 7,
-    "global": 0,
-    "global_installs": 0
-  },
-  "chat": {
-    "requests": 0,
-    "done": 6,
-    "total": 6,
     "global": 0,
     "global_installs": 0
   },
@@ -1267,8 +1267,8 @@
     "global_installs": 0
   },
   "s1m": {
-    "requests": 1,
-    "done": 1,
+    "requests": 0,
+    "done": 2,
     "total": 2,
     "global": 0,
     "global_installs": 0

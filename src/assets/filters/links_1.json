@@ -328,6 +328,17 @@
       ]
     },
     {
+      "id": "com.orgzly/com.orgzly.android.ui.MainActivity",
+      "existing_drawable": "orgzly",
+      "name": "Orgzly",
+      "components": [
+        "com.orgzly/com.orgzly.android.ui.LauncherActivity",
+        "com.orgzly/com.orgzly.android.ui.MainActivity"
+      ],
+      "installs": "100,000+",
+      "drawable": "orgzly"
+    },
+    {
       "id": "com.grice.dialer/com.grice.dialer.icon.Default",
       "existing_drawable": "generic_dialer",
       "name": "Phone",
@@ -501,13 +512,6 @@
       "id": "com.huaqin.FM/com.huaqin.FM.FM",
       "existing_drawable": "generic_fm_radio",
       "name": "Asus FM Radio"
-    },
-    {
-      "id": "com.musicplayer.playermusic/com.musicplayer.playermusic.activities.AudifyStartActivity",
-      "existing_drawable": "just_player",
-      "name": "Audify Player",
-      "installs": "50,000,000+",
-      "drawable": "audify_player"
     }
   ]
 }

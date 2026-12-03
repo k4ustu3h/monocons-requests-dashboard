@@ -5,6 +5,13 @@
   "total_batches": 7,
   "links": [
     {
+      "id": "com.musicplayer.playermusic/com.musicplayer.playermusic.activities.AudifyStartActivity",
+      "existing_drawable": "just_player",
+      "name": "Audify Player",
+      "installs": "50,000,000+",
+      "drawable": "audify_player"
+    },
+    {
       "id": "com.awystudio.awplayer/com.awystudio.awplayer.activities.AllowAccessActivity",
       "existing_drawable": "just_player",
       "name": "AW Player",
@@ -183,13 +190,6 @@
       "drawable": "dark_evo"
     },
     {
-      "id": "chat.delta/org.thoughtcrime.securesms.RoutingActivity",
-      "existing_drawable": "delta_chat",
-      "name": "Delta Chat",
-      "installs": "1,000,000+",
-      "drawable": "delta_chat"
-    },
-    {
       "id": "com.dmholdings.denonremoteapp/com.dmholdings.remoteapp.Startup",
       "existing_drawable": "just_player",
       "name": "Denon Remote"
@@ -306,13 +306,6 @@
       "drawable": "fintunes"
     },
     {
-      "id": "com.smartpdf.reader/com.smartpdf.reader.Activities.ActivityOnBoarding",
-      "existing_drawable": "generic_pdf_file",
-      "name": "Flex PDF Reader",
-      "installs": "50,000+",
-      "drawable": "flex_pdf_reader"
-    },
-    {
       "id": "mobi.appplus.calculator.plus/mobi.appplus.calculator.plus.MainActivity",
       "existing_drawable": "generic_calculator_plus_minus_multi_equal",
       "name": "FlexCalc",
@@ -321,6 +314,11 @@
     },
     {
       "id": "com.freemusic.offline.bus/com.project.gugu.music.ui.activity.SplashActivity",
+      "existing_drawable": "apple_music",
+      "name": "Free Music"
+    },
+    {
+      "id": "com.yy.musicfm.global/com.project.gugu.music.ui.activity.SplashActivity",
       "existing_drawable": "apple_music",
       "name": "Free Music"
     }
