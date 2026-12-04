@@ -9,7 +9,7 @@ Included:
 - Deep-linking via URL parameters for shared filter, view, sort, and tool-page states.
 - Client-side ZIP generation with `appfilter.xml`, `icontool_commands.txt`, `filter_config.json`, and source icons.
 - Material Design 3 (M3) inspired UI with keyboard navigation and accessible menus/tooltips.
-- Local Python scripts for data enrichment (Play Store metadata for requests and links), pruning, tagging (`in_lawnicons`, `links`), and build-time QA.
+- Local Python scripts for data enrichment (Play Store metadata for requests and links), pruning, tagging; (`in_lawnicons`, `links`) QA data is synced from Monocons.
 - Local, lazily loaded `fflate` for ZIP compression.
 
 Excluded (non-goals):
@@ -40,7 +40,7 @@ Excluded (non-goals):
 - **Critical (before first render):** `requests.json`, `assets/filters/*.json` (`links` initially fetches `links_requested.json` + `links_1.json`), `assets/stats/sets_stats.json`, `domain_stats.json`, `activity_stats.json`, then `idMap`, `appTags`, `filterMetadata`, and synthetic `isLinkOnly` entries from initial `links` batches.
 - **URL resolution:** `Data.loadUrlState()` runs before any render. If the URL genuinely needs graphs (`regex` with text, `q=scr-N`, `view=screens`, `tab=homescreens`), `Data.loadGraphData()` is awaited before `UI.init()`.
 - **First paint:** `UI.init()` renders the first batch immediately after critical data (and required graphs) are ready.
-- **Deferred:** scheduled after the first frame via `requestIdleCallback` (fallback `setTimeout`): graph datasets (`loadGraphData()`), optional stats (`fulfillment_history.json`, `trending_baseline.json`), review issues, and dual appfilters (`assets/appfilter.xml` and `assets/lawnicons_appfilter.xml`, followed by `Data.resolveLinkedComponents()`). A single `UI.refreshAfterDeferredData()` updates cards/badges and re-renders while preserving `renderedCount` and scroll position.
+- **Deferred:** scheduled after the first frame via `requestIdleCallback` (fallback `setTimeout`): graph datasets (`loadGraphData()`), optional stats (`fulfillment_history.json`, `trending_baseline.json`), the low-quality report, and dual appfilters (`assets/appfilter.xml` and `assets/lawnicons_appfilter.xml`, followed by `Data.resolveLinkedComponents()`). A single `UI.refreshAfterDeferredData()` updates cards/badges and re-renders while preserving `renderedCount` and scroll position.
 - **On demand / Staggered scroll:** `excluded_packages.json` is fetched and memoized by `Data.getDynamicMatches()`. Remaining `links` batches (`assets/filters/links_2.json` … `links_N.json`) are loaded lazily on scroll via `UI.handleLinksScrollLoad()` → `Data.loadNextLinksBatch()` when the `links` filter or text search is active. Failures in optional datasets are non-fatal.
 
 ### Data Files
@@ -58,8 +58,8 @@ Excluded (non-goals):
 - `assets/stats/activity_stats.json`: activity card.
 - `assets/stats/fulfillment_history.json`: icons/day for the activity card.
 - `assets/stats/trending_baseline.json`: `trending` sort deltas.
-- `assets/qa_issues/review_issues.json`: low-quality badge and QA page.
-- `assets/qa_issues/review_pass.json`, `assets/qa_issues/svgs/`: build-time QA data and Monocons SVGs (SVGs are also rendered for `existing_drawable` and library previews).
+- `assets/low-quality-icons/low-quality-icons.json`: problem icon report copied from Monocons; powers the low-quality badge and QA page. The Monocons `Low Quality Icons` workflow owns the source data.
+- `assets/svgs/`: build-time mirror of Lawnicons SVGs (SVGs are also rendered for `existing_drawable` and library previews).
 - `assets/dead_links.json`: build-time input for `scripts/dump_play_info.py` and `scripts/dump_play_info_links.py`, not fetched by the dashboard.
 - `assets/stats/creation_odds.json`: legacy analytics file on disk, unused by the dashboard runtime.
 
@@ -227,7 +227,7 @@ Error Handling:
 
 - **Primary data:** `requests.json`.
 - **Filters:** `CONFIG.data.filters` defines load and display order (`plan`, `supported`, `redesign`, `easy`, `foss`, `nameinuse`, `match`, `stale`, `in_lawnicons`, `links`, `unlabeled`); each filter uses `assets/filters/<id>.json` except synthesized `plan`, computed `unlabeled`, and staggered `links` (`links_requested.json` + `links_<n>.json`).
-- **Analytics:** `sets_stats.json` (popularity), `domain_stats.json` (domain card/tooltips), `activity_stats.json` (activity card), `fulfillment_history.json` (icons/day, TTF), `trending_baseline.json` (trending sort), `review_issues.json` (QA badge/page), plus `roi_score` and `priority` on `requests.json` entries (priority chart / impact sort).
+- **Analytics:** `sets_stats.json` (popularity), `domain_stats.json` (domain card/tooltips), `activity_stats.json` (activity card), `fulfillment_history.json` (icons/day, TTF), `trending_baseline.json` (trending sort), `low-quality-icons/low-quality-icons.json` (QA badge/page).
 - **Graphs & AppFilters:** `requests_graph.json` and `screens_graph.json` power geo prefixes, screen searches, and regex domain matching; `appfilter.xml` and `lawnicons_appfilter.xml` power existing-icon checks and multi-component linking.
 - **Automation & Enrichment:** `.github/workflows/prune_requests.yml` orchestrates `fetch_emails.py`, `email_parser.py`, `save_trending_baseline.py`, `prune_requests.py`, `generate_auto_tags.py`, `update_foss_tags.py`, `generate_lawnicons_tags.py`, `dump_play_info_links.py`, and `incremental_review.py` alongside `monocons-android` SVGs.
 - **Local UI persistence:** `localStorage` keys `monocons_contribution*`; selected rows are runtime-only.
@@ -259,7 +259,7 @@ Error Handling:
 
 Allowed:
 - UI polish and M3 alignment.
-- New local-only Python scripts for data cleaning, Play Store enrichment, and QA.
+- New local-only Python scripts for data cleaning (QA data comes from Monocons).
 - New filter definitions: add the ID to `CONFIG.data.filters`, provide `assets/filters/<id>.json`, and update metadata/UI labels.
 
 Requires explicit approval:

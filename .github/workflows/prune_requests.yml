@@ -23,7 +23,7 @@ jobs:
           python-version: "3.13"
 
       - name: Install dependencies
-        run: pip install requests google-play-scraper lxml Pillow svgelements
+        run: pip install requests google-play-scraper lxml Pillow
 
       - name: Fetch new emails
         env:
@@ -59,18 +59,27 @@ jobs:
         id: dump_links
         run: python scripts/dump_play_info_links.py
 
-      - name: Clone Monocons SVGs
+      - name: Sync low quality icon report
         run: |
-          git clone --depth 1 --filter=blob:none --sparse https://github.com/k4ustu3h/monocons-android.git monocons-temp
-          cd monocons-temp
-          git sparse-checkout set svgs
-          cd ..
-          mkdir -p src/assets/qa_issues/svgs
-          cp -r monocons-temp/svgs/* src/assets/qa_issues/svgs/
-          rm -rf monocons-temp
+          mkdir -p src/assets/low-quality-icons
+          branch="actions/low-quality-icons"
+          report="src/assets/low-quality-icons/low-quality-icons.json"
+          if git -C monocons-android ls-remote --exit-code --heads origin "$branch" >/dev/null 2>&1; then
+            git -C monocons-android fetch --no-tags --depth=1 origin "$branch"
+            git -C monocons-android show FETCH_HEAD:low-quality-icons.json > "$report.tmp"
+            mv "$report.tmp" "$report"
+            echo "Using the accumulated report from $branch."
+          elif [ -f monocons-android/low-quality-icons.json ]; then
+            cp monocons-android/low-quality-icons.json "$report"
+            echo "Using the merged report from main."
+          else
+            echo "Monocons does not publish low-quality-icons.json yet; keeping the existing copy."
+          fi
 
-      - name: Run incremental review
-        run: python scripts/incremental_review.py
+      - name: Sync Monocons SVGs
+        run: |
+          mkdir -p src/assets/svgs
+          rsync -a --delete monocons-android/svgs/ src/assets/svgs/
 
       - name: Commit and push changes
         if: steps.parse_emails.outputs.emails_parsed == 'true' || steps.prune_requests.outputs.requests_changed == 'true' || steps.dump_links.outputs.links_changed == 'true' || github.event_name == 'workflow_dispatch'
