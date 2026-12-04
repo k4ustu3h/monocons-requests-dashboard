@@ -33,6 +33,38 @@
     {
       "id": "remix.myplayer/remix.myplayer.ui.activity.ComposeActivity",
       "existing_drawable": "music_player"
+    },
+    {
+      "id": "com.bintianqi.owndroid/com.bintianqi.owndroid.AliasActivity",
+      "existing_drawable": "netguard"
+    },
+    {
+      "id": "com.pavelrekun.skit/com.pavelrekun.skit.navigation.NavigationActivity",
+      "existing_drawable": "skit"
+    },
+    {
+      "id": "com.duolingo/com.duolingo.app.StreakSaverLauncher4",
+      "existing_drawable": "duolingo"
+    },
+    {
+      "id": "com.demonlab.lune/com.demonlab.lune.MainActivityDynamic",
+      "existing_drawable": "lune"
+    },
+    {
+      "id": "com.maxrave.simpmusic/com.maxrave.simpmusic.AppIconLiquidGlass",
+      "existing_drawable": "simpmusic"
+    },
+    {
+      "id": "com.apkmirror.helper.prod/com.apkmirror.presentation.MainActivity",
+      "existing_drawable": "apkmirror_installer"
+    },
+    {
+      "id": "com.privateinternetaccess.android/com.kape.vpn.MainActivity",
+      "existing_drawable": "pia"
+    },
+    {
+      "id": "deezer.android.app/com.deezer.android.ui.activity.LauncherActivityTeal",
+      "existing_drawable": "deezer"
     }
   ]
 }

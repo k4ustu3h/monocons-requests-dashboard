@@ -39,11 +39,6 @@
       "name": "OTR Speed Calculator"
     },
     {
-      "id": "com.bintianqi.owndroid/com.bintianqi.owndroid.AliasActivity",
-      "existing_drawable": "netguard",
-      "name": "OwnDroid"
-    },
-    {
       "id": "com.xsdev.pdfreader.pdfeditor.pdf.document/com.rpdev.docreadermainV2.SplashActivity",
       "existing_drawable": "generic_pdf_file",
       "name": "PDF Editor",
@@ -118,13 +113,6 @@
       "id": "com.dynamixsoftware.printershare.amazon/com.dynamixsoftware.printershare.ActivityMain",
       "existing_drawable": "generic_printer",
       "name": "PrinterShare"
-    },
-    {
-      "id": "com.privateinternetaccess.android/com.kape.vpn.MainActivity",
-      "existing_drawable": "pia",
-      "name": "Private Internet Access VPN",
-      "installs": "10,000,000+",
-      "drawable": "private_internet_access_vpn"
     },
     {
       "id": "com.tencent.iglite/com.epicgames.ue4.SplashActivity",
@@ -315,6 +303,20 @@
       "name": "SoloPro",
       "installs": "1,000,000+",
       "drawable": "solopro"
+    },
+    {
+      "id": "com.getsteven.app/com.getsteven.app.screens.home.view.BaseActivity",
+      "existing_drawable": "walloo",
+      "name": "Steven",
+      "installs": "100,000+",
+      "drawable": "steven"
+    },
+    {
+      "id": "com.angkorworld.note/com.angkorworld.memo.activities.MainActivity",
+      "existing_drawable": "samsung_notes",
+      "name": "Sticky Notepad",
+      "installs": "1,000,000+",
+      "drawable": "sticky_notepad"
     }
   ]
 }

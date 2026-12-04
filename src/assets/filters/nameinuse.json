@@ -137,6 +137,30 @@
     {
       "id": "com.coloros.gamespaceui/com.coloros.gamespaceui.activity.StartActivity",
       "existing_drawable": "gamespace"
+    },
+    {
+      "id": "com.example.glass_calc_1/com.example.glass_calc_1.MainActivity",
+      "existing_drawable": "generic_calculator_minus_multi_plus_equal"
+    },
+    {
+      "id": "com.tencent.tim/com.tencent.mobileqq.activity.SplashActivity",
+      "existing_drawable": "tim"
+    },
+    {
+      "id": "all.in.one.calculator/io.flutter.embedding.android.FlutterActivity",
+      "existing_drawable": "generic_calculator_minus_multi_plus_equal"
+    },
+    {
+      "id": "com.oasisfeng.island.fdroid/com.oasisfeng.island.MainActivity",
+      "existing_drawable": "island"
+    },
+    {
+      "id": "fi.kfc.order.app/fi.kfc.order.app.MainActivity",
+      "existing_drawable": "kfc"
+    },
+    {
+      "id": "com.rubenmayayo.reddit/com.rubenmayayo.reddit.ui.submissions.subreddit.MainActivity",
+      "existing_drawable": "boost"
     }
   ]
 }
