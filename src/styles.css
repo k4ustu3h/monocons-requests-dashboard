@@ -1247,6 +1247,39 @@ select:hover,
 	margin: 0;
 }
 
+.qa-card-info {
+	cursor: default;
+	grid-column: 1 / -1;
+}
+
+.qa-card-info:hover {
+	background: var(--surface-container-low);
+}
+
+.qa-card-info .qa-icon-tile svg {
+	width: 40px;
+	height: 40px;
+	color: var(--on-surface-variant);
+}
+
+.qa-card-info .qa-problems .screen-card-description {
+	color: var(--on-surface-variant);
+	font-size: 12px;
+	line-height: 1.4;
+}
+
+.qa-icon-tile {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 100%;
+	height: 112px;
+	flex-shrink: 0;
+	margin-bottom: var(--space-lg);
+	background: var(--surface-container-highest);
+	border-radius: var(--shape-small);
+}
+
 .qa-filename {
 	font-size: 12px;
 	font-weight: 600;
@@ -1254,6 +1287,27 @@ select:hover,
 	text-align: center;
 	word-break: break-all;
 	padding: var(--space-xs) 0;
+}
+
+.qa-card-name {
+	width: 100%;
+	min-width: 0;
+	margin-bottom: var(--space-xs);
+}
+
+.qa-card-name > span {
+	flex: 1 1 auto;
+	min-width: 0;
+	overflow-wrap: anywhere;
+	line-height: 1.25;
+}
+
+.qa-problems {
+	display: flex;
+	flex-direction: column;
+	gap: var(--space-xs);
+	width: 100%;
+	text-align: left;
 }
 
 .qa-issues {
