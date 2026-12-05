@@ -3682,14 +3682,6 @@ const UI = {
           return;
         }
 
-        if (action === 'low-quality-filter-clear') {
-          if (App.state.lowQualityFilters.size === 0) return;
-          App.state.lowQualityFilters.clear();
-          this.renderLowQualityResults();
-          Data.syncUrlState();
-          return;
-        }
-
         if (action === 'regex-suggestion') {
           const value = actionEl.dataset.value;
           if (!value) return;
@@ -4869,10 +4861,6 @@ const UI = {
       `;
     }).join('');
 
-    const clearButton = active.size > 0
-      ? `<button type="button" class="chip qa-filter-clear" data-action="low-quality-filter-clear">Clear filters</button>`
-      : '';
-
     let html = `
       <div class="card add-home-screen-card qa-card-info">
         <div class="card-header">
@@ -4882,7 +4870,6 @@ const UI = {
       </div>
       <div class="qa-filter-bar">
         <div class="qa-filter-chips">${filterButtons}</div>
-        ${clearButton}
       </div>
     `;
 
