@@ -57,23 +57,11 @@
       "name": "Mobile Cloner"
     },
     {
-      "id": "com.bintianqi.owndroid/com.bintianqi.owndroid.AliasActivity",
-      "existing_drawable": "netguard",
-      "name": "OwnDroid"
-    },
-    {
       "id": "com.paperknife.app/com.paperknife.app.MainActivity",
       "existing_drawable": "paperknife",
       "name": "PaperKnife",
       "installs": "10,000+",
       "drawable": "paperknife"
-    },
-    {
-      "id": "com.privateinternetaccess.android/com.kape.vpn.MainActivity",
-      "existing_drawable": "pia",
-      "name": "PIA VPN",
-      "installs": "10,000,000+",
-      "drawable": "private_internet_access_vpn"
     },
     {
       "id": "com.vivo.soundrecorder/com.android.activity.ReclistActivity",
