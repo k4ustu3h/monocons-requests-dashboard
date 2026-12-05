@@ -58,7 +58,7 @@ Excluded (non-goals):
 - `assets/stats/activity_stats.json`: activity card.
 - `assets/stats/fulfillment_history.json`: icons/day for the activity card.
 - `assets/stats/trending_baseline.json`: `trending` sort deltas.
-- `assets/low-quality-icons/low-quality-icons.json`: problem icon report copied from Monocons; powers the low-quality badge and QA page. The Monocons `Low Quality Icons` workflow owns the source data.
+- `assets/low-quality-icons.json`: problem icon report copied from Monocons; powers the low-quality badge and QA page. The Monocons `Low Quality Icons` workflow owns the source data.
 - `assets/svgs/`: build-time mirror of Lawnicons SVGs (SVGs are also rendered for `existing_drawable` and library previews).
 - `assets/dead_links.json`: build-time input for `scripts/dump_play_info.py` and `scripts/dump_play_info_links.py`, not fetched by the dashboard.
 - `assets/stats/creation_odds.json`: legacy analytics file on disk, unused by the dashboard runtime.
@@ -227,7 +227,7 @@ Error Handling:
 
 - **Primary data:** `requests.json`.
 - **Filters:** `CONFIG.data.filters` defines load and display order (`plan`, `supported`, `redesign`, `easy`, `foss`, `nameinuse`, `match`, `stale`, `in_lawnicons`, `links`, `unlabeled`); each filter uses `assets/filters/<id>.json` except synthesized `plan`, computed `unlabeled`, and staggered `links` (`links_requested.json` + `links_<n>.json`).
-- **Analytics:** `sets_stats.json` (popularity), `domain_stats.json` (domain card/tooltips), `activity_stats.json` (activity card), `fulfillment_history.json` (icons/day, TTF), `trending_baseline.json` (trending sort), `low-quality-icons/low-quality-icons.json` (QA badge/page).
+- **Analytics:** `sets_stats.json` (popularity), `domain_stats.json` (domain card/tooltips), `activity_stats.json` (activity card), `fulfillment_history.json` (icons/day, TTF), `trending_baseline.json` (trending sort), `low-quality-icons.json` (QA badge/page).
 - **Graphs & AppFilters:** `requests_graph.json` and `screens_graph.json` power geo prefixes, screen searches, and regex domain matching; `appfilter.xml` and `lawnicons_appfilter.xml` power existing-icon checks and multi-component linking.
 - **Automation & Enrichment:** `.github/workflows/prune_requests.yml` orchestrates `fetch_emails.py`, `email_parser.py`, `save_trending_baseline.py`, `prune_requests.py`, `generate_auto_tags.py`, `update_foss_tags.py`, `generate_lawnicons_tags.py`, `dump_play_info_links.py`, and `incremental_review.py` alongside `monocons-android` SVGs.
 - **Local UI persistence:** `localStorage` keys `monocons_contribution*`; selected rows are runtime-only.
