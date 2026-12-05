@@ -29,7 +29,7 @@ Excluded (non-goals):
 - **Server-side validation:** none; run locally with any static server, e.g. `python3 -m http.server 8765 --directory src`.
 
 ### High-Level Structure
-- **Bootstrap:** `src/index.html` loads `lint_icons.js` and `script.js`. `Data.init()` runs immediately; `UI.init()` performs the first render.
+- **Bootstrap:** `src/index.html` loads `script.js`. `Data.init()` runs immediately; `UI.init()` performs the first render.
 - **Data Layer:** `App.data` holds `requests.json` apps alongside link-only synthetic `AppEntry` items merged from `links_*.json`. Auxiliary datasets are split into critical, deferred, and on-demand/scroll-loaded phases (see below).
 - **State Layer:** Runtime state is centralized in `App.state` with lookup maps (`idMap`, `appTags`, `filterMetadata`, `existingSvgs`), derived indices (`_geoPrefixById`, `_issueByComponent`), dual appfilters (`existingIcons` and `lawniconsIcons`), staggered `links` pagination state (`linksBatchIndex`, `linksTotalBatches`, `linksLoading`), analytics tables, and URL-backed UI mode.
 - **Namespace Layer:** Top-level objects: `App`, `Utils`, `Templates`, `Components`, `Actions`, `Data`, `UI`. `Components` contains `Toast` and `Tooltip`. `Heuristics` is currently a placeholder.
@@ -58,7 +58,7 @@ Excluded (non-goals):
 - `assets/stats/activity_stats.json`: activity card.
 - `assets/stats/fulfillment_history.json`: icons/day for the activity card.
 - `assets/stats/trending_baseline.json`: `trending` sort deltas.
-- `assets/low-quality-icons.json`: problem icon report copied from Monocons; powers the low-quality badge and QA page. The Monocons `Low Quality Icons` workflow owns the source data.
+- `assets/low-quality-icons.json`: problem icon report copied from Monocons; powers the low-quality badge and QA page. Each icon entry carries machine rule IDs (`problems`), human-readable labels (`problem_names`), and detailed linter `feedback`. The Monocons `Low Quality Icons` workflow owns the source data.
 - `assets/svgs/`: build-time mirror of Lawnicons SVGs (SVGs are also rendered for `existing_drawable` and library previews).
 - `assets/dead_links.json`: build-time input for `scripts/dump_play_info.py` and `scripts/dump_play_info_links.py`, not fetched by the dashboard.
 - `assets/stats/creation_odds.json`: legacy analytics file on disk, unused by the dashboard runtime.
@@ -123,7 +123,8 @@ Each filter file is an object with `label`, `description`, and an array under th
 | `sort` | Any key from `UI.sortOptions` (including `roi-desc` / `roi-asc`); screens view uses `UI.screenSortOptions` |
 | `regex` | `1` enables regex mode |
 | `filters` | Comma-separated active filter IDs |
-| `page` | `low-quality-icons`, `contribution-plan`, `icon-review` |
+| `problem` | Comma-separated problem rule IDs filtered on the low-quality page |
+| `page` | `low-quality-icons`, `contribution-plan` |
 | `tab` | `requests` (default) or `homescreens` |
 
 There is no `geo` URL parameter. Geo information is derived from `requests_graph` into `App.state._geoPrefixById` and shown as row prefixes; there is no separate geo-batch mode.
@@ -131,10 +132,9 @@ There is no `geo` URL parameter. Geo information is derived from `requests_graph
 ### UI Modes
 - **Main tabs:** `requests` and `homescreens`. `view=screens` also selects the screens presentation.
 - **Views:** `list`, `grid`, `screens` (separate `screenSort` state).
-- **Tool pages:** low-quality QA, contribution plan, icon review. These replace the main content; `page` records the active one.
+- **Tool pages:** low-quality QA and contribution plan. These replace the main content; `page` records the active one.
 - **Contribution plan:** stored in `localStorage` keys `monocons_contribution`, `monocons_contribution_overrides`, `monocons_contribution_active`; entries receive the `plan` tag.
 - **Bundle action mode:** `App.state.actionMode` is `new` (include `_icons/` in ZIP) or `link` (metadata only).
-- **Icon review:** uses the browser port `src/lint_icons.js` (rules C01, C07, C10, C11, O01 for 192×192 monochrome SVGs) and allows importing an `appfilter.xml`.
 
 ### Dependency Rules
 Allowed:
@@ -219,7 +219,7 @@ Error Handling:
   - Verify `in_lawnicons` and `links` filters: multi-component AppFilter copying across `appfilter.xml` and `lawnicons_appfilter.xml`, linked-component count in Requests column, staggered `links_2+` batch loading on scroll without duplicate rows, and Play Store `installs` display.
   - Verify priority chart rendering and `roi-desc` / `roi-asc` impact sorting.
   - Verify screens view sorting, home-screen cards/images, and tab switching.
-  - Verify low-quality badge, contribution plan persistence/import, and icon-review linting.
+  - Verify low-quality badge, contribution plan persistence/import.
   - Verify ZIP contents for both flows (`new` and `link` in the selection flow) and matching filenames in `_icons/`, `appfilter.xml`, and `icontool_commands.txt`.
   - Verify popovers, horizontal scroll, and touch targets below 640px.
 
