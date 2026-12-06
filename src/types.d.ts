@@ -13,6 +13,12 @@ declare global {
     apps: AppEntry[];
   }
 
+  interface HomeScreenEntry {
+    author: string;
+    image: string;
+    description?: string;
+  }
+
   interface AppEntry {
     drawable: string;
     label: string;
@@ -21,13 +27,18 @@ declare global {
     firstAppearance: number;
     lastRequested: number;
     installs?: string;
-    roi_score?: number;
     priority?: string;
     isLinkOnly?: boolean;
-    components?: string[];
+    roi_score?: number;
   }
 
-  type SortKeys = 'name' | 'req' | 'odds' | 'install' | 'time';
+  type SortKeys =
+    | 'name'
+    | 'req'
+    | 'roi'
+    | 'points'
+    | 'install'
+    | 'time';
 
   interface FilterMetadata {
     label: string;
@@ -37,14 +48,10 @@ declare global {
   interface FilterContents {
     id: string;
     existing_drawable: string;
-    name?: string;
-    drawable?: string;
-    installs?: string;
-    components?: string[];
   }
 
   interface Filter extends FilterMetadata {
-    [key: string]: string | (string | FilterContents)[] | undefined;
+    [key: string]: string | FilterContents[] | undefined;
   }
 
   interface Icon {
@@ -91,12 +98,14 @@ declare global {
     requests: number;
     done: number;
     total: number;
+    global: number;
+    global_installs: number;
   }
 
   type DomainStats = {
-    _population: Record<string, number>;
+    _population?: Record<string, number>;
   } & {
-    [key: string]: DomainStatistic;
+    [key: string]: DomainStatistic | Record<string, number>;
   };
 
   interface FulfillmentHistory {
@@ -153,9 +162,15 @@ declare global {
 
   interface AppState {
     /** The current display layout mode. */
-    view: 'list' | 'grid';
+    view: 'list' | 'grid' | 'screens';
     /** The current sorting key and direction (e.g., "req-desc"). */
     sort: string;
+    /** Sorting key and direction used by the screens view. */
+    screenSort: string;
+    /** Sorting key and direction used by the contributor leaderboard. */
+    contributorSort: string;
+    /** Currently selected main tab. */
+    activeTab: 'requests' | 'screens' | 'top-icon-creators' | 'homescreens';
     /** The current search query string. */
     search: string;
     /** Whether the search query should be treated as a Regular Expression. */
@@ -182,12 +197,16 @@ declare global {
     existingIcons: Icon[];
     /** Screen membership graph used by screen and regex searches. */
     screensData: Record<string, string[]>;
+    /** Community home-screen submissions loaded from entries.json. */
+    homeScreensData: HomeScreenEntry[];
+    /** Monotonic token used to discard stale home-screen render callbacks. */
+    homeRenderId: number;
     /** Component-to-component request graph used by geo and regex searches. */
     requestsGraph: Record<string, Record<string, number>>;
     /** Memoized icontool commands for dynamic package matches. */
-    _dynamicMatchesCache?: string[] | null;
+    _dynamicMatchesCache: string[] | null;
     /** Precomputed component ID -> geo prefix used by list rows. */
-    _geoPrefixById?: Map<string, string> | null;
+    _geoPrefixById: Map<string, string> | null;
 
     // Actions & Contributions
     /** The current action state or mode. */
@@ -208,10 +227,8 @@ declare global {
     // Statistics & Deltas
     /** Statistical data aggregated by specific sets. */
     setsStats: Record<string, number>;
-    /** Odds/probabilities array related to creation metrics. */
-    creationOdds: CreationOdds[];
     /** Aggregated domain-specific metrics. */
-    domainStats: DomainStats | Record<string, never>;
+    domainStats: DomainStats;
     /** The current mode for displaying domain stats (e.g., "requests"). */
     domainStatsMode: string;
     /** Historical or timeline array tracking application activity. */
