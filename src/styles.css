@@ -106,10 +106,6 @@
 		rgba(0, 0, 0, 0.2) 0px 3px 5px -1px,
 		rgba(0, 0, 0, 0.14) 0px 6px 10px 0px,
 		rgba(0, 0, 0, 0.12) 0px 1px 18px 0px;
-	--elevation-4:
-		rgba(0, 0, 0, 0.2) 0px 5px 5px -3px,
-		rgba(0, 0, 0, 0.14) 0px 8px 10px 1px,
-		rgba(0, 0, 0, 0.12) 0px 3px 14px 2px;
 	--elevation-5:
 		rgba(0, 0, 0, 0.2) 0px 7px 8px -4px,
 		rgba(0, 0, 0, 0.14) 0px 12px 17px 2px,
@@ -457,7 +453,6 @@ button.input-icon.active {
 	height: 88px;
 	flex-shrink: 0;
 	outline: none;
-	cursor: crosshair;
 }
 
 #priorityPie:focus-visible {
@@ -1205,8 +1200,9 @@ select:hover,
 }
 
 .qa-container {
-	columns: 5 200px;
-	column-gap: var(--space-sm);
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+	gap: var(--space-sm);
 	padding-bottom: 104px;
 }
 
@@ -1214,13 +1210,12 @@ select:hover,
 	display: flex;
 	flex-direction: column;
 	align-items: center;
+	justify-content: flex-start;
 	width: 100%;
 	height: auto;
 	min-height: 80px;
 	padding: 16px;
-	gap: 12px;
-	break-inside: avoid;
-	margin-bottom: var(--space-sm);
+	gap: 0;
 	background: var(--surface-container-low);
 	border-radius: var(--shape-small);
 	cursor: pointer;
@@ -1548,8 +1543,7 @@ select:hover,
 
 .item-sub {
 	color: var(--on-surface-variant);
-	font-size: 12px;
-	font-family: monospace;
+	font-size: 15px;
 	white-space: nowrap;
 	overflow: hidden;
 	text-overflow: ellipsis;
@@ -1624,6 +1618,7 @@ select:hover,
 .trend-indicator {
 	color: var(--on-pine-container);
 }
+
 /* Actions */
 .actions-col {
 	display: flex;
@@ -1658,7 +1653,6 @@ select:hover,
 	height: 24px;
 	object-fit: contain;
 }
-
 /* Checkbox (M3 Style) */
 input[type="checkbox"] {
 	appearance: none;
@@ -2115,7 +2109,6 @@ input[type="checkbox"]:indeterminate::after {
 /* =========================================
    10. ICON LIBRARY RESULTS
    ========================================= */
-
 .icon-library-results {
 	margin-bottom: var(--space-lg);
 }
@@ -2233,7 +2226,6 @@ input[type="checkbox"]:indeterminate::after {
 /* =========================================
    11. SCREENS
    ========================================= */
-
 .screens-grid {
 	position: relative;
 }
