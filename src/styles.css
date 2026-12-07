@@ -1940,7 +1940,7 @@ input[type="checkbox"]:indeterminate::after {
 }
 
 .sb-action-btn:hover {
-	background: var(--primary-fixed);
+	background: var(--secondary);
 }
 
 .sb-action-btn svg {
