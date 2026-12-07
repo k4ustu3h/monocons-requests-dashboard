@@ -1,7 +1,2254 @@
 {
   "version": 1,
-  "linter_sha256": "f88a5004dc3ec58b5df5d749e6278e35680c3881ed78fb957065d3d3047b35f9",
-  "files": {
+  "updated_at": "2026-12-07T12:25:05Z",
+  "criteria": "Same as the review bot: every FAIL finding, plus REVIEW findings for Q04. Naming issues are excluded.",
+  "summary": {
+    "total_icons": 2305,
+    "checked_icons": 2305,
+    "problem_icons": 169,
+    "groups": {
+      "C02": 139,
+      "C02O01": 2,
+      "C02Q04": 8,
+      "C04": 3,
+      "C07": 1,
+      "O01": 5,
+      "Q04": 11
+    },
+    "start_file": "_1111.svg",
+    "last_file": "zulip.svg",
+    "complete": true
+  },
+  "icons": [
+    {
+      "file": "adobe_express.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×153.9 px"
+      ]
+    },
+    {
+      "file": "alt.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×152.2 px"
+      ]
+    },
+    {
+      "file": "ambient_music_mod.svg",
+      "group": "C02Q04",
+      "problems": [
+        "C02",
+        "Q04"
+      ],
+      "problem_names": [
+        "Icon size",
+        "Alignment"
+      ],
+      "feedback": [
+        "icon size: 108×99 px",
+        "alignment: off"
+      ]
+    },
+    {
+      "file": "amuse.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×152.1 px"
+      ]
+    },
+    {
+      "file": "android_beta_feedback.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×137.1 px"
+      ]
+    },
+    {
+      "file": "ant_radio_service.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×151.8 px"
+      ]
+    },
+    {
+      "file": "any_do.svg",
+      "group": "C02Q04",
+      "problems": [
+        "C02",
+        "Q04"
+      ],
+      "problem_names": [
+        "Icon size",
+        "Alignment"
+      ],
+      "feedback": [
+        "icon size: 85.5×62.6 px",
+        "alignment: off"
+      ]
+    },
+    {
+      "file": "app_manager_fm.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×123.2 px"
+      ]
+    },
+    {
+      "file": "arrows.svg",
+      "group": "C02Q04",
+      "problems": [
+        "C02",
+        "Q04"
+      ],
+      "problem_names": [
+        "Icon size",
+        "Alignment"
+      ],
+      "feedback": [
+        "icon size: 141.5×139.4 px",
+        "alignment: off"
+      ]
+    },
+    {
+      "file": "artflow.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×153.9 px"
+      ]
+    },
+    {
+      "file": "asus_clock.svg",
+      "group": "C02Q04",
+      "problems": [
+        "C02",
+        "Q04"
+      ],
+      "problem_names": [
+        "Icon size",
+        "Alignment"
+      ],
+      "feedback": [
+        "icon size: 116.1×44.1 px",
+        "alignment: off"
+      ]
+    },
+    {
+      "file": "attapoll.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×153.8 px"
+      ]
+    },
+    {
+      "file": "beatbridge.svg",
+      "group": "Q04",
+      "problems": [
+        "Q04"
+      ],
+      "problem_names": [
+        "Alignment"
+      ],
+      "feedback": [
+        "alignment: off"
+      ]
+    },
+    {
+      "file": "bgram.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×152 px"
+      ]
+    },
+    {
+      "file": "black_house.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×153.7 px"
+      ]
+    },
+    {
+      "file": "booking.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×151.1 px"
+      ]
+    },
+    {
+      "file": "bookmyshow.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×151.4 px"
+      ]
+    },
+    {
+      "file": "boost.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154.1×152.6 px"
+      ]
+    },
+    {
+      "file": "bubble_notice.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×152.9 px"
+      ]
+    },
+    {
+      "file": "central_power.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×151.4 px"
+      ]
+    },
+    {
+      "file": "cieid.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×152.3 px"
+      ]
+    },
+    {
+      "file": "cinepolis.svg",
+      "group": "Q04",
+      "problems": [
+        "Q04"
+      ],
+      "problem_names": [
+        "Alignment"
+      ],
+      "feedback": [
+        "alignment: off"
+      ]
+    },
+    {
+      "file": "cinopsys.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×137.4 px"
+      ]
+    },
+    {
+      "file": "coinbase.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×153.7 px"
+      ]
+    },
+    {
+      "file": "compose_material_catalog.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×150.4 px"
+      ]
+    },
+    {
+      "file": "crave.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×152.9 px"
+      ]
+    },
+    {
+      "file": "crunchyroll.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×152 px"
+      ]
+    },
+    {
+      "file": "cube_escape_collection.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×134.1 px"
+      ]
+    },
+    {
+      "file": "desk_clock.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×134.7 px"
+      ]
+    },
+    {
+      "file": "disky.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 156.9×153.5 px"
+      ]
+    },
+    {
+      "file": "dnsnet.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 155.6×155.3 px"
+      ]
+    },
+    {
+      "file": "domilopment_apk_extractor.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×153.7 px"
+      ]
+    },
+    {
+      "file": "dominos_pizza.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×152.4 px"
+      ]
+    },
+    {
+      "file": "dronedeploy.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×153 px"
+      ]
+    },
+    {
+      "file": "duolingo_abc.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×151 px"
+      ]
+    },
+    {
+      "file": "efootball.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×147.1 px"
+      ]
+    },
+    {
+      "file": "emoticon_dictionary.svg",
+      "group": "Q04",
+      "problems": [
+        "Q04"
+      ],
+      "problem_names": [
+        "Alignment"
+      ],
+      "feedback": [
+        "alignment: off"
+      ]
+    },
+    {
+      "file": "enel.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×152.8 px"
+      ]
+    },
+    {
+      "file": "ente_auth.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 155.9×153.1 px"
+      ]
+    },
+    {
+      "file": "ewelink.svg",
+      "group": "C02Q04",
+      "problems": [
+        "C02",
+        "Q04"
+      ],
+      "problem_names": [
+        "Icon size",
+        "Alignment"
+      ],
+      "feedback": [
+        "icon size: 68×67.4 px",
+        "alignment: off"
+      ]
+    },
+    {
+      "file": "exiferaser.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×150 px"
+      ]
+    },
+    {
+      "file": "exodus.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×151.2 px"
+      ]
+    },
+    {
+      "file": "exteragram.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×152.5 px"
+      ]
+    },
+    {
+      "file": "firefox_klar.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×151.8 px"
+      ]
+    },
+    {
+      "file": "firefox_lockwise.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×153.1 px"
+      ]
+    },
+    {
+      "file": "flashfood.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×149.3 px"
+      ]
+    },
+    {
+      "file": "flo_period.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×151.2 px"
+      ]
+    },
+    {
+      "file": "flud.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 160.5×107.8 px"
+      ]
+    },
+    {
+      "file": "forest.svg",
+      "group": "Q04",
+      "problems": [
+        "Q04"
+      ],
+      "problem_names": [
+        "Alignment"
+      ],
+      "feedback": [
+        "alignment: off"
+      ]
+    },
+    {
+      "file": "fossify_messages.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×143.3 px"
+      ]
+    },
+    {
+      "file": "gayosso_contigo.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×145.5 px"
+      ]
+    },
+    {
+      "file": "generic_book.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×123.2 px"
+      ]
+    },
+    {
+      "file": "generic_email.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×123.2 px"
+      ]
+    },
+    {
+      "file": "generic_photo_library.svg",
+      "group": "C04",
+      "problems": [
+        "C04"
+      ],
+      "problem_names": [
+        "Square icon size"
+      ],
+      "feedback": [
+        "square icon size: 160×160 px"
+      ]
+    },
+    {
+      "file": "generic_science.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 160.5×160 px"
+      ]
+    },
+    {
+      "file": "genius.svg",
+      "group": "C02Q04",
+      "problems": [
+        "C02",
+        "Q04"
+      ],
+      "problem_names": [
+        "Icon size",
+        "Alignment"
+      ],
+      "feedback": [
+        "icon size: 134.2×128.7 px",
+        "alignment: off"
+      ]
+    },
+    {
+      "file": "geotag_video_camera.svg",
+      "group": "C07",
+      "problems": [
+        "C07"
+      ],
+      "problem_names": [
+        "Color"
+      ],
+      "feedback": [
+        "<path> has unauthorized stroke 'geotag_video_camera.svg'. Must be monochrome (black, none, or gradients)."
+      ]
+    },
+    {
+      "file": "github.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×150.2 px"
+      ]
+    },
+    {
+      "file": "glider.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 159.9×151.4 px"
+      ]
+    },
+    {
+      "file": "gmail.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×123.4 px"
+      ]
+    },
+    {
+      "file": "google_flow.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 142.7×119.9 px"
+      ]
+    },
+    {
+      "file": "google_news.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×123.2 px"
+      ]
+    },
+    {
+      "file": "google_play_store.svg",
+      "group": "Q04",
+      "problems": [
+        "Q04"
+      ],
+      "problem_names": [
+        "Alignment"
+      ],
+      "feedback": [
+        "alignment: off"
+      ]
+    },
+    {
+      "file": "google_sheets.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×123.2 px"
+      ]
+    },
+    {
+      "file": "google_slides.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×123.2 px"
+      ]
+    },
+    {
+      "file": "google_voice.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×152 px"
+      ]
+    },
+    {
+      "file": "graphing_calc.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×152.9 px"
+      ]
+    },
+    {
+      "file": "hangman.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×148.4 px"
+      ]
+    },
+    {
+      "file": "hiby_music.svg",
+      "group": "Q04",
+      "problems": [
+        "Q04"
+      ],
+      "problem_names": [
+        "Alignment"
+      ],
+      "feedback": [
+        "alignment: off"
+      ]
+    },
+    {
+      "file": "hma_oss.svg",
+      "group": "Q04",
+      "problems": [
+        "Q04"
+      ],
+      "problem_names": [
+        "Alignment"
+      ],
+      "feedback": [
+        "alignment: off"
+      ]
+    },
+    {
+      "file": "hyperos_services_and_feedback.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×132.6 px"
+      ]
+    },
+    {
+      "file": "ibis_paint.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×150.3 px"
+      ]
+    },
+    {
+      "file": "ing.svg",
+      "group": "O01",
+      "problems": [
+        "O01"
+      ],
+      "problem_names": [
+        "SVG size"
+      ],
+      "feedback": [
+        "size: 17.2 KB"
+      ]
+    },
+    {
+      "file": "iptv_extreme_pro.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×153.8 px"
+      ]
+    },
+    {
+      "file": "irctc.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×151.6 px"
+      ]
+    },
+    {
+      "file": "itsme.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×150.9 px"
+      ]
+    },
+    {
+      "file": "kashcal.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×150.8 px"
+      ]
+    },
+    {
+      "file": "keepassdx.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×153.8 px"
+      ]
+    },
+    {
+      "file": "kompact.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×152.1 px"
+      ]
+    },
+    {
+      "file": "linkedin.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×153.7 px"
+      ]
+    },
+    {
+      "file": "live_transcribe.svg",
+      "group": "C04",
+      "problems": [
+        "C04"
+      ],
+      "problem_names": [
+        "Square icon size"
+      ],
+      "feedback": [
+        "square icon size: 160×160 px"
+      ]
+    },
+    {
+      "file": "liverpool.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×132.8 px"
+      ]
+    },
+    {
+      "file": "mappls.svg",
+      "group": "O01",
+      "problems": [
+        "O01"
+      ],
+      "problem_names": [
+        "SVG size"
+      ],
+      "feedback": [
+        "size: 12.3 KB"
+      ]
+    },
+    {
+      "file": "memrise.svg",
+      "group": "O01",
+      "problems": [
+        "O01"
+      ],
+      "problem_names": [
+        "SVG size"
+      ],
+      "feedback": [
+        "size: 10.0 KB"
+      ]
+    },
+    {
+      "file": "metrolist.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 160.4×149.6 px"
+      ]
+    },
+    {
+      "file": "microsoft_edge.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×153.5 px"
+      ]
+    },
+    {
+      "file": "microsoft_outlook.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×153.9 px"
+      ]
+    },
+    {
+      "file": "minecraft.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×153.7 px"
+      ]
+    },
+    {
+      "file": "mj_pdf.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 159.9×159.9 px"
+      ]
+    },
+    {
+      "file": "ml_manager.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×150.2 px"
+      ]
+    },
+    {
+      "file": "momentum.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×148.1 px"
+      ]
+    },
+    {
+      "file": "morphe.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×133.5 px"
+      ]
+    },
+    {
+      "file": "mpvex.svg",
+      "group": "Q04",
+      "problems": [
+        "Q04"
+      ],
+      "problem_names": [
+        "Alignment"
+      ],
+      "feedback": [
+        "alignment: off"
+      ]
+    },
+    {
+      "file": "music_player_go.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×153.7 px"
+      ]
+    },
+    {
+      "file": "musixmatch.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×141.5 px"
+      ]
+    },
+    {
+      "file": "musixmatch_pro.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×141.5 px"
+      ]
+    },
+    {
+      "file": "my_vodafone.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×152.8 px"
+      ]
+    },
+    {
+      "file": "national_train_enquiry_system.svg",
+      "group": "O01",
+      "problems": [
+        "O01"
+      ],
+      "problem_names": [
+        "SVG size"
+      ],
+      "feedback": [
+        "size: 19.0 KB"
+      ]
+    },
+    {
+      "file": "nconnect_parent.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×152.9 px"
+      ]
+    },
+    {
+      "file": "niconico_video.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×152.5 px"
+      ]
+    },
+    {
+      "file": "nightwave_plaza.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×152 px"
+      ]
+    },
+    {
+      "file": "nord_android.svg",
+      "group": "Q04",
+      "problems": [
+        "Q04"
+      ],
+      "problem_names": [
+        "Alignment"
+      ],
+      "feedback": [
+        "alignment: off"
+      ]
+    },
+    {
+      "file": "notesnook.svg",
+      "group": "C02Q04",
+      "problems": [
+        "C02",
+        "Q04"
+      ],
+      "problem_names": [
+        "Icon size",
+        "Alignment"
+      ],
+      "feedback": [
+        "icon size: 819.1×696.7 px",
+        "alignment: off"
+      ]
+    },
+    {
+      "file": "nothing_x.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×153.9 px"
+      ]
+    },
+    {
+      "file": "onstream.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×153.6 px"
+      ]
+    },
+    {
+      "file": "openai.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×151.9 px"
+      ]
+    },
+    {
+      "file": "opera_gx.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×153.2 px"
+      ]
+    },
+    {
+      "file": "otp_bank.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×153.8 px"
+      ]
+    },
+    {
+      "file": "overlayer.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×152.1 px"
+      ]
+    },
+    {
+      "file": "pagbank.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×153.3 px"
+      ]
+    },
+    {
+      "file": "pcapdroid.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×151.5 px"
+      ]
+    },
+    {
+      "file": "pipepipe.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 161.2×160 px"
+      ]
+    },
+    {
+      "file": "plato.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×139.3 px"
+      ]
+    },
+    {
+      "file": "playo.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×153.8 px"
+      ]
+    },
+    {
+      "file": "podverse.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×153.6 px"
+      ]
+    },
+    {
+      "file": "pokemon_go.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×153 px"
+      ]
+    },
+    {
+      "file": "postcard_creator.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×153.1 px"
+      ]
+    },
+    {
+      "file": "prequel.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 139.4×139.2 px"
+      ]
+    },
+    {
+      "file": "proton_mail.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×126.2 px"
+      ]
+    },
+    {
+      "file": "pulse.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×153.4 px"
+      ]
+    },
+    {
+      "file": "qalculate.svg",
+      "group": "Q04",
+      "problems": [
+        "Q04"
+      ],
+      "problem_names": [
+        "Alignment"
+      ],
+      "feedback": [
+        "alignment: off"
+      ]
+    },
+    {
+      "file": "qksms.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×153.4 px"
+      ]
+    },
+    {
+      "file": "quickedit.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×153.9 px"
+      ]
+    },
+    {
+      "file": "quora.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×153.9 px"
+      ]
+    },
+    {
+      "file": "quran.svg",
+      "group": "C02O01",
+      "problems": [
+        "C02",
+        "O01"
+      ],
+      "problem_names": [
+        "Icon size",
+        "SVG size"
+      ],
+      "feedback": [
+        "icon size: 154×153.8 px",
+        "size: 17.7 KB"
+      ]
+    },
+    {
+      "file": "realme_clone_phone.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×123 px"
+      ]
+    },
+    {
+      "file": "resume.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×145.9 px"
+      ]
+    },
+    {
+      "file": "s_secure.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×153.7 px"
+      ]
+    },
+    {
+      "file": "samsung_keys_cafe.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×153.9 px"
+      ]
+    },
+    {
+      "file": "samsung_routines_plus.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×152 px"
+      ]
+    },
+    {
+      "file": "screen_time_atharok.svg",
+      "group": "C04",
+      "problems": [
+        "C04"
+      ],
+      "problem_names": [
+        "Square icon size"
+      ],
+      "feedback": [
+        "square icon size: 160×160 px"
+      ]
+    },
+    {
+      "file": "sd_maid_2_se.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×152.9 px"
+      ]
+    },
+    {
+      "file": "seekee.svg",
+      "group": "C02Q04",
+      "problems": [
+        "C02",
+        "Q04"
+      ],
+      "problem_names": [
+        "Icon size",
+        "Alignment"
+      ],
+      "feedback": [
+        "icon size: 112.5×102.7 px",
+        "alignment: off"
+      ]
+    },
+    {
+      "file": "settings_google_shortcuts_launcher.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×153.9 px"
+      ]
+    },
+    {
+      "file": "shopeepay.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×140.8 px"
+      ]
+    },
+    {
+      "file": "simple_keyboard.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×151 px"
+      ]
+    },
+    {
+      "file": "simplenote.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×153.5 px"
+      ]
+    },
+    {
+      "file": "siriusxm.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×153.2 px"
+      ]
+    },
+    {
+      "file": "snapchat.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×152.3 px"
+      ]
+    },
+    {
+      "file": "snapdrop.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×153.9 px"
+      ]
+    },
+    {
+      "file": "snapenhance.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×152.6 px"
+      ]
+    },
+    {
+      "file": "spectre.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 159.7×129 px"
+      ]
+    },
+    {
+      "file": "starbucks.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×152.8 px"
+      ]
+    },
+    {
+      "file": "steam.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×153.7 px"
+      ]
+    },
+    {
+      "file": "stepsapp.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×153.7 px"
+      ]
+    },
+    {
+      "file": "stone_story.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×151.1 px"
+      ]
+    },
+    {
+      "file": "substratum_lite.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×153.6 px"
+      ]
+    },
+    {
+      "file": "sumone.svg",
+      "group": "C02O01",
+      "problems": [
+        "C02",
+        "O01"
+      ],
+      "problem_names": [
+        "Icon size",
+        "SVG size"
+      ],
+      "feedback": [
+        "icon size: 154×150.8 px",
+        "size: 12.8 KB"
+      ]
+    },
+    {
+      "file": "sweech.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×152.8 px"
+      ]
+    },
+    {
+      "file": "tachiyomi.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×150.2 px"
+      ]
+    },
+    {
+      "file": "talklife.svg",
+      "group": "O01",
+      "problems": [
+        "O01"
+      ],
+      "problem_names": [
+        "SVG size"
+      ],
+      "feedback": [
+        "size: 11.4 KB"
+      ]
+    },
+    {
+      "file": "tapatalk_pro.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×151 px"
+      ]
+    },
+    {
+      "file": "task_mate.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×150 px"
+      ]
+    },
+    {
+      "file": "tasker.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×153.2 px"
+      ]
+    },
+    {
+      "file": "taskmanager.svg",
+      "group": "Q04",
+      "problems": [
+        "Q04"
+      ],
+      "problem_names": [
+        "Alignment"
+      ],
+      "feedback": [
+        "alignment: off"
+      ]
+    },
+    {
+      "file": "trello.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×153.8 px"
+      ]
+    },
+    {
+      "file": "viper4android.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×153.2 px"
+      ]
+    },
+    {
+      "file": "whatsapp.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×153.3 px"
+      ]
+    },
+    {
+      "file": "whatsapp_business.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×153.3 px"
+      ]
+    },
+    {
+      "file": "wulkanowy_dzienniczek.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×151 px"
+      ]
+    },
+    {
+      "file": "xiaomi_scanner.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×152.6 px"
+      ]
+    },
+    {
+      "file": "yandex_weather.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×153.7 px"
+      ]
+    },
+    {
+      "file": "ymusic.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×153.8 px"
+      ]
+    },
+    {
+      "file": "zepp_life.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×153.5 px"
+      ]
+    },
+    {
+      "file": "zerotier_fix.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×153.4 px"
+      ]
+    },
+    {
+      "file": "zoho_books.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×153.9 px"
+      ]
+    },
+    {
+      "file": "zoho_oneauth.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×153.5 px"
+      ]
+    },
+    {
+      "file": "zoho_social.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×153.9 px"
+      ]
+    },
+    {
+      "file": "zoho_todo.svg",
+      "group": "C02",
+      "problems": [
+        "C02"
+      ],
+      "problem_names": [
+        "Icon size"
+      ],
+      "feedback": [
+        "icon size: 154×152 px"
+      ]
+    }
+  ],
+  "checked": {
     "_1111.svg": "ef2f58141af9478627b43f71fcef57815317429defdfb89be9249905ad7b6147",
     "_1dm.svg": "028a85d5f56bf73e7f6c7d949bd0a073a18e12e86f4da77d9825c2846610c56f",
     "_1dm_plus.svg": "31c231fff96c136b3ee70148887bdcfa8639608e020ab031e0aa95fd1ef6af7e",
@@ -2308,6 +4555,7 @@
     "zotero.svg": "27838d7ac37668a5b83e8c4a65c68e0684d8faed97dac17c564e21f67f76d2fe",
     "zulip.svg": "e5d76532eb1488a2490cc622a630c2961ffcb81ecb128e666f59d967500d9c6b"
   },
-  "recheck": null,
-  "updated_at": "2026-12-07T10:09:16Z"
+  "recheck": {
+    "remaining": []
+  }
 }
