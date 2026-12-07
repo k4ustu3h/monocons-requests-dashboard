@@ -59,29 +59,60 @@ jobs:
         id: dump_links
         run: python scripts/dump_play_info_links.py
 
-      - name: Sync low quality icon report
+      - name: Clone Monocons repository
         run: |
+          repo_dir="${{ runner.temp }}/monocons-android"
+          rm -rf "$repo_dir"
+          git clone --depth 1 --filter=blob:none --sparse https://github.com/k4ustu3h/monocons-android.git "$repo_dir"
+          git -C "$repo_dir" sparse-checkout set --no-cone /svgs/ /low-quality-icons.json
+
+      - name: Sync low quality icon report
+        id: sync_low_quality
+        run: |
+          repo_dir="${{ runner.temp }}/monocons-android"
           branch="actions/low-quality-icons"
           report="src/assets/low-quality-icons.json"
-          if git -C monocons-android ls-remote --exit-code --heads origin "$branch" >/dev/null 2>&1; then
-            git -C monocons-android fetch --no-tags --depth=1 origin "$branch"
-            git -C monocons-android show FETCH_HEAD:low-quality-icons.json > "$report.tmp"
-            mv "$report.tmp" "$report"
-            echo "Using the accumulated report from $branch."
-          elif [ -f monocons-android/low-quality-icons.json ]; then
-            cp monocons-android/low-quality-icons.json "$report"
+          if git -C "$repo_dir" ls-remote --exit-code --heads origin "$branch" >/dev/null 2>&1; then
+            git -C "$repo_dir" fetch --no-tags --depth=1 origin "$branch"
+            if git -C "$repo_dir" show FETCH_HEAD:low-quality-icons.json > "$report.tmp"; then
+              mv "$report.tmp" "$report"
+              echo "Using the accumulated report from $branch."
+            else
+              rm -f "$report.tmp"
+              echo "Branch $branch has no low-quality-icons.json; keeping the existing copy."
+            fi
+          elif [ -f "$repo_dir/low-quality-icons.json" ]; then
+            cp "$repo_dir/low-quality-icons.json" "$report"
             echo "Using the merged report from main."
           else
             echo "Monocons does not publish low-quality-icons.json yet; keeping the existing copy."
           fi
+          if [ -n "$(git status --porcelain -- "$report")" ]; then
+            echo "report_changed=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "report_changed=false" >> "$GITHUB_OUTPUT"
+          fi
 
       - name: Sync Monocons SVGs
+        id: sync_svgs
         run: |
-          mkdir -p src/assets/svgs
-          rsync -a --delete monocons-android/svgs/ src/assets/svgs/
+          repo_dir="${{ runner.temp }}/monocons-android"
+          if [ -d "$repo_dir/svgs" ]; then
+            mkdir -p src/assets/svgs
+            rsync -a --delete "$repo_dir/svgs/" src/assets/svgs/
+          else
+            echo "SVGs directory not found in $repo_dir" >&2
+            exit 1
+          fi
+          rm -rf "$repo_dir"
+          if [ -n "$(git status --porcelain -- src/assets/svgs)" ]; then
+            echo "svgs_changed=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "svgs_changed=false" >> "$GITHUB_OUTPUT"
+          fi
 
       - name: Commit and push changes
-        if: steps.parse_emails.outputs.emails_parsed == 'true' || steps.prune_requests.outputs.requests_changed == 'true' || steps.dump_links.outputs.links_changed == 'true' || github.event_name == 'workflow_dispatch'
+        if: steps.parse_emails.outputs.emails_parsed == 'true' || steps.prune_requests.outputs.requests_changed == 'true' || steps.dump_links.outputs.links_changed == 'true' || steps.sync_low_quality.outputs.report_changed == 'true' || steps.sync_svgs.outputs.svgs_changed == 'true' || github.event_name == 'workflow_dispatch'
         run: |
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
@@ -89,6 +120,8 @@ jobs:
           EMAILS_PARSED="${{ steps.parse_emails.outputs.emails_parsed }}"
           PRUNED="${{ steps.prune_requests.outputs.requests_changed }}"
           LINKS_CHANGED="${{ steps.dump_links.outputs.links_changed }}"
+          REPORT_CHANGED="${{ steps.sync_low_quality.outputs.report_changed }}"
+          SVGS_CHANGED="${{ steps.sync_svgs.outputs.svgs_changed }}"
 
           # Determine the commit message based on which steps succeeded
           if [ "$EMAILS_PARSED" == "true" ] && [ "$PRUNED" == "true" ]; then
@@ -99,6 +132,12 @@ jobs:
             COMMIT_MSG="Prune fulfilled and outdated requests"
           elif [ "$LINKS_CHANGED" == "true" ]; then
             COMMIT_MSG="Update links Play Store info"
+          elif [ "$REPORT_CHANGED" == "true" ] && [ "$SVGS_CHANGED" == "true" ]; then
+            COMMIT_MSG="Sync low quality icons and SVGs"
+          elif [ "$REPORT_CHANGED" == "true" ]; then
+            COMMIT_MSG="Update low-quality-icons.json"
+          elif [ "$SVGS_CHANGED" == "true" ]; then
+            COMMIT_MSG="Sync Monocons SVGs"
           else
             COMMIT_MSG="Update dashboard data"
           fi
