@@ -2,325 +2,197 @@
   "label": "Links",
   "description": "Apps supported in Monocons but with additional components linked in Lawnicons.",
   "batch": 2,
-  "total_batches": 7,
+  "total_batches": 2,
   "links": [
     {
-      "id": "com.musicplayer.playermusic/com.musicplayer.playermusic.activities.AudifyStartActivity",
+      "id": "com.opera.mini.native.beta/com.opera.android.Default",
+      "existing_drawable": "opera_browser",
+      "name": "Opera Mini Beta",
+      "installs": "100,000,000+",
+      "drawable": "opera_mini_beta"
+    },
+    {
+      "id": "com.bskit.osint/com.bskit.osint.MainActivity",
+      "existing_drawable": "generic_search",
+      "name": "OSINT"
+    },
+    {
+      "id": "com.xsdev.pdfreader.pdfeditor.pdf.document/com.rpdev.docreadermainV2.SplashActivity",
+      "existing_drawable": "generic_pdf_file",
+      "name": "PDF Editor",
+      "installs": "10,000,000+",
+      "drawable": "pdf_editor"
+    },
+    {
+      "id": "com.ihenvyr.platinum_karaoke_songbook_app/com.ihenvyr.platinum_karaoke_songbook_app.MainActivity",
+      "existing_drawable": "music_player",
+      "name": "Platinum Karaoke Songbook",
+      "installs": "1,000,000+",
+      "drawable": "platinum_karaoke_songbook"
+    },
+    {
+      "id": "gpm.tnt_premier/one.premier.handheld.presentationlayer.activities.SplashActivity",
       "existing_drawable": "just_player",
-      "name": "Audify Player",
-      "installs": "50,000,000+",
-      "drawable": "audify_player"
+      "name": "PREMIER",
+      "installs": "10,000,000+",
+      "drawable": "premier"
     },
     {
-      "id": "com.awystudio.awplayer/com.awystudio.awplayer.activities.AllowAccessActivity",
+      "id": "com.dynamixsoftware.printershare.amazon/com.dynamixsoftware.printershare.ActivityMain",
+      "existing_drawable": "generic_printer",
+      "name": "PrinterShare"
+    },
+    {
+      "id": "com.tencent.iglite/com.epicgames.ue4.SplashActivity",
+      "existing_drawable": "pubg",
+      "name": "PUBG LITE",
+      "installs": "100,000,000+",
+      "drawable": "pubg_lite"
+    },
+    {
+      "id": "android.rk.RockVideoPlayer/android.rk.RockVideoPlayer.RockVideoPlayer",
       "existing_drawable": "just_player",
-      "name": "AW Player",
-      "installs": "1,000,000+",
-      "drawable": "aw_player"
+      "name": "ReproductorVideo"
     },
     {
-      "id": "com.bajaj.salesapp/com.bajaj.salesapp.ui.activity.splash.SplashActivity",
-      "existing_drawable": "bajaj_finserv",
-      "name": "Bajaj Sales One"
-    },
-    {
-      "id": "com.quickplay.android.bellmediaplayer/ca.bell.fiberemote.boot.BootstrapActivity",
-      "existing_drawable": "just_player",
-      "name": "Bell Fibe TV",
+      "id": "com.androidrocker.audiocutter/com.androidrocker.audiocutter.MySplashActivity",
+      "existing_drawable": "sony_music",
+      "name": "Ringtone Maker",
       "installs": "10,000,000+",
-      "drawable": "bell_fibe_tv"
+      "drawable": "ringtone_maker"
     },
     {
-      "id": "br.com.bernoulli.bplay/com.unity3d.player.UnityPlayerActivity",
-      "existing_drawable": "generic_player",
-      "name": "Bernoulli Play",
-      "installs": "100,000+",
-      "drawable": "bernoulli_play"
+      "id": "com.leonidbuzmacov.ringtonerotator/com.leonidbuzmacov.ringtonerotator.MainActivity",
+      "existing_drawable": "music_player",
+      "name": "Ringtone Rotator"
     },
     {
-      "id": "de.deltacity.android.blutspende/de.deltacity.android.blutspende.LauncherActivity",
-      "existing_drawable": "generic_aid",
-      "name": "Blutspende",
-      "installs": "1,000,000+",
-      "drawable": "blutspende"
+      "id": "com.actionlauncher.pixelshortcuts/pixelshortcuts.loaders.SamsungHomeLoader",
+      "existing_drawable": "digital_wellbeing",
+      "name": "Samsung Home"
     },
     {
-      "id": "com.mathieu.budmaldash00/com.mathieu.budmaldash00.GeometryJump",
-      "existing_drawable": "geometry_dash",
-      "name": "BurmalDash"
-    },
-    {
-      "id": "com.candl.athena/com.candl.athena.activity.Calculator",
-      "existing_drawable": "generic_calculator_plus_minus_multi_equal",
-      "name": "CALCU",
-      "installs": "10,000,000+",
-      "drawable": "calcu"
-    },
-    {
-      "id": "com.jzhk.calculator/com.jzhk.calculator.Calculator",
-      "existing_drawable": "generic_calculator_plus_minus_multi_equal",
-      "name": "Calculator"
-    },
-    {
-      "id": "com.privatesmsbox.calc/com.privatesmsbox.ui.PrivateMainTabActivity",
-      "existing_drawable": "generic_calculator_plus_minus_multi_equal",
-      "name": "Calculator",
-      "installs": "1,000,000+",
-      "drawable": "calculator"
-    },
-    {
-      "id": "com.sg.calculator/com.sg.calculator.Calculator",
-      "existing_drawable": "generic_calculator_plus_minus_multi_equal",
-      "name": "Calculator"
-    },
-    {
-      "id": "com.calculatorlock.calculatorvault.photovault/com.calculatorlock.calculatorvault.photovault.ui.activity.SplashActivity",
-      "existing_drawable": "generic_calculator_plus_minus_multi_equal",
-      "name": "Calculator Lock ",
-      "installs": "1,000,000+",
-      "drawable": "calculator_lock"
-    },
-    {
-      "id": "com.bbk.calendar/com.bbk.calendar.MainActivity",
-      "existing_drawable": "calendar",
-      "name": "Calendar"
-    },
-    {
-      "id": "com.calendar.taskschedule/com.calendar.taskschedule.SplashActivity",
-      "existing_drawable": "calendar",
-      "name": "Calendar",
-      "installs": "100,000+",
-      "drawable": "calendar"
-    },
-    {
-      "id": "org.withouthat.acalendarplus/org.withouthat.acalendar.tasks.TasksActivity",
-      "existing_drawable": "themed_icon_calendar_31",
-      "name": "Calendar",
-      "installs": "500,000+",
-      "drawable": "calendar"
-    },
-    {
-      "id": "calendar.agenda.calendarplanner.agendaplanner/com.calendar.aurora.activity.SplashActivity",
-      "existing_drawable": "calendar",
-      "name": "Calendar Planner",
-      "installs": "10,000,000+",
-      "drawable": "calendar_planner"
-    },
-    {
-      "id": "org.whiteglow.antinuisance/org.whiteglow.antinuisance.activity.MainActivity",
-      "existing_drawable": "generic_dialer",
-      "name": "Call &amp; SMS Blocker",
-      "installs": "50,000,000+",
-      "drawable": "call_amp_sms_blocker"
-    },
-    {
-      "id": "com.m24apps.acr/com.m24apps.acr.activities.SplashActivityV3",
-      "existing_drawable": "generic_dialer",
-      "name": "Call Recorder",
-      "installs": "10,000,000+",
-      "drawable": "call_recorder"
-    },
-    {
-      "id": "maps.jaoloonda.android.aaad_a39e4f/com.thekirankumar.youtubeauto2.activity.MainPhoneActivity",
-      "existing_drawable": "youtube",
-      "name": "CarStream"
-    },
-    {
-      "id": "com.sgebrelibanos.aderaser/com.sgebrelibanos.aderaser.MainActivity",
-      "existing_drawable": "just_player",
-      "name": "CleanTube",
-      "installs": "1,000,000+",
-      "drawable": "cleantube"
-    },
-    {
-      "id": "com.bluelight.computer.winlauncher.prolauncher/com.bluelight.computer.winlauncher.prolauncher.googleclock.main.DeskClock",
-      "existing_drawable": "generic_clock",
-      "name": "Clock",
-      "installs": "1,000,000+",
-      "drawable": "clock"
-    },
-    {
-      "id": "com.pengyou.cloneapp/com.pengyou.cloneapp.hide.Splash",
-      "existing_drawable": "generic_calculator_plus_minus_multi_equal",
-      "name": "Clone App Calculator Icon",
-      "installs": "10,000,000+",
-      "drawable": "clone_app_calculator_icon"
-    },
-    {
-      "id": "net.pgaskin.cmus.android/net.pgaskin.cmus.android.MainActivity",
-      "existing_drawable": "apple_music",
-      "name": "cmus music player"
-    },
-    {
-      "id": "icontacts.ios.dialer.icall/com.zipoapps.premiumhelper.ui.splash.PHSplashActivity",
-      "existing_drawable": "generic_dialer",
-      "name": "Contacts & Phone Call",
-      "installs": "1,000,000+",
-      "drawable": "contacts_phone_call"
-    },
-    {
-      "id": "cool.s20.camera/com.camera.function.main.privacy.CoolCameraPrivacyActivity",
-      "existing_drawable": "nothing_camera",
-      "name": "Cool S20 Camera",
-      "installs": "1,000,000+",
-      "drawable": "cool_s20_camera"
-    },
-    {
-      "id": "com.dvdb.bergnotes/com.dvdb.dnotes.MainActivity",
-      "existing_drawable": "another_notes",
-      "name": "D Notes",
-      "installs": "500,000+",
-      "drawable": "d_notes"
-    },
-    {
-      "id": "com.dtasks.app/com.dtasks.app.MainActivity",
-      "existing_drawable": "tasks",
-      "name": "D/Tasks"
-    },
-    {
-      "id": "com.dariaos.recorder/com.dariaos.recorder.ui.MainActivity",
-      "existing_drawable": "generic_microphone",
-      "name": "DariaOS Recorder"
-    },
-    {
-      "id": "com.darkevo.iconpack/com.darkevo.iconpack.activities.MainActivity",
+      "id": "ss.colytitse.setappfull/ss.colytitse.setappfull.MainActivity",
       "existing_drawable": "generic_shell",
-      "name": "Dark Evo",
-      "installs": "1,000+",
-      "drawable": "dark_evo"
+      "name": "SetAppFull"
     },
     {
-      "id": "com.dmholdings.denonremoteapp/com.dmholdings.remoteapp.Startup",
+      "id": "com.github.anrimian.musicplayer/com.github.anrimian.musicplayer.ui.main.MainActivity",
+      "existing_drawable": "music_player",
+      "name": "Simple Music Player",
+      "installs": "5,000,000+",
+      "drawable": "simple_music_player"
+    },
+    {
+      "id": "com.lighttigerxiv.simple.mp/com.lighttigerxiv.simple.mp.compose.activities.main.MainActivity",
       "existing_drawable": "just_player",
-      "name": "Denon Remote"
+      "name": "SimpleMP"
     },
     {
-      "id": "com.opensource.i2pradio/com.opensource.i2pradio.MainActivity",
-      "existing_drawable": "generic_fm_radio",
-      "name": "deutsia radio"
-    },
-    {
-      "id": "com.adeeteya.digital_calculator/com.adeeteya.digital_calculator.MainActivity",
-      "existing_drawable": "zcalc",
-      "name": "Digital Calculator",
-      "installs": "1,000+",
-      "drawable": "digital_calculator"
-    },
-    {
-      "id": "com.firstyogi.dothing/com.firstyogi.dothing.SigninActivity",
-      "existing_drawable": "tasky",
-      "name": "Dothing",
-      "installs": "5,000+",
-      "drawable": "dothing"
-    },
-    {
-      "id": "com.dsplayer.app/com.dsplayer.app.features.videobrowser.ui.VideoBrowserActivity",
+      "id": "com.bskyb.skygo/com.bskyb.skygo.features.startup.StartupActivity",
       "existing_drawable": "just_player",
-      "name": "DS Player",
-      "installs": "10,000+",
-      "drawable": "ds_player"
-    },
-    {
-      "id": "denver.mp3.music.downloader.mp3downloader/denver.mp3.music.downloader.mp3downloader.ui.activities.SplashActivity",
-      "existing_drawable": "apple_music",
-      "name": "DSM Music"
-    },
-    {
-      "id": "com.olxmena.horizontal/com.olxmena.horizontal.MainActivity",
-      "existing_drawable": "olx",
-      "name": "dubizzle",
+      "name": "Sky Go",
       "installs": "10,000,000+",
-      "drawable": "dubizzle"
+      "drawable": "sky_go"
     },
     {
-      "id": "io.github.luyifei2011.dvdcontroller/io.github.luyifei2011.dvdcontroller.MainActivity",
+      "id": "de.sky.bw/com.bskyb.skygo.features.startup.StartupActivity",
+      "existing_drawable": "just_player",
+      "name": "Sky Go",
+      "installs": "5,000,000+",
+      "drawable": "sky_go"
+    },
+    {
+      "id": "it.sky.anywhere/com.bskyb.skygo.features.startup.StartupActivity",
+      "existing_drawable": "just_player",
+      "name": "Sky Go",
+      "installs": "5,000,000+",
+      "drawable": "sky_go"
+    },
+    {
+      "id": "com.proframeapps.videoframeplayer/com.proframeapps.videoframeplayer.ui.MainActivity",
+      "existing_drawable": "just_player",
+      "name": "Slow Motion Frame Video Player",
+      "installs": "1,000,000+",
+      "drawable": "slow_motion_frame_video_player"
+    },
+    {
+      "id": "org.akanework.symphonica/org.akanework.symphonica.MainActivity",
+      "existing_drawable": "music_player",
+      "name": "Symphonica"
+    },
+    {
+      "id": "com.transsion.theme/com.transsion.theme.XThemeMain",
+      "existing_drawable": "themes",
+      "name": "Themes"
+    },
+    {
+      "id": "com.android.test.uibench/com.android.test.uibench.MainActivity",
       "existing_drawable": "generic_shell",
-      "name": "DVD Controller"
+      "name": "UiBench"
     },
     {
-      "id": "easy.launcher/easy.launcher.ime.promo.ImePromoActivity",
-      "existing_drawable": "generic_keyboard",
-      "name": "Easy Keyboard",
+      "id": "com.mixapplications.ultimateusb/com.mixapplications.ultimateusb.MainActivity",
+      "existing_drawable": "drivedroid",
+      "name": "Ultimate USB",
+      "installs": "1,000,000+",
+      "drawable": "ultimate_usb"
+    },
+    {
+      "id": "info.t4w.vp/info.t4w.vp.view.MainActivity",
+      "existing_drawable": "just_player",
+      "name": "Url Video Player",
       "installs": "10,000,000+",
-      "drawable": "easy_keyboard"
+      "drawable": "url_video_player"
     },
     {
-      "id": "com.cem.pianokeyboard.pianomusic/com.cem.piano.guide.ui.activities.IntroActivity",
-      "existing_drawable": "generic_piano",
-      "name": "Easy Piano",
-      "installs": "500,000+",
-      "drawable": "easy_piano"
-    },
-    {
-      "id": "com.echo360.echoupload/com.echo360.echoupload.ui.splash.SplashActivity",
-      "existing_drawable": "generic_player",
-      "name": "Echo360",
+      "id": "com.extreamsd.usbaudiorecorderpro/com.extreamsd.usbaudiorecordershared.AllTabsActivity",
+      "existing_drawable": "drivedroid",
+      "name": "USB Audio Recorder PRO",
       "installs": "50,000+",
-      "drawable": "echo360"
+      "drawable": "usb_audio_recorder_pro"
     },
     {
-      "id": "com.exteraless.app/org.telegram.messenger.TelegramIcon",
-      "existing_drawable": "telegram",
-      "name": "exteraless"
+      "id": "com.enginex0.usbmassstorage/com.enginex0.usbmassstorage.MainActivity",
+      "existing_drawable": "drivedroid",
+      "name": "USB Mass Storage"
     },
     {
-      "id": "com.fairphone.android.fairbudsapp/com.fairphone.fairsound.ui.activity.MainActivity",
-      "existing_drawable": "generic_voice_recorder_waves",
-      "name": "Fairbuds",
-      "installs": "10,000+",
-      "drawable": "fairbuds"
+      "id": "com.softwinner.videoplayer/com.softwinner.videoplayer.view.activity.HomePageActivity",
+      "existing_drawable": "just_player",
+      "name": "Video Player"
     },
     {
-      "id": "com.blogspot.novalabsandroid.fakecallerid/com.blogspot.novalabsandroid.fakecallerid.ConfigCallActivity",
-      "existing_drawable": "generic_dialer",
-      "name": "Fake Call",
-      "installs": "1,000,000+",
-      "drawable": "fake_call"
+      "id": "me.teble.xposed.autodaily/me.teble.xposed.autodaily.activity.common.MainActivityAlias",
+      "existing_drawable": "tasky",
+      "name": "XAutoDaily"
     },
     {
-      "id": "com.file.manager.file.organizer.file.explorer.manage.files/com.file.manager.file.organizer.file.explorer.manage.files.ui.activity.splash.SplashActivity",
-      "existing_drawable": "generic_files",
-      "name": "File Manager",
-      "installs": "1,000,000+",
-      "drawable": "file_manager"
+      "id": "com.zte.videoplayer/com.zte.videoplayer.stock.VideoStockBrowserActivity",
+      "existing_drawable": "jiocinema",
+      "name": "ZTE Video Player"
     },
     {
-      "id": "com.simple.filemanager/com.simple.filemanager.ui.activity.MainPageActivity",
-      "existing_drawable": "generic_files",
-      "name": "File Manager",
-      "installs": "1,000,000+",
-      "drawable": "file_manager"
+      "id": "com.pervayapomosh/com.pervayapomosh.MainActivity",
+      "existing_drawable": "generic_aid",
+      "name": "\u041f\u0435\u0440\u0432\u0430\u044f \u041f\u043e\u043c\u043e\u0449\u044c ~~ First Aid",
+      "installs": "100,000+",
+      "drawable": "com_pervayapomosh"
     },
     {
-      "id": "net.east_hino.standard_explorer/net.east_hino.standard_explorer.ui.ActivityMain",
-      "existing_drawable": "generic_files",
-      "name": "File Manager Shortcut",
-      "installs": "10,000+",
-      "drawable": "file_manager_shortcut"
+      "id": "com.podsas.sasflix/com.podsas.sasflix.MainActivity",
+      "existing_drawable": "just_player",
+      "name": "\u0421\u0410\u0421\u0424\u041b\u0418\u041a\u0421 ~~ SASFLIX"
     },
     {
-      "id": "nl.moeilijkedingen.jellyfinaudioplayer/nl.moeilijkedingen.jellyfinaudioplayer.MainActivity",
-      "existing_drawable": "apple_music",
-      "name": "Fintunes",
-      "installs": "10,000+",
-      "drawable": "fintunes"
+      "id": "com.pic.catcher/com.pic.catcher.ui.MainActivity",
+      "existing_drawable": "generic_shell",
+      "name": "\u56fe\u7247\u6355\u624b ~~ Pic Catcher"
     },
     {
-      "id": "mobi.appplus.calculator.plus/mobi.appplus.calculator.plus.MainActivity",
-      "existing_drawable": "generic_calculator_plus_minus_multi_equal",
-      "name": "FlexCalc",
-      "installs": "1,000,000+",
-      "drawable": "flexcalc"
-    },
-    {
-      "id": "com.freemusic.offline.bus/com.project.gugu.music.ui.activity.SplashActivity",
-      "existing_drawable": "apple_music",
-      "name": "Free Music"
-    },
-    {
-      "id": "com.yy.musicfm.global/com.project.gugu.music.ui.activity.SplashActivity",
-      "existing_drawable": "apple_music",
-      "name": "Free Music"
+      "id": "cn.lyric.getter/cn.lyric.getter.launcher",
+      "existing_drawable": "generic_shell",
+      "name": "\u6b4c\u8bcd\u83b7\u53d6 ~~ Lyric Getter"
     }
   ]
 }
