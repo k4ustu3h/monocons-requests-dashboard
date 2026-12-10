@@ -2785,7 +2785,7 @@ const Data = {
                 if (domain === 'com' && !graph[comp]) return true;
               }
               
-              const domainMatch = s.search.match(/^\^([a-z]+)\\\./);
+              const domainMatch = query.text.match(/^\^([a-z]+)\\\./);
               if (domainMatch) {
                 const searchDomain = domainMatch[1];
                 const comp = a.componentName;
@@ -2795,7 +2795,7 @@ const Data = {
                   return neighbors.some(n => n.split('/')[0].split('.')[0] === searchDomain);
                 }
               }
-              const multiDomainMatch = s.search.match(/^\^\(([a-z|]+)\)\\\./);
+              const multiDomainMatch = query.text.match(/^\^\(([a-z|]+)\)\\\./);
               if (multiDomainMatch) {
                 const searchDomains = multiDomainMatch[1].split('|');
                 const comp = a.componentName;
@@ -2910,11 +2910,8 @@ const Data = {
       const v = params.get('view');
       if (v === 'list' || v === 'grid' || v === 'screens') {
         App.state.view = v;
-        if (v === 'screens') {
-          App.state.activeTab = 'screens';
-        } else {
-          App.state.activeTab = 'requests';
-        }
+        // Screens are a view of the requests tab, not a separate tab.
+        App.state.activeTab = 'requests';
       }
     }
     if (params.has('sort')) {
@@ -2948,6 +2945,10 @@ const Data = {
       const t = params.get('tab');
       if (t === 'requests' || t === 'homescreens') {
         App.state.activeTab = t;
+      } else if (t === 'screens') {
+        // Kept for old links; newer URLs use view=screens.
+        App.state.activeTab = 'requests';
+        App.state.view = 'screens';
       }
     }
   },
@@ -3289,7 +3290,7 @@ const UI = {
         <div class="ctx-item ${App.state.view === 'grid' && App.state.activeTab === 'requests' ? 'active' : ''}" data-action="view-option" data-value="grid">
           <span>Grid</span>
         </div>
-        <div class="ctx-item ${App.state.activeTab === 'screens' ? 'active' : ''}" data-action="view-option" data-value="screens">
+        <div class="ctx-item ${App.state.view === 'screens' && App.state.activeTab === 'requests' ? 'active' : ''}" data-action="view-option" data-value="screens">
           <span>Screens</span>
         </div>
       `;
