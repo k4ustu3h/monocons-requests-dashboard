@@ -32,7 +32,7 @@ Excluded (non-goals):
 - **Bootstrap:** `src/index.html` loads `script.js`. `Data.init()` runs immediately; `UI.init()` performs the first render.
 - **Data Layer:** `App.data` holds `requests.json` apps alongside link-only synthetic `AppEntry` items merged from `links_*.json`. Auxiliary datasets are split into critical, deferred, and on-demand/scroll-loaded phases (see below).
 - **State Layer:** Runtime state is centralized in `App.state` with lookup maps (`idMap`, `appTags`, `filterMetadata`, `existingSvgs`), derived indices (`_geoPrefixById`, `_issueByComponent`), dual appfilters (`existingIcons` and `lawniconsIcons`), staggered `links` pagination state (`linksBatchIndex`, `linksTotalBatches`, `linksLoading`), analytics tables, and URL-backed UI mode.
-- **Namespace Layer:** Top-level objects: `App`, `Utils`, `Templates`, `Components`, `Actions`, `Data`, `UI`. `Components` contains `Toast` and `Tooltip`. `Heuristics` is currently a placeholder.
+- **Namespace Layer:** Top-level objects: `App`, `Utils`, `Templates`, `Components`, `Actions`, `Data`, `UI`. `Components` contains `Toast` and `Tooltip`.
 - **Event Layer:** Document-level delegation, targeted control listeners, popover/context-menu handlers, `IntersectionObserver` for infinite scroll (and staggered `links_*` batch fetching), and keyboard navigation handlers.
 - **Data flow:** JSON/XML → `Data.init()` → `App.state` maps/indices → `Data.process()` → `UI.render()` / `UI.loadMore()` → `Templates` / DOM.
 
@@ -60,7 +60,7 @@ Excluded (non-goals):
 - `assets/stats/trending_baseline.json`: `trending` sort deltas.
 - `assets/low-quality-icons.json`: problem icon report copied from Monocons; powers the low-quality badge and QA page. Each icon entry carries machine rule IDs (`problems`), human-readable labels (`problem_names`), and detailed linter `feedback`. The Monocons `Low Quality Icons` workflow owns the source data.
 - `assets/svgs/`: build-time mirror of Lawnicons SVGs (SVGs are also rendered for `existing_drawable` and library previews).
-- `assets/dead_links.json`: build-time input for `scripts/dump_play_info.py` and `scripts/dump_play_info_links.py`, not fetched by the dashboard.
+- `scripts/dead_links.json`: build-time input for `scripts/dump_play_info.py` and `scripts/dump_play_info_links.py`, not deployed with the dashboard.
 - `assets/stats/creation_odds.json`: legacy analytics file on disk, unused by the dashboard runtime.
 
 ### `requests.json` Structure
