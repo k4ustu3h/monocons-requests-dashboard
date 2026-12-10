@@ -25,6 +25,18 @@ jobs:
       - name: Install dependencies
         run: pip install requests google-play-scraper lxml Pillow
 
+      - name: Checkout Monocons
+        uses: actions/checkout@v6
+        with:
+          repository: k4ustu3h/monocons-android
+          ref: main
+          path: monocons-android
+          persist-credentials: false
+          sparse-checkout: |
+            /svgs/
+            /low-quality-icons.json
+          sparse-checkout-cone-mode: false
+
       - name: Fetch new emails
         env:
           GMAIL_USER: ${{ secrets.GMAIL_USER }}
@@ -36,10 +48,10 @@ jobs:
         run: |
           if [ "$(ls -A emails/ 2>/dev/null)" ]; then
             echo "Y" | python scripts/email_parser.py emails/ src/assets/appfilter.xml src/extracted_images src/assets
-            echo "emails_parsed=true" >> $GITHUB_OUTPUT
+            echo "emails_parsed=true" >> "$GITHUB_OUTPUT"
           else
             echo "No emails to parse."
-            echo "emails_parsed=false" >> $GITHUB_OUTPUT
+            echo "emails_parsed=false" >> "$GITHUB_OUTPUT"
           fi
 
       - name: Save trending baseline
@@ -59,39 +71,16 @@ jobs:
         id: dump_links
         run: python scripts/dump_play_info_links.py
 
-      - name: Clone Monocons repository
-        run: |
-          repo_dir="${{ runner.temp }}/monocons-android"
-          rm -rf "$repo_dir"
-          git clone --depth 1 --filter=blob:none --sparse https://github.com/k4ustu3h/monocons-android.git "$repo_dir"
-          git -C "$repo_dir" sparse-checkout set --no-cone /svgs/ /low-quality-icons.json
-
       - name: Sync low quality icon report
-        id: sync_low_quality
-        run: |
-          repo_dir="${{ runner.temp }}/monocons-android"
-          cp "$repo_dir/low-quality-icons.json" src/assets/low-quality-icons.json
+        run: cp monocons-android/low-quality-icons.json src/assets/low-quality-icons.json
 
       - name: Sync Monocons SVGs
-        id: sync_svgs
         run: |
-          repo_dir="${{ runner.temp }}/monocons-android"
-          if [ -d "$repo_dir/svgs" ]; then
-            mkdir -p src/assets/svgs
-            rsync -a --delete "$repo_dir/svgs/" src/assets/svgs/
-          else
-            echo "SVGs directory not found in $repo_dir" >&2
-            exit 1
-          fi
-          rm -rf "$repo_dir"
-          if [ -n "$(git status --porcelain -- src/assets/svgs)" ]; then
-            echo "svgs_changed=true" >> "$GITHUB_OUTPUT"
-          else
-            echo "svgs_changed=false" >> "$GITHUB_OUTPUT"
-          fi
+          mkdir -p src/assets/svgs
+          rsync -a --delete monocons-android/svgs/ src/assets/svgs/
+          rm -rf monocons-android
 
       - name: Commit and push changes
-        if: steps.parse_emails.outputs.emails_parsed == 'true' || steps.prune_requests.outputs.requests_changed == 'true' || steps.dump_links.outputs.links_changed == 'true' || steps.sync_low_quality.outputs.report_changed == 'true' || steps.sync_svgs.outputs.svgs_changed == 'true' || github.event_name == 'workflow_dispatch'
         run: |
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
@@ -99,10 +88,12 @@ jobs:
           EMAILS_PARSED="${{ steps.parse_emails.outputs.emails_parsed }}"
           PRUNED="${{ steps.prune_requests.outputs.requests_changed }}"
           LINKS_CHANGED="${{ steps.dump_links.outputs.links_changed }}"
-          REPORT_CHANGED="${{ steps.sync_low_quality.outputs.report_changed }}"
-          SVGS_CHANGED="${{ steps.sync_svgs.outputs.svgs_changed }}"
+          REPORT_CHANGED=false
+          SVGS_CHANGED=false
+          [ -n "$(git status --porcelain -- src/assets/low-quality-icons.json)" ] && REPORT_CHANGED=true
+          [ -n "$(git status --porcelain -- src/assets/svgs)" ] && SVGS_CHANGED=true
 
-          # Determine the commit message based on which steps succeeded
+          # Determine the commit message based on which steps produced changes
           if [ "$EMAILS_PARSED" == "true" ] && [ "$PRUNED" == "true" ]; then
             COMMIT_MSG="Update requests, and prune fulfilled and outdated requests"
           elif [ "$EMAILS_PARSED" == "true" ]; then
