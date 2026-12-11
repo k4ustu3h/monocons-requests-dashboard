@@ -2191,14 +2191,6 @@
       "lawnicons_drawable": "sunlogin"
     },
     {
-      "id": "org.fcitx.fcitx5.android/org.fcitx.fcitx5.android.ui.main.MainActivity",
-      "lawnicons_drawable": "fcitx5_for_android"
-    },
-    {
-      "id": "com.elasticrock.keepscreenon/com.elasticrock.keepscreenon.ui.MainActivity",
-      "lawnicons_drawable": "keep_screen_on"
-    },
-    {
       "id": "com.didjdk.adbhelper/com.didjdk.adbhelper.ConnectActivity",
       "lawnicons_drawable": "adbhelper"
     },
@@ -2209,10 +2201,6 @@
     {
       "id": "com.uzero.cn.zhengjianzhao/com.uzero.cn.zhengjianzhao.Hello",
       "lawnicons_drawable": "photo_id"
-    },
-    {
-      "id": "com.coolapk.market/com.coolapk.market.view.main.MainActivity",
-      "lawnicons_drawable": "coolapk"
     },
     {
       "id": "com.finshell.wallet/com.nearme.wallet.SplashActivity",
@@ -2241,10 +2229,6 @@
     {
       "id": "cn.com.langeasy.LangEasyLexis/cn.com.langeasy.LangEasyLexis.activity.SplashActivity",
       "lawnicons_drawable": "langeasy"
-    },
-    {
-      "id": "com.chinamworld.bocmbci/com.boc.bocsoft.mobile.bocmobile.buss.system.splash.SplashActivity",
-      "lawnicons_drawable": "bank_of_china"
     },
     {
       "id": "cn.com.chsi.chsiapp/cn.com.chsi.chsiapp.base.GuideActivity",
@@ -2317,22 +2301,6 @@
     {
       "id": "com.rubenmayayo.reddit/com.rubenmayayo.reddit.ui.submissions.subreddit.MainActivity",
       "lawnicons_drawable": "boost_for_reddit"
-    },
-    {
-      "id": "com.action.consumerapp/com.action.consumerapp.MainActivity",
-      "lawnicons_drawable": "action"
-    },
-    {
-      "id": "com.betafish.adblocksbrowser/org.adblockplus.adblockplussbrowser.app.ui.LauncherActivity",
-      "lawnicons_drawable": "adblock"
-    },
-    {
-      "id": "com.catawiki2/com.catawiki.mobile.splash.ui.SplashActivity",
-      "lawnicons_drawable": "catawiki"
-    },
-    {
-      "id": "dev.cognitivity.chronal/dev.cognitivity.chronal.activity.MainActivity",
-      "lawnicons_drawable": "chronal"
     },
     {
       "id": "fm.dice/fm.dice.splash.presentation.views.SplashActivity",
@@ -2421,6 +2389,598 @@
     {
       "id": "com.coloros.digitalwellbeing/com.coloros.minorsmode.ui.LauncherActivity",
       "lawnicons_drawable": "coloros_digital_wellbeing"
+    },
+    {
+      "id": "com.onepassword.android/com.onepassword.android.app.StartActivity",
+      "lawnicons_drawable": "_1password"
+    },
+    {
+      "id": "com.chewy.android/com.chewy.android.features.splash.SplashActivity",
+      "lawnicons_drawable": "chewy"
+    },
+    {
+      "id": "net.daylio/net.daylio.activities.OverviewActivity",
+      "lawnicons_drawable": "daylio"
+    },
+    {
+      "id": "com.thestorygraph.thestorygraph/com.thestorygraph.thestorygraph.MainActivity",
+      "lawnicons_drawable": "storygraph"
+    },
+    {
+      "id": "vo.threes.exclaim/com.unity3d.player.UnityPlayerActivity",
+      "lawnicons_drawable": "threes"
+    },
+    {
+      "id": "in.usefulapp.timelybills/in.usefulapps.timelybills.activity.SplashActivity",
+      "lawnicons_drawable": "bill_payment_organizer"
+    },
+    {
+      "id": "com.digitalextremes.warframenexus/com.digitalextremes.warframenexus.WarframeCompanionActivity",
+      "lawnicons_drawable": "warframe_companion"
+    },
+    {
+      "id": "com.wf.wellsfargomobile/com.wf.wellsfargomobile.LauncherActivity",
+      "lawnicons_drawable": "wells_fargo"
+    },
+    {
+      "id": "com.music.bitchord/com.music.bitchord.LauncherGlassLight",
+      "lawnicons_drawable": "bitchord"
+    },
+    {
+      "id": "ai.character.app/ai.character.app.MainActivityDefault",
+      "lawnicons_drawable": "character_ai"
+    },
+    {
+      "id": "ua.syt0r.kanji.fdroid/ua.syt0r.kanji.presentation.screen.main.FdroidMainActivity",
+      "lawnicons_drawable": "kanji_dojo"
+    },
+    {
+      "id": "com.oppo.usercenter/com.oppo.usercenter.vip.UCVIPMainActivity",
+      "lawnicons_drawable": "my_oppo"
+    },
+    {
+      "id": "com.safaricom.mpesa.lifestyle/com.huawei.digitalpayment.consumer.basic.ui.activity.SplashActivity",
+      "lawnicons_drawable": "m_pesa"
+    },
+    {
+      "id": "com.playgendary.tom/com.unity3d.player.UnityPlayerActivity",
+      "lawnicons_drawable": "tomb_of_the_mask"
+    },
+    {
+      "id": "in.amazon.mShop.android.shopping/com.amazon.mShop.amazonnow.AmazonNowHomeActivityAlias",
+      "lawnicons_drawable": "amazon_now"
+    },
+    {
+      "id": "in.chartr.transit/in.chartr.transit.onboarding.SplashScreenActivity",
+      "lawnicons_drawable": "chartr"
+    },
+    {
+      "id": "com.sraoss.dmrc/com.sraoss.dmrc.MainActivity",
+      "lawnicons_drawable": "dmrc_momentum"
+    },
+    {
+      "id": "com.nothing.essentialapps/com.nothing.essentialapps.MainActivity",
+      "lawnicons_drawable": "essential_apps"
+    },
+    {
+      "id": "com.gsm.customer/com.gsm.customer.ui.splash.SplashActivity",
+      "lawnicons_drawable": "xanh_sm"
+    },
+    {
+      "id": "com.lastwave.app/com.lastwave.app.MainActivity",
+      "lawnicons_drawable": "lastwave"
+    },
+    {
+      "id": "com.balancehero.truebalance/com.balancehero.truebalance.startup.LauncherDefault",
+      "lawnicons_drawable": "truebalance"
+    },
+    {
+      "id": "octohide.vpn/com.octohide.vpn.MainActivity",
+      "lawnicons_drawable": "octohide_vpn"
+    },
+    {
+      "id": "xyz.zedler.patrick.tack/xyz.zedler.patrick.tack.activity.SplashActivity",
+      "lawnicons_drawable": "tack_metronome"
+    },
+    {
+      "id": "com.DevExtras.VoiceTools/crc64ebabd5372c0ee16b.MainActivity",
+      "lawnicons_drawable": "generic_microphone"
+    },
+    {
+      "id": "com.zhiliaoapp.musically/cat.narezany.margyt.Icon22",
+      "lawnicons_drawable": "tiktok"
+    },
+    {
+      "id": "com.whatsapp/com.whatsapp.AppIcon14",
+      "lawnicons_drawable": "whatsapp"
+    },
+    {
+      "id": "im.thebot.messenger/im.thebot.SplashAliasDefault",
+      "lawnicons_drawable": "botim"
+    },
+    {
+      "id": "so.circle.circle/so.circle.circle.MainActivity",
+      "lawnicons_drawable": "circle"
+    },
+    {
+      "id": "com.glassdoor.app/com.glassdoor.app.presentation.ui.MainActivity",
+      "lawnicons_drawable": "glassdoor"
+    },
+    {
+      "id": "com.google.android.apps.adwords/com.google.android.apps.adwords.InitialLoadingActivity",
+      "lawnicons_drawable": "google_ads"
+    },
+    {
+      "id": "money.jupiter/money.jupiter.MainActivityNewYear",
+      "lawnicons_drawable": "jupiter"
+    },
+    {
+      "id": "com.matiks.app/com.matiks.app.MainActivityDefault",
+      "lawnicons_drawable": "matiks"
+    },
+    {
+      "id": "com.whizdm.moneyview.loans/com.whizdm.moneyview.loans.launcher.LauncherActivityDefault",
+      "lawnicons_drawable": "moneyview"
+    },
+    {
+      "id": "com.replit.app/com.replit.app.MainActivity",
+      "lawnicons_drawable": "replit"
+    },
+    {
+      "id": "com.shortwave.android/shortwave.android.ui.MainActivity",
+      "lawnicons_drawable": "shortwave"
+    },
+    {
+      "id": "com.splendapps.splendo/com.splendapps.splendo.activity.MainActivity",
+      "lawnicons_drawable": "tasks"
+    },
+    {
+      "id": "com.ubercab.driver/com.ubercab.carbon.core.CarbonActivity",
+      "lawnicons_drawable": "uber_driver"
+    },
+    {
+      "id": "com.upwork.android.apps.main/com.upwork.android.apps.main.activity.MainActivity",
+      "lawnicons_drawable": "upwork"
+    },
+    {
+      "id": "com.zype.mobile/com.zype.mobile.MainActivity",
+      "lawnicons_drawable": "zype"
+    },
+    {
+      "id": "net.froemling.bombsquad/net.froemling.bombsquad.MainActivity",
+      "lawnicons_drawable": "bombsquad"
+    },
+    {
+      "id": "com.pedidosya/com.pedidosya.main.access.initialization.SplashActivity",
+      "lawnicons_drawable": "pedidosya"
+    },
+    {
+      "id": "com.firsttouchgames.story/com.firsttouchgames.story.MainActivity",
+      "lawnicons_drawable": "score_hero"
+    },
+    {
+      "id": "com.kitkagames.fallbuddies/com.scopely.unity.ScopelyUnityActivity",
+      "lawnicons_drawable": "stumble_guys"
+    },
+    {
+      "id": "com.skgames.trafficrider/com.unity3d.player.UnityPlayerActivity",
+      "lawnicons_drawable": "traffic_rider"
+    },
+    {
+      "id": "mx.aplazo.mobile.customer/mx.aplazo.mobile.customer.MainActivityDefault",
+      "lawnicons_drawable": "aplazo"
+    },
+    {
+      "id": "com.appsfree.android/com.appsfree.android.ui.main.MainActivity",
+      "lawnicons_drawable": "appsfree"
+    },
+    {
+      "id": "com.raywing.avica/com.remote.cn.MainActivity",
+      "lawnicons_drawable": "avica"
+    },
+    {
+      "id": "com.glasswire.android/com.glasswire.android.presentation.activities.start.StartActivity",
+      "lawnicons_drawable": "glasswire"
+    },
+    {
+      "id": "org.kustom.wallpaper.pro/org.kustom.pro.MainActivity",
+      "lawnicons_drawable": "klwp_pro_key"
+    },
+    {
+      "id": "com.xiaoxun.xunoversea.mibrofit/com.xiaoxun.xunoversea.mibrofit.view.launcher.LauncherActivity",
+      "lawnicons_drawable": "mibro_fit"
+    },
+    {
+      "id": "com.zong.customercare/com.zong.customercare.SplashActivity",
+      "lawnicons_drawable": "my_zong"
+    },
+    {
+      "id": "com.nayapay.app/com.nayapay.app.kotlin.SplashActivity",
+      "lawnicons_drawable": "nayapay"
+    },
+    {
+      "id": "app.netmirror.netmirror/app.netmirror.netmirror.MainActivity",
+      "lawnicons_drawable": "netmirror"
+    },
+    {
+      "id": "com.prisma3D.prisma3D/com.unity3d.player.UnityPlayerActivity",
+      "lawnicons_drawable": "prisma3d"
+    },
+    {
+      "id": "dev.bartuzen.qbitcontroller/dev.bartuzen.qbitcontroller.MainActivity",
+      "lawnicons_drawable": "qbitcontroller"
+    },
+    {
+      "id": "com.governikus.ausweisapp2/com.governikus.ausweisapp2.MainActivity",
+      "lawnicons_drawable": "ausweisapp_bund"
+    },
+    {
+      "id": "me.hackerchick.catima/protect.card_locker.MainActivity",
+      "lawnicons_drawable": "catima"
+    },
+    {
+      "id": "com.synology.dsnote/com.synology.dsnote.activities.SplashActivity",
+      "lawnicons_drawable": "ds_note"
+    },
+    {
+      "id": "de.nucleus.foss_warn/de.nucleus.foss_warn.MainActivity",
+      "lawnicons_drawable": "foss_warn"
+    },
+    {
+      "id": "com.apps.adrcotfas.goodtime/com.apps.adrcotfas.goodtime.settings.GoodtimeLauncherAlias",
+      "lawnicons_drawable": "goodtime"
+    },
+    {
+      "id": "org.onekash.kashcal/org.onekash.kashcal.MainActivityKash",
+      "lawnicons_drawable": "themed_icon_calendar_1"
+    },
+    {
+      "id": "com.artifex.mupdf.mini.app/com.artifex.mupdf.mini.app.LibraryActivity",
+      "lawnicons_drawable": "mupdf"
+    },
+    {
+      "id": "de.avm.android.myfritz2/de.avm.android.one.activities.StartActivity",
+      "lawnicons_drawable": "my_fritz"
+    },
+    {
+      "id": "xyz.malkki.neostumbler/xyz.malkki.neostumbler.MainActivity",
+      "lawnicons_drawable": "vernet"
+    },
+    {
+      "id": "de.divibib.onleihe/de.divibib.onleihe3.MainActivity",
+      "lawnicons_drawable": "onleihe_3"
+    },
+    {
+      "id": "de.astubenbord.paperless_mobile/de.astubenbord.paperless_mobile.MainActivity",
+      "lawnicons_drawable": "paperless"
+    },
+    {
+      "id": "com.synology.projectkailash/com.synology.projectkailash.ui.splash.SplashActivity",
+      "lawnicons_drawable": "synology_photos"
+    },
+    {
+      "id": "org.woheller69.spritpreise/org.woheller69.spritpreise.activities.SplashActivity",
+      "lawnicons_drawable": "spritpreise"
+    },
+    {
+      "id": "de.tk.tkapp/de.tk.tkapp.start.StartActivity",
+      "lawnicons_drawable": "tk"
+    },
+    {
+      "id": "de.corporatebenefits.app/de.corporatebenefits.app.ui.MainActivity",
+      "lawnicons_drawable": "corporate_benefits"
+    },
+    {
+      "id": "cgeo.geocaching/cgeo.geocaching.SplashActivity",
+      "lawnicons_drawable": "c_geo"
+    },
+    {
+      "id": "de.congstar.meincongstar/de.congstar.meincongstar.ui.login.LoginActivity",
+      "lawnicons_drawable": "congstar"
+    },
+    {
+      "id": "at.techbee.jtx/at.techbee.jtx.MainActivity2",
+      "lawnicons_drawable": "jtx_board"
+    },
+    {
+      "id": "com.beeper.android/com.beeper.chat.booper.MainActivity_Default",
+      "lawnicons_drawable": "beeper"
+    },
+    {
+      "id": "dev.jdtech.jellyfin/dev.jdtech.jellyfin.MainActivity",
+      "lawnicons_drawable": "findroid"
+    },
+    {
+      "id": "me.proton.wallet.android/me.proton.wallet.android.activity.MainActivity",
+      "lawnicons_drawable": "proton_wallet"
+    },
+    {
+      "id": "ca.tangerine.clients.banking.app/ca.tangerine.MainActivity",
+      "lawnicons_drawable": "tangerine"
+    },
+    {
+      "id": "org.amnezia.vpn/org.amnezia.vpn.AmneziaActivity",
+      "lawnicons_drawable": "amnezia"
+    },
+    {
+      "id": "com.swiftsoft.anixartd/com.swiftsoft.anixartd.AppIconDefault",
+      "lawnicons_drawable": "anixart"
+    },
+    {
+      "id": "com.blackmagicdesign.android.blackmagiccam/com.blackmagicdesign.android.blackmagiccam.ui.MainActivity",
+      "lawnicons_drawable": "blackmagic_camera"
+    },
+    {
+      "id": "ru.morizo.clatch/ru.morizo.clatch.MainActivity",
+      "lawnicons_drawable": "clatch"
+    },
+    {
+      "id": "com.dev47apps.droidcam/com.dev47apps.droidcam.DroidCam",
+      "lawnicons_drawable": "droidcam"
+    },
+    {
+      "id": "cl.coders.faketraveler/cl.coders.faketraveler.MainActivity",
+      "lawnicons_drawable": "faketraveler"
+    },
+    {
+      "id": "ua.com.streamsoft.pingtools/org.pingtools.app.MainActivity",
+      "lawnicons_drawable": "pingtools"
+    },
+    {
+      "id": "ru.mts.mymts/ru.mts.splash.ActivitySplash",
+      "lawnicons_drawable": "mts"
+    },
+    {
+      "id": "com.atharok.btremote/com.atharok.btremote.presentation.activities.MainActivity",
+      "lawnicons_drawable": "remote_for_android_tv"
+    },
+    {
+      "id": "com.idamob.tinkoff.android/ru.tinkoff.mb.feature.splash.bank.ui.presentation.BankSplashActivity",
+      "lawnicons_drawable": "t_bank"
+    },
+    {
+      "id": "com.github.bmx666.appcachecleaner/com.github.bmx666.appcachecleaner.ui.activity.AppCacheCleanerActivity",
+      "lawnicons_drawable": "cache_cleaner"
+    },
+    {
+      "id": "live.citymall.customer.prod/live.citymall.customer.launcher.DefaultIcon",
+      "lawnicons_drawable": "citymall"
+    },
+    {
+      "id": "com.ipsos.isay/com.talkonlinepanel.core.ui.activities.SplashActivity",
+      "lawnicons_drawable": "ipsos_isay"
+    },
+    {
+      "id": "com.lumina.wallpapers/com.lumina.wallpapers.ui.SplashAPIActivity",
+      "lawnicons_drawable": "lumina_walls"
+    },
+    {
+      "id": "moctale.android.app/moctale.android.app.MainActivity",
+      "lawnicons_drawable": "moctale"
+    },
+    {
+      "id": "com.orion.store/com.orion.store.IconSunset",
+      "lawnicons_drawable": "orion_store"
+    },
+    {
+      "id": "org.geogebra.android.g3d/org.geogebra.android.android.activity.SplashScreenActivity",
+      "lawnicons_drawable": "geogebra_3d_calculator"
+    },
+    {
+      "id": "com.foxdebug.acode/com.foxdebug.acode.MainActivityIconPorcelain",
+      "lawnicons_drawable": "acode"
+    },
+    {
+      "id": "com.swiftsoft.anixartd/com.swiftsoft.anixartd.AppIconDream",
+      "lawnicons_drawable": "anixart"
+    },
+    {
+      "id": "com.caydey.ffshare/com.caydey.ffshare.MainActivity",
+      "lawnicons_drawable": "ffshare"
+    },
+    {
+      "id": "com.media.zatashima.studio/com.media.zatashima.studio.LoadingScreen",
+      "lawnicons_drawable": "gif_maker_editor"
+    },
+    {
+      "id": "no.mobitroll.kahoot.android/no.mobitroll.kahoot.android.Default",
+      "lawnicons_drawable": "kahoot"
+    },
+    {
+      "id": "app.morphe.manager/app.morphe.manager.MainActivity_Dark_2_White",
+      "lawnicons_drawable": "morphe"
+    },
+    {
+      "id": "io.github.devhyper.openvideoeditor/io.github.devhyper.openvideoeditor.main.MainActivity",
+      "lawnicons_drawable": "open_video_editor"
+    },
+    {
+      "id": "swati4star.createpdf/swati4star.createpdf.activity.SplashActivity",
+      "lawnicons_drawable": "pdf_converter"
+    },
+    {
+      "id": "com.desmos.scientific/com.desmos.calculator.MainActivity",
+      "lawnicons_drawable": "desmos_scientific_calculator"
+    },
+    {
+      "id": "com.tianxingjian.supersound/com.tianxingjian.supersound.MainActivity",
+      "lawnicons_drawable": "music_audio_editor"
+    },
+    {
+      "id": "com.toggl.giskard/com.toggl.ui.MainActivity",
+      "lawnicons_drawable": "toggl_track"
+    },
+    {
+      "id": "com.grupet.web.app/com.untis.mobile.ui.activities.launcher.LauncherActivity",
+      "lawnicons_drawable": "untis"
+    },
+    {
+      "id": "com.vpn.lat/com.vpn.lat.MainActivity",
+      "lawnicons_drawable": "vpn_lat"
+    },
+    {
+      "id": "org.mozilla.firefox/org.mozilla.firefox.AppMomo",
+      "lawnicons_drawable": "firefox"
+    },
+    {
+      "id": "com.zaz.translate/com.zaz.translate.WelcomeActivity",
+      "lawnicons_drawable": "hi_translate"
+    },
+    {
+      "id": "com.transsion.mobilecloner/com.transsion.mobilecloner.MainActivity",
+      "lawnicons_drawable": "mobile_cloner"
+    },
+    {
+      "id": "com.transsion.theme/com.transsion.theme.business.store.main.ThemeMainActivity",
+      "lawnicons_drawable": "themes"
+    },
+    {
+      "id": "com.naver.linewebtoon/com.naver.linewebtoon.splash.SplashActivity",
+      "lawnicons_drawable": "webtoon"
+    },
+    {
+      "id": "com.JindoBlu.FourPlayers/com.unity3d.player.UnityPlayerActivity",
+      "lawnicons_drawable": "_1_2_3_4_player_games"
+    },
+    {
+      "id": "com.JindoBlu.TwoPlayerGamesChallenge/com.unity3d.player.UnityPlayerActivity",
+      "lawnicons_drawable": "_2_player_games_the_challenge"
+    },
+    {
+      "id": "com.gameloft.android.ANMP.GloftA8HM/com.gameloft.android.ANMP.GloftA8HM.MainActivity",
+      "lawnicons_drawable": "asphalt_8_airborne"
+    },
+    {
+      "id": "de.schildbach.wallet/wallet.ui.WalletActivity",
+      "lawnicons_drawable": "bitcoin_wallet"
+    },
+    {
+      "id": "com.sosauce.cutemusic/com.sosauce.chocola.app.MainActivity",
+      "lawnicons_drawable": "music_player"
+    },
+    {
+      "id": "com.dot.gallery/com.dot.gallery.Launcher_Gallery_GalleryLogo",
+      "lawnicons_drawable": "refra"
+    },
+    {
+      "id": "org.mian.gitnex/org.mian.gitnex.activities.MainActivity",
+      "lawnicons_drawable": "gitnex"
+    },
+    {
+      "id": "com.studio27.MelonPlayground/com.unity3d.player.UnityPlayerActivity",
+      "lawnicons_drawable": "melon_sandbox"
+    },
+    {
+      "id": "com.m2049r.xmrwallet/com.m2049r.xmrwallet.MainActivity",
+      "lawnicons_drawable": "monerujo"
+    },
+    {
+      "id": "paige.navic/paige.navic.MainActivityDefault",
+      "lawnicons_drawable": "navic"
+    },
+    {
+      "id": "com.termux.nix/com.termux.app.TermuxActivity",
+      "lawnicons_drawable": "nix_on_droid"
+    },
+    {
+      "id": "org.courville.nova/org.courville.nova.browser.BrowserActivityVideo",
+      "lawnicons_drawable": "nova_video_player"
+    },
+    {
+      "id": "de.blinkt.openvpn/de.blinkt.openvpn.activities.MainActivity",
+      "lawnicons_drawable": "openvpn_for_android"
+    },
+    {
+      "id": "com.rbn.qtsettings/com.rbn.qtsettings.MainActivity",
+      "lawnicons_drawable": "quicktile_settings"
+    },
+    {
+      "id": "com.Psyonix.RL2D/com.epicgames.ue4.SplashActivity",
+      "lawnicons_drawable": "rocket_league_sideswipe"
+    },
+    {
+      "id": "com.teamwood.spacewood.unity/com.unity3d.player.UnityPlayerActivity",
+      "lawnicons_drawable": "super_auto_pets"
+    },
+    {
+      "id": "org.supertuxkart.stk/org.supertuxkart.stk.SuperTuxKartActivity",
+      "lawnicons_drawable": "supertuxkart"
+    },
+    {
+      "id": "com.omaawr.tuisku/com.omaawr.tuisku.MainActivity",
+      "lawnicons_drawable": "tuisku"
+    },
+    {
+      "id": "tj.alif.mobi/tj.alif.mobi.DefaultIcon",
+      "lawnicons_drawable": "alif_mobi"
+    },
+    {
+      "id": "sg.bigo.live/sg.bigo.live.home.MainActivity",
+      "lawnicons_drawable": "bigo_live"
+    },
+    {
+      "id": "com.freereels.app/com.dramawave.app.splash.SplashActivity",
+      "lawnicons_drawable": "freereels"
+    },
+    {
+      "id": "ru.mail.mailapp/ru.mail.gamification.alias.MailLauncherAlias",
+      "lawnicons_drawable": "mail"
+    },
+    {
+      "id": "com.funtomic.matchmasters/com.funtomic.matchmasters.MMUnityPlayerActivity",
+      "lawnicons_drawable": "match_masters"
+    },
+    {
+      "id": "com.maxxt.pcradio/com.maxxt.pcradio.MainActivity",
+      "lawnicons_drawable": "pcradio"
+    },
+    {
+      "id": "tj.somon.somontj/tj.somon.somontj.AppActivity",
+      "lawnicons_drawable": "somon"
+    },
+    {
+      "id": "com.vk.vkvideo/com.vk.video.screens.main.MainActivity",
+      "lawnicons_drawable": "vk_video"
+    },
+    {
+      "id": "com.redsoft.zerocleaner/com.redsoft.zerocleaner.ui.activities.main.MainActivity",
+      "lawnicons_drawable": "zero_cleaner"
+    },
+    {
+      "id": "ru.yandex.disk/ru.yandex.disk.DefaultIcon",
+      "lawnicons_drawable": "yandex_disk"
+    },
+    {
+      "id": "ru.beru.android/ru.yandex.market.ui.splash.MarketSplashActivity",
+      "lawnicons_drawable": "yandex_market"
+    },
+    {
+      "id": "com.hihonor.phoneservice/com.hihonor.phoneservice.LaunchActivity",
+      "lawnicons_drawable": "my_honor"
+    },
+    {
+      "id": "ru.mail.cloud/ru.mail.cloud.ui.settingsRedesign.changeIcon.iconAlias.ClassicIcon",
+      "lawnicons_drawable": "cloud_mail_ru"
+    },
+    {
+      "id": "com.hihonor.appmarket/com.hihonor.appmarket.launcher.entrance.shortcut.LauncherHotGameActivity",
+      "lawnicons_drawable": "huawei_appgallery"
+    },
+    {
+      "id": "com.hihonor.appmarket/com.hihonor.appmarket.launcher.entrance.shortcut.LauncherHotAppActivity",
+      "lawnicons_drawable": "huawei_appgallery"
+    },
+    {
+      "id": "ru.yoo.money/ru.yoo.money.entryPoint.presentation.EntryPointActivity",
+      "lawnicons_drawable": "yoomoney"
+    },
+    {
+      "id": "ru.yandex.music/ru.yandex.music.main.MainScreenActivity",
+      "lawnicons_drawable": "yandex_music"
+    },
+    {
+      "id": "com.yandex.browser/com.yandex.browser.YandexBrowserActivity",
+      "lawnicons_drawable": "yandex_browser"
     }
   ]
 }

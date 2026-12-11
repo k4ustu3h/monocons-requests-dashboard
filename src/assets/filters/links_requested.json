@@ -3,6 +3,18 @@
   "description": "Apps supported in Monocons but with additional components linked in Lawnicons.",
   "links": [
     {
+      "id": "com.sosauce.cutemusic/com.sosauce.chocola.app.MainActivity",
+      "existing_drawable": "music_player",
+      "name": "Chocola",
+      "components": [
+        "com.sosauce.cutemusic/com.sosauce.chocola.app.MainActivity",
+        "com.sosauce.cutemusic/com.sosauce.chocola.core.MainActivity",
+        "com.sosauce.cutemusic/com.sosauce.chocola.presentation.MainActivity",
+        "com.sosauce.cutemusic/com.sosauce.cutemusic.main.MainActivity",
+        "com.sosauce.cutemusic/com.sosauce.cutemusic.presentation.MainActivity"
+      ]
+    },
+    {
       "id": "com.cinehd/com.cinehd.SplashAdActivity",
       "existing_drawable": "just_player",
       "name": "CineHD",
@@ -10,6 +22,13 @@
         "com.cinehd/com.cinehd.MainActivity",
         "com.cinehd/com.cinehd.SplashAdActivity"
       ]
+    },
+    {
+      "id": "in.amazon.mShop.android.shopping/com.amazon.mShop.amazonnow.AmazonNowHomeActivityAlias",
+      "existing_drawable": "amazon_pay",
+      "name": "Amazon Now",
+      "installs": "500,000,000+",
+      "drawable": "amazon_now"
     },
     {
       "id": "remix.myplayer/remix.myplayer.ui.activity.ComposeActivity",

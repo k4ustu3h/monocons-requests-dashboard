@@ -20,18 +20,6 @@
       "drawable": "simple_calendar_pro"
     },
     {
-      "id": "com.sosauce.cutemusic/com.sosauce.chocola.app.MainActivity",
-      "existing_drawable": "music_player",
-      "name": "Chocola",
-      "components": [
-        "com.sosauce.cutemusic/com.sosauce.chocola.app.MainActivity",
-        "com.sosauce.cutemusic/com.sosauce.chocola.core.MainActivity",
-        "com.sosauce.cutemusic/com.sosauce.chocola.presentation.MainActivity",
-        "com.sosauce.cutemusic/com.sosauce.cutemusic.main.MainActivity",
-        "com.sosauce.cutemusic/com.sosauce.cutemusic.presentation.MainActivity"
-      ]
-    },
-    {
       "id": "com.antutu.benchmark.full/com.android.module.graphics.app.MainActivity",
       "existing_drawable": "droiddeck",
       "name": "AnTuTu Benchmark",
@@ -150,13 +138,6 @@
       "name": "Algar Telecom",
       "installs": "1,000,000+",
       "drawable": "algar_telecom"
-    },
-    {
-      "id": "in.amazon.mShop.android.shopping/com.amazon.mShop.amazonnow.AmazonNowHomeActivityAlias",
-      "existing_drawable": "amazon_pay",
-      "name": "Amazon Now",
-      "installs": "500,000,000+",
-      "drawable": "amazon_now"
     },
     {
       "id": "com.example.libusbAndroidTest/com.example.libusbAndroidTest.MainActivity",
@@ -368,6 +349,18 @@
       "id": "one.only.player/one.only.player.MainActivity",
       "existing_drawable": "just_player",
       "name": "Only Player"
+    },
+    {
+      "id": "com.opera.mini.native.beta/com.opera.android.Default",
+      "existing_drawable": "opera_browser",
+      "name": "Opera Mini Beta",
+      "installs": "100,000,000+",
+      "drawable": "opera_mini_beta"
+    },
+    {
+      "id": "com.bskit.osint/com.bskit.osint.MainActivity",
+      "existing_drawable": "generic_search",
+      "name": "OSINT"
     }
   ]
 }
