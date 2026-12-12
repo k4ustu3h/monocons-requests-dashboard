@@ -2,8 +2,8 @@ name: Prune Requests
 
 on:
   schedule:
-    - cron: "17 1 * * *"
-      timezone: Europe/Moscow
+    - cron: "37 01 * * *"
+      timezone: "Asia/Kolkata"
   workflow_dispatch:
 
 permissions:
