@@ -3,18 +3,6 @@
   "description": "Apps supported in Monocons but with additional components linked in Lawnicons.",
   "links": [
     {
-      "id": "com.sosauce.cutemusic/com.sosauce.chocola.app.MainActivity",
-      "existing_drawable": "music_player",
-      "name": "Chocola",
-      "components": [
-        "com.sosauce.cutemusic/com.sosauce.chocola.app.MainActivity",
-        "com.sosauce.cutemusic/com.sosauce.chocola.core.MainActivity",
-        "com.sosauce.cutemusic/com.sosauce.chocola.presentation.MainActivity",
-        "com.sosauce.cutemusic/com.sosauce.cutemusic.main.MainActivity",
-        "com.sosauce.cutemusic/com.sosauce.cutemusic.presentation.MainActivity"
-      ]
-    },
-    {
       "id": "com.cinehd/com.cinehd.SplashAdActivity",
       "existing_drawable": "just_player",
       "name": "CineHD",

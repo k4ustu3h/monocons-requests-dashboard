@@ -1,31 +1,31 @@
 {
   "com": {
-    "requests": 1190,
-    "done": 6919,
-    "total": 8109,
+    "requests": 1183,
+    "done": 6930,
+    "total": 8113,
     "global": 0,
     "global_installs": 0
   },
   "org": {
-    "requests": 91,
-    "done": 944,
+    "requests": 89,
+    "done": 946,
     "total": 1035,
     "global": 0,
     "global_installs": 0
   },
   "de": {
-    "requests": 696,
-    "done": 134,
-    "total": 830,
-    "global": 667,
-    "global_installs": 4373992905
+    "requests": 683,
+    "done": 136,
+    "total": 819,
+    "global": 655,
+    "global_installs": 4373892795
   },
   "jp": {
-    "requests": 453,
+    "requests": 441,
     "done": 37,
-    "total": 490,
-    "global": 440,
-    "global_installs": 8021940300
+    "total": 478,
+    "global": 428,
+    "global_installs": 8021840190
   },
   "in": {
     "requests": 360,
@@ -35,18 +35,11 @@
     "global_installs": 3383528820
   },
   "ru": {
-    "requests": 314,
+    "requests": 313,
     "done": 64,
-    "total": 378,
-    "global": 303,
-    "global_installs": 5321864310
-  },
-  "ch": {
-    "requests": 292,
-    "done": 58,
-    "total": 350,
-    "global": 290,
-    "global_installs": 2782220630
+    "total": 377,
+    "global": 302,
+    "global_installs": 5321854310
   },
   "br": {
     "requests": 277,
@@ -55,6 +48,13 @@
     "global": 255,
     "global_installs": 2540886325
   },
+  "ch": {
+    "requests": 279,
+    "done": 59,
+    "total": 338,
+    "global": 278,
+    "global_installs": 2782120520
+  },
   "it": {
     "requests": 212,
     "done": 50,
@@ -62,19 +62,19 @@
     "global": 196,
     "global_installs": 1400979620
   },
-  "cz": {
-    "requests": 218,
-    "done": 15,
-    "total": 233,
-    "global": 214,
-    "global_installs": 3550849910
-  },
   "app": {
-    "requests": 34,
-    "done": 196,
+    "requests": 31,
+    "done": 199,
     "total": 230,
     "global": 0,
     "global_installs": 0
+  },
+  "cz": {
+    "requests": 206,
+    "done": 15,
+    "total": 221,
+    "global": 202,
+    "global_installs": 3550749800
   },
   "us": {
     "requests": 187,
@@ -84,8 +84,8 @@
     "global_installs": 2343574065
   },
   "io": {
-    "requests": 54,
-    "done": 132,
+    "requests": 53,
+    "done": 133,
     "total": 186,
     "global": 0,
     "global_installs": 0
@@ -147,11 +147,11 @@
     "global_installs": 510900110
   },
   "ca": {
-    "requests": 97,
+    "requests": 85,
     "done": 16,
-    "total": 113,
-    "global": 95,
-    "global_installs": 1419061860
+    "total": 101,
+    "global": 83,
+    "global_installs": 1418961750
   },
   "at": {
     "requests": 86,
@@ -259,18 +259,11 @@
     "global_installs": 497725000
   },
   "tj": {
-    "requests": 33,
+    "requests": 32,
     "done": 5,
-    "total": 38,
-    "global": 32,
-    "global_installs": 463310005
-  },
-  "sg": {
-    "requests": 33,
-    "done": 2,
-    "total": 35,
-    "global": 32,
-    "global_installs": 463310005
+    "total": 37,
+    "global": 31,
+    "global_installs": 463300005
   },
   "ee": {
     "requests": 28,
@@ -278,6 +271,13 @@
     "total": 34,
     "global": 28,
     "global_installs": 208521000
+  },
+  "sg": {
+    "requests": 32,
+    "done": 2,
+    "total": 34,
+    "global": 31,
+    "global_installs": 463300005
   },
   "eu": {
     "requests": 10,
