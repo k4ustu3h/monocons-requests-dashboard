@@ -12,6 +12,17 @@
       ]
     },
     {
+      "id": "com.djezzy.internet/com.djezzy.internet.MainActivity",
+      "existing_drawable": "just_player",
+      "name": "Djezzy",
+      "components": [
+        "com.djezzy.internet/com.djezzy.internet.MainActivity",
+        "com.djezzy.internet/com.djezzy.internet.ui.activities.SplashActivity"
+      ],
+      "installs": "10,000,000+",
+      "drawable": "djezzy"
+    },
+    {
       "id": "in.amazon.mShop.android.shopping/com.amazon.mShop.amazonnow.AmazonNowHomeActivityAlias",
       "existing_drawable": "amazon_pay",
       "name": "Amazon Now",

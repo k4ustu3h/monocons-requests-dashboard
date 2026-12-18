@@ -62,17 +62,6 @@
       "drawable": "coins"
     },
     {
-      "id": "com.djezzy.internet/com.djezzy.internet.MainActivity",
-      "existing_drawable": "just_player",
-      "name": "Djezzy",
-      "components": [
-        "com.djezzy.internet/com.djezzy.internet.MainActivity",
-        "com.djezzy.internet/com.djezzy.internet.ui.activities.SplashActivity"
-      ],
-      "installs": "10,000,000+",
-      "drawable": "djezzy"
-    },
-    {
       "id": "com.fplay.activity/com.fptplay.mobile.DefaultLauncherAlias",
       "existing_drawable": "just_player",
       "name": "FPT Play",
@@ -361,6 +350,13 @@
       "id": "com.bskit.osint/com.bskit.osint.MainActivity",
       "existing_drawable": "generic_search",
       "name": "OSINT"
+    },
+    {
+      "id": "com.xsdev.pdfreader.pdfeditor.pdf.document/com.rpdev.docreadermainV2.SplashActivity",
+      "existing_drawable": "generic_pdf_file",
+      "name": "PDF Editor",
+      "installs": "10,000,000+",
+      "drawable": "pdf_editor"
     }
   ]
 }

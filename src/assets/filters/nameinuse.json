@@ -185,6 +185,42 @@
     {
       "id": "swati4star.createpdf/swati4star.createpdf.activity.SplashActivity",
       "existing_drawable": "generic_pdf_square"
+    },
+    {
+      "id": "com.huawei.browser/com.huawei.browser.Main2",
+      "existing_drawable": "generic_browser"
+    },
+    {
+      "id": "com.huawei.filemanager/com.huawei.hidisk.filemanager.FileManager",
+      "existing_drawable": "generic_files"
+    },
+    {
+      "id": "com.huawei.mirror/com.huawei.mirror.Mirror",
+      "existing_drawable": "generic_screen_share_outlined"
+    },
+    {
+      "id": "com.huawei.android.thememanager/com.huawei.android.thememanager.mvp.view.activity.onlinebase.PageActivity",
+      "existing_drawable": "themes"
+    },
+    {
+      "id": "com.microsoft.translator/com.microsoft.translator.TranslateHomeActivity",
+      "existing_drawable": "monocles_translator"
+    },
+    {
+      "id": "com.huawei.android.totemweather/com.huawei.android.totemweather.WeatherHome",
+      "existing_drawable": "weather"
+    },
+    {
+      "id": "com.seca.contacts/com.seca.contacts.LauncherPlain",
+      "existing_drawable": "generic_contacts"
+    },
+    {
+      "id": "com.mojang.v126443xxxx/com.mojang.minecraftpe.MainActivity",
+      "existing_drawable": "minecraft"
+    },
+    {
+      "id": "com.fungame.fakecall.prankfriend/com.fungame.fakecall.prankfriend.ui.activity.SplashActivity",
+      "existing_drawable": "generic_dialer"
     }
   ]
 }
