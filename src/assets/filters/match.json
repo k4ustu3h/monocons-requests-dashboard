@@ -31,6 +31,10 @@
       "existing_drawable": "music_player"
     },
     {
+      "id": "com.community.newroom/com.community.newroom.MainActivity",
+      "existing_drawable": "moviebox"
+    },
+    {
       "id": "in.amazon.mShop.android.shopping/com.amazon.mShop.amazonnow.AmazonNowHomeActivityAlias",
       "existing_drawable": "amazon_shopping"
     },
@@ -43,20 +47,8 @@
       "existing_drawable": "kashcal"
     },
     {
-      "id": "com.google.android.apps.photosgo/com.google.android.archive.ReactivateActivity",
-      "existing_drawable": "gallery_go"
-    },
-    {
-      "id": "com.foxdebug.acodefree/com.foxdebug.acode.MainActivityIconDefault",
-      "existing_drawable": "acode"
-    },
-    {
       "id": "com.seca.phone/com.seca.phone.LauncherPlain",
       "existing_drawable": "generic_call_filled"
-    },
-    {
-      "id": "io.github.rabehx.securify/io.github.rabehx.securify.MainActivity",
-      "existing_drawable": "securify"
     },
     {
       "id": "com.miui.gallery/com.miui.gallery.MainActivity",
@@ -65,10 +57,6 @@
     {
       "id": "com.miui.notes/com.miui.notes.notesui.feature.note.presentation.list.AINoteListActivity",
       "existing_drawable": "generic_notes"
-    },
-    {
-      "id": "com.fsn.nykaa/com.fsn.nykaa.firstIcon",
-      "existing_drawable": "nykaa"
     }
   ]
 }

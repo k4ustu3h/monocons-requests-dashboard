@@ -32,7 +32,7 @@
     },
     {
       "id": "com.pixel.gallery/com.pixel.gallery.MainActivity",
-      "existing_drawable": "refra_gallery"
+      "existing_drawable": "gallery_go"
     },
     {
       "id": "com.samsung.android.galaxycontinuity/com.samsung.android.galaxycontinuity.SplashActivity",
@@ -132,7 +132,7 @@
     },
     {
       "id": "dev.goodwy.gallery/dev.goodwy.gallery.activities.SplashActivity.Original",
-      "existing_drawable": "refra_gallery"
+      "existing_drawable": "gallery_go"
     },
     {
       "id": "com.easilydo.mail/com.easilydo.mail.ui.SplashActivity",
@@ -213,10 +213,6 @@
     {
       "id": "com.seca.contacts/com.seca.contacts.LauncherPlain",
       "existing_drawable": "generic_contacts"
-    },
-    {
-      "id": "com.mojang.v126443xxxx/com.mojang.minecraftpe.MainActivity",
-      "existing_drawable": "minecraft"
     },
     {
       "id": "com.fungame.fakecall.prankfriend/com.fungame.fakecall.prankfriend.ui.activity.SplashActivity",

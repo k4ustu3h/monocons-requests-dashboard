@@ -134,13 +134,6 @@
       "name": "Apple Dongle Volume Fixer"
     },
     {
-      "id": "com.tomclaw.appsend_rb/com.tomclaw.appsend_rb.screen.apps.AppsActivity",
-      "existing_drawable": "appsend",
-      "name": "AppSend",
-      "installs": "10,000+",
-      "drawable": "appsend"
-    },
-    {
       "id": "com.musicplayer.playermusic/com.musicplayer.playermusic.activities.AudifyStartActivity",
       "existing_drawable": "just_player",
       "name": "Audify Player",
@@ -291,11 +284,6 @@
       "name": "M3Play"
     },
     {
-      "id": "com.community.newroom/com.mymovie.activity.MySplashActivity",
-      "existing_drawable": "moviebox",
-      "name": "MovieBox"
-    },
-    {
       "id": "com.android.bbkmusic/com.android.bbkmusic.WidgetToTrackActivity",
       "existing_drawable": "music_player",
       "name": "Music"
@@ -357,6 +345,20 @@
       "name": "PDF Editor",
       "installs": "10,000,000+",
       "drawable": "pdf_editor"
+    },
+    {
+      "id": "com.ihenvyr.platinum_karaoke_songbook_app/com.ihenvyr.platinum_karaoke_songbook_app.MainActivity",
+      "existing_drawable": "music_player",
+      "name": "Platinum Karaoke Songbook",
+      "installs": "1,000,000+",
+      "drawable": "platinum_karaoke_songbook"
+    },
+    {
+      "id": "gpm.tnt_premier/one.premier.handheld.presentationlayer.activities.SplashActivity",
+      "existing_drawable": "just_player",
+      "name": "PREMIER",
+      "installs": "10,000,000+",
+      "drawable": "premier"
     }
   ]
 }
