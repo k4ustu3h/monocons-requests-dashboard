@@ -284,6 +284,11 @@
       "name": "M3Play"
     },
     {
+      "id": "momo.gram/org.telegram.messenger.MomogramDefaultIcon",
+      "existing_drawable": "nekogram",
+      "name": "Momogram"
+    },
+    {
       "id": "com.android.bbkmusic/com.android.bbkmusic.WidgetToTrackActivity",
       "existing_drawable": "music_player",
       "name": "Music"
@@ -352,13 +357,6 @@
       "name": "Platinum Karaoke Songbook",
       "installs": "1,000,000+",
       "drawable": "platinum_karaoke_songbook"
-    },
-    {
-      "id": "gpm.tnt_premier/one.premier.handheld.presentationlayer.activities.SplashActivity",
-      "existing_drawable": "just_player",
-      "name": "PREMIER",
-      "installs": "10,000,000+",
-      "drawable": "premier"
     }
   ]
 }

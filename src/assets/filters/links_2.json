@@ -5,6 +5,13 @@
   "total_batches": 2,
   "links": [
     {
+      "id": "gpm.tnt_premier/one.premier.handheld.presentationlayer.activities.SplashActivity",
+      "existing_drawable": "just_player",
+      "name": "PREMIER",
+      "installs": "10,000,000+",
+      "drawable": "premier"
+    },
+    {
       "id": "com.dynamixsoftware.printershare.amazon/com.dynamixsoftware.printershare.ActivityMain",
       "existing_drawable": "generic_printer",
       "name": "PrinterShare"
