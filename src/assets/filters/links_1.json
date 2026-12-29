@@ -2,7 +2,7 @@
   "label": "Links",
   "description": "Apps supported in Monocons but with additional components linked in Lawnicons.",
   "batch": 1,
-  "total_batches": 2,
+  "total_batches": 3,
   "links": [
     {
       "id": "com.simplemobiletools.calendar.pro/com.simplemobiletools.calendar.pro.activities.SplashActivity.Amber",
@@ -28,6 +28,18 @@
         "com.antutu.benchmark.full/com.antutu.benchmark.full.MainActivity",
         "com.antutu.benchmark.full/com.example.benchmark.full.MainActivity"
       ]
+    },
+    {
+      "id": "com.instagram.android/com.instagram.android.activity.MainTabActivity.humberto",
+      "existing_drawable": "instagram",
+      "name": "Instagram",
+      "components": [
+        "com.instagram.android/com.instagram.android.activity.MainTabActivity.humberto",
+        "com.instagram.android/com.instagram.android.activity.MainTabActivity.hushgram_light",
+        "com.instagram.android/com.instagram.android.activity.MainTabActivity.ricky"
+      ],
+      "installs": "5,000,000,000+",
+      "drawable": "instagram"
     },
     {
       "id": "com.opera.browser.beta/com.opera.Launcher5",
@@ -62,6 +74,17 @@
       "drawable": "coins"
     },
     {
+      "id": "com.duolingo/com.duolingo.app.InactiveBlackAndWhiteLauncher",
+      "existing_drawable": "duolingo",
+      "name": "Duolingo",
+      "components": [
+        "com.duolingo/com.duolingo.app.InactiveBlackAndWhiteLauncher",
+        "com.duolingo/com.duolingo.app.InactiveRockLauncherRock"
+      ],
+      "installs": "1,000,000,000+",
+      "drawable": "duolingo"
+    },
+    {
       "id": "com.fplay.activity/com.fptplay.mobile.DefaultLauncherAlias",
       "existing_drawable": "just_player",
       "name": "FPT Play",
@@ -71,6 +94,28 @@
       ],
       "installs": "10,000,000+",
       "drawable": "fpt_play"
+    },
+    {
+      "id": "com.grabtaxi.passenger/com.google.android.archive.ReactivateActivity",
+      "existing_drawable": "grab",
+      "name": "Grab",
+      "components": [
+        "com.grabtaxi.passenger/com.google.android.archive.ReactivateActivity",
+        "com.grabtaxi.passenger/com.grab.pax.newface.common.alias.IndonesiaCampaignLauncherAlias"
+      ],
+      "installs": "100,000,000+",
+      "drawable": "grab"
+    },
+    {
+      "id": "com.mercadolibre/com.mercadolibre.SplashActivityAliasBlackFriday2026",
+      "existing_drawable": "mercado_pago",
+      "name": "Mercado Libre",
+      "components": [
+        "com.mercadolibre/com.mercadolibre.SplashActivityAliasBlackFriday2026",
+        "com.mercadolibre/com.mercadolibre.SplashActivityAliasNavidad"
+      ],
+      "installs": "500,000,000+",
+      "drawable": "mercado_libre"
     },
     {
       "id": "com.github.musicyou/com.github.musicyou.MainActivity",
@@ -115,6 +160,27 @@
       "drawable": "track_graph"
     },
     {
+      "id": "com.foxdebug.acode/com.foxdebug.acode.MainActivityIconMidnightCircuit",
+      "existing_drawable": "acode",
+      "name": "Acode",
+      "installs": "10,000+",
+      "drawable": "acode"
+    },
+    {
+      "id": "com.duong56.adbkit/com.duong56.adbkit.MainActivity",
+      "existing_drawable": "generic_shell",
+      "name": "AdbKit",
+      "installs": "1,000+",
+      "drawable": "adbkit"
+    },
+    {
+      "id": "ahaflix.tv/com.yvs.ottfalcon.DefaultLauncherAlias",
+      "existing_drawable": "aha",
+      "name": "aha",
+      "installs": "10,000,000+",
+      "drawable": "aha"
+    },
+    {
       "id": "com.ais.mimo.AISPlay/net.vimmi.core.launcher.StartupActivity",
       "existing_drawable": "just_player",
       "name": "AIS PLAY",
@@ -127,6 +193,18 @@
       "name": "Algar Telecom",
       "installs": "1,000,000+",
       "drawable": "algar_telecom"
+    },
+    {
+      "id": "com.reader.office.document.viewer.editor.text.filesheet.presentation.pdfdisplay/com.brian.base_application.start.SplashActivity",
+      "existing_drawable": "generic_pdf_file",
+      "name": "All PDF Reader"
+    },
+    {
+      "id": "com.ram.chocolate.search/com.ram.chocolate.search.activity.MainActivity",
+      "existing_drawable": "generic_search",
+      "name": "App Search",
+      "installs": "100,000+",
+      "drawable": "app_search"
     },
     {
       "id": "com.example.libusbAndroidTest/com.example.libusbAndroidTest.MainActivity",
@@ -162,9 +240,30 @@
       "drawable": "blutspende"
     },
     {
+      "id": "be.burgerbrandsbelgium.burgerking/be.burgerbrandsbelgium.burgerking.MainActivity",
+      "existing_drawable": "burger_king",
+      "name": "Burger King",
+      "installs": "500,000+",
+      "drawable": "burger_king"
+    },
+    {
+      "id": "es.burgerking.android/rbi.android.app.Launcher.bk_roscondelking",
+      "existing_drawable": "burger_king",
+      "name": "Burger King",
+      "installs": "10,000,000+",
+      "drawable": "burger_king"
+    },
+    {
       "id": "com.mathieu.budmaldash00/com.mathieu.budmaldash00.GeometryJump",
       "existing_drawable": "geometry_dash",
       "name": "BurmalDash"
+    },
+    {
+      "id": "com.chess/com.google.android.archive.ReactivateActivity",
+      "existing_drawable": "chess",
+      "name": "Chess",
+      "installs": "100,000,000+",
+      "drawable": "chess"
     },
     {
       "id": "com.sgebrelibanos.aderaser/com.sgebrelibanos.aderaser.MainActivity",
@@ -188,9 +287,49 @@
       "drawable": "dark_evo"
     },
     {
+      "id": "com.waze.morphe/com.waze.FreeMapAppActivity",
+      "existing_drawable": "waze",
+      "name": "De-Waze"
+    },
+    {
+      "id": "com.netflix.NGP.DeadCellsReturnToCastlevania/com.playdigious.deadcells.mobile.DeadCellsLoader",
+      "existing_drawable": "dead_cells",
+      "name": "Dead Cells",
+      "installs": "1,000,000+",
+      "drawable": "dead_cells"
+    },
+    {
+      "id": "com.playdigious.deadcells.mobile/com.playdigious.deadcells.mobile.DeadCellsLoader",
+      "existing_drawable": "dead_cells",
+      "name": "Dead Cells",
+      "installs": "1,000,000+",
+      "drawable": "dead_cells"
+    },
+    {
+      "id": "com.deepseek.chat/com.deepseek.chat.HxIconDefault",
+      "existing_drawable": "deepseek",
+      "name": "DeepSeek",
+      "installs": "100,000,000+",
+      "drawable": "deepseek"
+    },
+    {
       "id": "com.dmholdings.denonremoteapp/com.dmholdings.remoteapp.Startup",
       "existing_drawable": "just_player",
       "name": "Denon Remote"
+    },
+    {
+      "id": "com.Dominos/com.Dominos.activity.alias.LauncherNewYearAlias",
+      "existing_drawable": "dominos_pizza",
+      "name": "Domino's Pizza",
+      "installs": "100,000,000+",
+      "drawable": "dominos_pizza"
+    },
+    {
+      "id": "com.dominos.bd/com.Dominos.activity.alias.LauncherDefaultAlias",
+      "existing_drawable": "dominos_pizza",
+      "name": "Domino's Pizza",
+      "installs": "1,000,000+",
+      "drawable": "dominos_pizza"
     },
     {
       "id": "com.firstyogi.dothing/com.firstyogi.dothing.SigninActivity",
@@ -219,6 +358,18 @@
       "drawable": "easy_keyboard"
     },
     {
+      "id": "com.sync.gboardsync/com.google.android.libraries.inputmethod.launcher.LauncherActivity",
+      "existing_drawable": "gboard",
+      "name": "GboardWu"
+    },
+    {
+      "id": "org.geogebra.android/org.geogebra.android.android.activity.MainActivity",
+      "existing_drawable": "graphing_calc",
+      "name": "GeoGebra Graphing Calculator",
+      "installs": "10,000,000+",
+      "drawable": "geogebra_graphing_calculator"
+    },
+    {
       "id": "com.ghosten.player/com.ghosten.player.MainActivity",
       "existing_drawable": "just_player",
       "name": "Ghosten Player"
@@ -231,132 +382,18 @@
       "drawable": "gosign"
     },
     {
+      "id": "com.hm.goe/com.hm.goe.MainBlackFridayAlias",
+      "existing_drawable": "h_and_m",
+      "name": "H&amp;M",
+      "installs": "100,000,000+",
+      "drawable": "h_amp_m"
+    },
+    {
       "id": "com.cmepro.uhxmiditools/android.app.Activity",
       "existing_drawable": "drivedroid",
       "name": "HxMIDI Tools",
       "installs": "1,000+",
       "drawable": "hxmidi_tools"
-    },
-    {
-      "id": "imagetopdf.pdfmaker.pdfconverter.pdfreader/imagetopdf.pdfmaker.pdfconverter.pdfreader.ui.I2SplashActivity",
-      "existing_drawable": "generic_pdf_file",
-      "name": "Image to PDF",
-      "installs": "10,000,000+",
-      "drawable": "image_to_pdf"
-    },
-    {
-      "id": "com.readpdf.pdfreader.pdfviewer/com.readpdf.pdfreader.pdfviewer.view.activity.splash.FoSplashActivity",
-      "existing_drawable": "generic_pdf_file",
-      "name": "Image to PDF Converter",
-      "installs": "10,000,000+",
-      "drawable": "image_to_pdf_converter"
-    },
-    {
-      "id": "com.zionhuang.music.debug/com.zionhuang.music.MainActivity",
-      "existing_drawable": "innertune",
-      "name": "InnerTune Debug"
-    },
-    {
-      "id": "com.xxi.film.kitanonton/com.xxi.film.kitanonton.MainActivity",
-      "existing_drawable": "just_player",
-      "name": "KITA NONTON",
-      "installs": "100,000+",
-      "drawable": "kita_nonton"
-    },
-    {
-      "id": "com.flass.layoutinspect/com.flass.layoutinspect.activity.MainActivityAlias",
-      "existing_drawable": "generic_shell",
-      "name": "Layout Inspect"
-    },
-    {
-      "id": "com.cvc953.localplayer/com.cvc953.localplayer.MainActivity",
-      "existing_drawable": "music_player",
-      "name": "Local Player"
-    },
-    {
-      "id": "com.op.lspdoze/com.op.lspdoze.ui.MainActivity",
-      "existing_drawable": "generic_shell",
-      "name": "LSPDoze"
-    },
-    {
-      "id": "com.j.m3play/com.j.m3play.MainActivity",
-      "existing_drawable": "music_player",
-      "name": "M3Play"
-    },
-    {
-      "id": "momo.gram/org.telegram.messenger.MomogramDefaultIcon",
-      "existing_drawable": "nekogram",
-      "name": "Momogram"
-    },
-    {
-      "id": "com.android.bbkmusic/com.android.bbkmusic.WidgetToTrackActivity",
-      "existing_drawable": "music_player",
-      "name": "Music"
-    },
-    {
-      "id": "com.vayunmathur.music/com.vayunmathur.music.MainActivity",
-      "existing_drawable": "music_player",
-      "name": "Music"
-    },
-    {
-      "id": "jl.musicalnotes/jl.musicalnotes.activity.MainActivity",
-      "existing_drawable": "music_player",
-      "name": "Musical Notes"
-    },
-    {
-      "id": "com.ttnet.muzik/com.ttnet.muzik.DefaultAppIconAlias",
-      "existing_drawable": "music_player",
-      "name": "Muud",
-      "installs": "5,000,000+",
-      "drawable": "muud"
-    },
-    {
-      "id": "com.mx.plus/com.mxtech.videoplayer.pro.ActivityMediaList",
-      "existing_drawable": "just_player",
-      "name": "MX Player"
-    },
-    {
-      "id": "com.mxtech.videoplayer.ae/com.mxtech.videoplayer.ae.ActivityWelcomeMX",
-      "existing_drawable": "just_player",
-      "name": "MX Player"
-    },
-    {
-      "id": "com.droidheat.musicplayer/com.droidheat.musicplayer.ui.activities.SplashActivity",
-      "existing_drawable": "music_player",
-      "name": "Noad Music Player",
-      "installs": "10,000+",
-      "drawable": "noad_music_player"
-    },
-    {
-      "id": "one.only.player/one.only.player.MainActivity",
-      "existing_drawable": "just_player",
-      "name": "Only Player"
-    },
-    {
-      "id": "com.opera.mini.native.beta/com.opera.android.Default",
-      "existing_drawable": "opera_browser",
-      "name": "Opera Mini Beta",
-      "installs": "100,000,000+",
-      "drawable": "opera_mini_beta"
-    },
-    {
-      "id": "com.bskit.osint/com.bskit.osint.MainActivity",
-      "existing_drawable": "generic_search",
-      "name": "OSINT"
-    },
-    {
-      "id": "com.xsdev.pdfreader.pdfeditor.pdf.document/com.rpdev.docreadermainV2.SplashActivity",
-      "existing_drawable": "generic_pdf_file",
-      "name": "PDF Editor",
-      "installs": "10,000,000+",
-      "drawable": "pdf_editor"
-    },
-    {
-      "id": "com.ihenvyr.platinum_karaoke_songbook_app/com.ihenvyr.platinum_karaoke_songbook_app.MainActivity",
-      "existing_drawable": "music_player",
-      "name": "Platinum Karaoke Songbook",
-      "installs": "1,000,000+",
-      "drawable": "platinum_karaoke_songbook"
     }
   ]
 }

@@ -2,8 +2,232 @@
   "label": "Links",
   "description": "Apps supported in Monocons but with additional components linked in Lawnicons.",
   "batch": 2,
-  "total_batches": 2,
+  "total_batches": 3,
   "links": [
+    {
+      "id": "org.purplei2p.i2pd/org.purplei2p.i2pd.MainActivity",
+      "existing_drawable": "i2pd",
+      "name": "i2pd"
+    },
+    {
+      "id": "io.github.forkmaintainers.iceraven/io.github.forkmaintainers.iceraven.AppSolidDark",
+      "existing_drawable": "iceraven",
+      "name": "Iceraven"
+    },
+    {
+      "id": "imagetopdf.pdfmaker.pdfconverter.pdfreader/imagetopdf.pdfmaker.pdfconverter.pdfreader.ui.I2SplashActivity",
+      "existing_drawable": "generic_pdf_file",
+      "name": "Image to PDF",
+      "installs": "10,000,000+",
+      "drawable": "image_to_pdf"
+    },
+    {
+      "id": "com.readpdf.pdfreader.pdfviewer/com.readpdf.pdfreader.pdfviewer.view.activity.splash.FoSplashActivity",
+      "existing_drawable": "generic_pdf_file",
+      "name": "Image to PDF Converter",
+      "installs": "10,000,000+",
+      "drawable": "image_to_pdf_converter"
+    },
+    {
+      "id": "com.zionhuang.music.debug/com.zionhuang.music.MainActivity",
+      "existing_drawable": "innertune",
+      "name": "InnerTune Debug"
+    },
+    {
+      "id": "com.instagram.android.hush/com.instagram.android.activity.MainTabActivity.hushgram_dark",
+      "existing_drawable": "instagram",
+      "name": "Instagram Clone"
+    },
+    {
+      "id": "com.miui.packageinstaller/com.rosan.installer.ui.activity.LauncherAlias",
+      "existing_drawable": "installerx",
+      "name": "InstallerX Revived"
+    },
+    {
+      "id": "com.xxi.film.kitanonton/com.xxi.film.kitanonton.MainActivity",
+      "existing_drawable": "just_player",
+      "name": "KITA NONTON",
+      "installs": "100,000+",
+      "drawable": "kita_nonton"
+    },
+    {
+      "id": "com.flass.layoutinspect/com.flass.layoutinspect.activity.MainActivityAlias",
+      "existing_drawable": "generic_shell",
+      "name": "Layout Inspect"
+    },
+    {
+      "id": "com.linkedin.android/com.google.android.archive.ReactivateActivity",
+      "existing_drawable": "linkedin",
+      "name": "LinkedIn",
+      "installs": "1,000,000,000+",
+      "drawable": "linkedin"
+    },
+    {
+      "id": "com.cvc953.localplayer/com.cvc953.localplayer.MainActivity",
+      "existing_drawable": "music_player",
+      "name": "Local Player"
+    },
+    {
+      "id": "com.op.lspdoze/com.op.lspdoze.ui.MainActivity",
+      "existing_drawable": "generic_shell",
+      "name": "LSPDoze"
+    },
+    {
+      "id": "com.j.m3play/com.j.m3play.MainActivity",
+      "existing_drawable": "music_player",
+      "name": "M3Play"
+    },
+    {
+      "id": "com.makemytrip/com.mmt.travel.app.home.ui.SplashActivitySale",
+      "existing_drawable": "makemytrip",
+      "name": "MakeMyTrip",
+      "installs": "100,000,000+",
+      "drawable": "makemytrip"
+    },
+    {
+      "id": "com.mojang.mine1219003/com.mojang.minecraftpe.MainActivity",
+      "existing_drawable": "minecraft",
+      "name": "Minecraft"
+    },
+    {
+      "id": "com.mojang.minecraft/com.mojang.minecraftpe.MainActivity",
+      "existing_drawable": "minecraft",
+      "name": "Minecraft"
+    },
+    {
+      "id": "momo.gram/org.telegram.messenger.MomogramDefaultIcon",
+      "existing_drawable": "nekogram",
+      "name": "Momogram"
+    },
+    {
+      "id": "com.community.mbox.ng/com.community.mbox.ng.pxc5p1.q8mvr8.CBkBawVt4k",
+      "existing_drawable": "moviebox",
+      "name": "MovieBox"
+    },
+    {
+      "id": "app.adityanarvekar.mpvex/app.adityanarvekar.mpvex.MainActivity",
+      "existing_drawable": "just_player",
+      "name": "mpvEx",
+      "installs": "5,000+",
+      "drawable": "mpvex"
+    },
+    {
+      "id": "com.pryshedko.mtisland/com.pryshedko.mtisland.IconClassic",
+      "existing_drawable": "mt_capsule",
+      "name": "MT Capsule",
+      "installs": "1,000,000+",
+      "drawable": "mt_capsule"
+    },
+    {
+      "id": "com.android.bbkmusic/com.android.bbkmusic.WidgetToTrackActivity",
+      "existing_drawable": "music_player",
+      "name": "Music"
+    },
+    {
+      "id": "com.vayunmathur.music/com.vayunmathur.music.MainActivity",
+      "existing_drawable": "music_player",
+      "name": "Music"
+    },
+    {
+      "id": "jl.musicalnotes/jl.musicalnotes.activity.MainActivity",
+      "existing_drawable": "music_player",
+      "name": "Musical Notes"
+    },
+    {
+      "id": "com.ttnet.muzik/com.ttnet.muzik.DefaultAppIconAlias",
+      "existing_drawable": "music_player",
+      "name": "Muud",
+      "installs": "5,000,000+",
+      "drawable": "muud"
+    },
+    {
+      "id": "com.mx.plus/com.mxtech.videoplayer.pro.ActivityMediaList",
+      "existing_drawable": "just_player",
+      "name": "MX Player"
+    },
+    {
+      "id": "com.mxtech.videoplayer.ae/com.mxtech.videoplayer.ae.ActivityWelcomeMX",
+      "existing_drawable": "just_player",
+      "name": "MX Player"
+    },
+    {
+      "id": "app.netmirror.nmv2/app.netmirror.nmv2.REAL\u53bb\u4f60\u5abd\u7684ADD",
+      "existing_drawable": "netflix",
+      "name": "NetMirror"
+    },
+    {
+      "id": "com.droidheat.musicplayer/com.droidheat.musicplayer.ui.activities.SplashActivity",
+      "existing_drawable": "music_player",
+      "name": "Noad Music Player",
+      "installs": "10,000+",
+      "drawable": "noad_music_player"
+    },
+    {
+      "id": "one.only.player/one.only.player.MainActivity",
+      "existing_drawable": "just_player",
+      "name": "Only Player"
+    },
+    {
+      "id": "com.opera.browser/com.opera.Launcher10",
+      "existing_drawable": "opera_browser",
+      "name": "Opera",
+      "installs": "500,000,000+",
+      "drawable": "opera"
+    },
+    {
+      "id": "com.opera.mini.native.beta/com.opera.android.Default",
+      "existing_drawable": "opera_browser",
+      "name": "Opera Mini Beta",
+      "installs": "100,000,000+",
+      "drawable": "opera_mini_beta"
+    },
+    {
+      "id": "com.bskit.osint/com.bskit.osint.MainActivity",
+      "existing_drawable": "generic_search",
+      "name": "OSINT"
+    },
+    {
+      "id": "com.xsdev.pdfreader.pdfeditor.pdf.document/com.rpdev.docreadermainV2.SplashActivity",
+      "existing_drawable": "generic_pdf_file",
+      "name": "PDF Editor",
+      "installs": "10,000,000+",
+      "drawable": "pdf_editor"
+    },
+    {
+      "id": "com.trusted.pdfeditor.pdfreader/com.roosterx.featurefirst.splash.SplashActivity",
+      "existing_drawable": "generic_pdf_file",
+      "name": "PDF ProX",
+      "installs": "10,000,000+",
+      "drawable": "pdf_prox"
+    },
+    {
+      "id": "classic.pdf.reader.viewer.djvu.epub.fb2.txt.mobi.book.reader.lirbi.libri/com.foobnix.ui2.MainTabs2",
+      "existing_drawable": "generic_pdf_file",
+      "name": "PDF Reader",
+      "installs": "1,000,000+",
+      "drawable": "pdf_reader"
+    },
+    {
+      "id": "com.pdfreader.viewer.editor.lite/com.editor.pdfreader.activities.SplashActivity",
+      "existing_drawable": "generic_pdf_file",
+      "name": "PDF Reader",
+      "installs": "100,000+",
+      "drawable": "pdf_reader"
+    },
+    {
+      "id": "com.ihenvyr.platinum_karaoke_songbook_app/com.ihenvyr.platinum_karaoke_songbook_app.MainActivity",
+      "existing_drawable": "music_player",
+      "name": "Platinum Karaoke Songbook",
+      "installs": "1,000,000+",
+      "drawable": "platinum_karaoke_songbook"
+    },
+    {
+      "id": "com.sodexo.brsuk.spree/crc64ba6a74e365562229.MainActivity",
+      "existing_drawable": "pluxee",
+      "name": "Pluxee",
+      "installs": "100,000+",
+      "drawable": "pluxee"
+    },
     {
       "id": "eu.darken.porter/eu.darken.porter.manager.MainActivity",
       "existing_drawable": "porter",
@@ -27,6 +251,18 @@
       "name": "PUBG LITE",
       "installs": "100,000,000+",
       "drawable": "pubg_lite"
+    },
+    {
+      "id": "com.qrtech.qrcodereader.barcodescanner.qrscanner.qrcodescanner/com.qrtech.qrcodereader.barcodescanner.qrscanner.qrcodescanner.main.Qr4MainActivity",
+      "existing_drawable": "generic_qr_reader",
+      "name": "QR Code Scanner",
+      "installs": "100,000+",
+      "drawable": "qr_code_scanner"
+    },
+    {
+      "id": "de.seniorlaguna.qrcodescanner/de.seniorlaguna.qrcodescanner.feature.tabs.BottomTabsActivity",
+      "existing_drawable": "generic_qr_reader",
+      "name": "QR Codes"
     },
     {
       "id": "android.rk.RockVideoPlayer/android.rk.RockVideoPlayer.RockVideoPlayer",
@@ -61,117 +297,6 @@
       "name": "Simple Music Player",
       "installs": "5,000,000+",
       "drawable": "simple_music_player"
-    },
-    {
-      "id": "com.lighttigerxiv.simple.mp/com.lighttigerxiv.simple.mp.compose.activities.main.MainActivity",
-      "existing_drawable": "just_player",
-      "name": "SimpleMP"
-    },
-    {
-      "id": "com.bskyb.skygo/com.bskyb.skygo.features.startup.StartupActivity",
-      "existing_drawable": "just_player",
-      "name": "Sky Go",
-      "installs": "10,000,000+",
-      "drawable": "sky_go"
-    },
-    {
-      "id": "de.sky.bw/com.bskyb.skygo.features.startup.StartupActivity",
-      "existing_drawable": "just_player",
-      "name": "Sky Go",
-      "installs": "5,000,000+",
-      "drawable": "sky_go"
-    },
-    {
-      "id": "it.sky.anywhere/com.bskyb.skygo.features.startup.StartupActivity",
-      "existing_drawable": "just_player",
-      "name": "Sky Go",
-      "installs": "5,000,000+",
-      "drawable": "sky_go"
-    },
-    {
-      "id": "com.proframeapps.videoframeplayer/com.proframeapps.videoframeplayer.ui.MainActivity",
-      "existing_drawable": "just_player",
-      "name": "Slow Motion Frame Video Player",
-      "installs": "1,000,000+",
-      "drawable": "slow_motion_frame_video_player"
-    },
-    {
-      "id": "org.akanework.symphonica/org.akanework.symphonica.MainActivity",
-      "existing_drawable": "music_player",
-      "name": "Symphonica"
-    },
-    {
-      "id": "com.transsion.theme/com.transsion.theme.XThemeMain",
-      "existing_drawable": "themes",
-      "name": "Themes"
-    },
-    {
-      "id": "com.android.test.uibench/com.android.test.uibench.MainActivity",
-      "existing_drawable": "generic_shell",
-      "name": "UiBench"
-    },
-    {
-      "id": "com.mixapplications.ultimateusb/com.mixapplications.ultimateusb.MainActivity",
-      "existing_drawable": "drivedroid",
-      "name": "Ultimate USB",
-      "installs": "1,000,000+",
-      "drawable": "ultimate_usb"
-    },
-    {
-      "id": "info.t4w.vp/info.t4w.vp.view.MainActivity",
-      "existing_drawable": "just_player",
-      "name": "Url Video Player",
-      "installs": "10,000,000+",
-      "drawable": "url_video_player"
-    },
-    {
-      "id": "com.extreamsd.usbaudiorecorderpro/com.extreamsd.usbaudiorecordershared.AllTabsActivity",
-      "existing_drawable": "drivedroid",
-      "name": "USB Audio Recorder PRO",
-      "installs": "50,000+",
-      "drawable": "usb_audio_recorder_pro"
-    },
-    {
-      "id": "com.enginex0.usbmassstorage/com.enginex0.usbmassstorage.MainActivity",
-      "existing_drawable": "drivedroid",
-      "name": "USB Mass Storage"
-    },
-    {
-      "id": "com.softwinner.videoplayer/com.softwinner.videoplayer.view.activity.HomePageActivity",
-      "existing_drawable": "just_player",
-      "name": "Video Player"
-    },
-    {
-      "id": "me.teble.xposed.autodaily/me.teble.xposed.autodaily.activity.common.MainActivityAlias",
-      "existing_drawable": "tasky",
-      "name": "XAutoDaily"
-    },
-    {
-      "id": "com.zte.videoplayer/com.zte.videoplayer.stock.VideoStockBrowserActivity",
-      "existing_drawable": "jiocinema",
-      "name": "ZTE Video Player"
-    },
-    {
-      "id": "com.pervayapomosh/com.pervayapomosh.MainActivity",
-      "existing_drawable": "generic_aid",
-      "name": "\u041f\u0435\u0440\u0432\u0430\u044f \u041f\u043e\u043c\u043e\u0449\u044c ~~ First Aid",
-      "installs": "100,000+",
-      "drawable": "com_pervayapomosh"
-    },
-    {
-      "id": "com.podsas.sasflix/com.podsas.sasflix.MainActivity",
-      "existing_drawable": "just_player",
-      "name": "\u0421\u0410\u0421\u0424\u041b\u0418\u041a\u0421 ~~ SASFLIX"
-    },
-    {
-      "id": "com.pic.catcher/com.pic.catcher.ui.MainActivity",
-      "existing_drawable": "generic_shell",
-      "name": "\u56fe\u7247\u6355\u624b ~~ Pic Catcher"
-    },
-    {
-      "id": "cn.lyric.getter/cn.lyric.getter.launcher",
-      "existing_drawable": "generic_shell",
-      "name": "\u6b4c\u8bcd\u83b7\u53d6 ~~ Lyric Getter"
     }
   ]
 }
