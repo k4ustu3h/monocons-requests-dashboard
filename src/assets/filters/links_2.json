@@ -119,11 +119,6 @@
       "drawable": "mt_capsule"
     },
     {
-      "id": "com.android.bbkmusic/com.android.bbkmusic.WidgetToTrackActivity",
-      "existing_drawable": "music_player",
-      "name": "Music"
-    },
-    {
       "id": "com.vayunmathur.music/com.vayunmathur.music.MainActivity",
       "existing_drawable": "music_player",
       "name": "Music"
@@ -297,6 +292,11 @@
       "name": "Simple Music Player",
       "installs": "5,000,000+",
       "drawable": "simple_music_player"
+    },
+    {
+      "id": "com.lighttigerxiv.simple.mp/com.lighttigerxiv.simple.mp.compose.activities.main.MainActivity",
+      "existing_drawable": "just_player",
+      "name": "SimpleMP"
     }
   ]
 }

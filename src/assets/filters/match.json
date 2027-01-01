@@ -53,6 +53,26 @@
     {
       "id": "com.miui.notes/com.miui.notes.notesui.feature.note.presentation.list.AINoteListActivity",
       "existing_drawable": "generic_notes"
+    },
+    {
+      "id": "com.bnyro.clock/com.bnyro.clock.ui.MainActivityDefault",
+      "existing_drawable": "generic_clock"
+    },
+    {
+      "id": "com.facebook.orca/com.facebook.orca.LauncherAliasChill",
+      "existing_drawable": "messenger"
+    },
+    {
+      "id": "ir.ilmili.telegraph/org.telegram.messenger.NoxIcon",
+      "existing_drawable": "telegram"
+    },
+    {
+      "id": "cu.etecsa.cubacel.tr.tm/cu.etecsa.cubacel.tr.tm.c8hFBubLGKn",
+      "existing_drawable": "transfermovil"
+    },
+    {
+      "id": "com.shopee.id/com.shopee.app.biz.home.ui.home.HomeActivity",
+      "existing_drawable": "shopee"
     }
   ]
 }

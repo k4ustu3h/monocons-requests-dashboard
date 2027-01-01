@@ -1,6 +1,6 @@
 {
-  "count": 2051,
-  "lastUpdate": "2026-12-25",
+  "count": 2152,
+  "lastUpdate": "2027-01-01",
   "apps": [
     {
       "drawable": "shadow_fight_2",
@@ -10,7 +10,7 @@
       "firstAppearance": 1785067487.0,
       "lastRequested": 1785087287.0,
       "installs": "1,000,000+",
-      "roi_score": 197,
+      "roi_score": 199,
       "priority": "Low"
     },
     {
@@ -20,7 +20,7 @@
       "requestCount": 6,
       "firstAppearance": 1785067487.0,
       "lastRequested": 1798049114.0,
-      "roi_score": 137,
+      "roi_score": 81,
       "priority": "Low"
     },
     {
@@ -42,7 +42,7 @@
       "firstAppearance": 1784727668.0,
       "lastRequested": 1796765695.0,
       "installs": "50,000,000+",
-      "roi_score": 2054,
+      "roi_score": 2059,
       "priority": "High"
     },
     {
@@ -53,7 +53,7 @@
       "firstAppearance": 1784727668.0,
       "lastRequested": 1796765695.0,
       "installs": "10,000,000+",
-      "roi_score": 970,
+      "roi_score": 972,
       "priority": "Medium"
     },
     {
@@ -64,7 +64,7 @@
       "firstAppearance": 1784727668.0,
       "lastRequested": 1794916592.0,
       "installs": "100,000+",
-      "roi_score": 627,
+      "roi_score": 632,
       "priority": "Medium"
     },
     {
@@ -75,7 +75,7 @@
       "firstAppearance": 1784727668.0,
       "lastRequested": 1794916592.0,
       "installs": "1,000,000+",
-      "roi_score": 336,
+      "roi_score": 337,
       "priority": "Low"
     },
     {
@@ -86,7 +86,7 @@
       "firstAppearance": 1784727668.0,
       "lastRequested": 1794916592.0,
       "installs": "1,000,000+",
-      "roi_score": 336,
+      "roi_score": 337,
       "priority": "Low"
     },
     {
@@ -199,10 +199,10 @@
       "drawable": "fm_radio",
       "label": "FM Radio",
       "componentName": "com.funbase.xradio/com.funbase.xradio.home.activity.MainActivity",
-      "requestCount": 5,
+      "requestCount": 6,
       "firstAppearance": 1784569288.0,
-      "lastRequested": 1796846844.0,
-      "roi_score": 76,
+      "lastRequested": 1798328855.0,
+      "roi_score": 145,
       "priority": "Low"
     },
     {
@@ -328,10 +328,10 @@
       "drawable": "lock",
       "label": "Lock",
       "componentName": "com.android.bbk.lockscreen3/com.android.bbk.lockscreen3.LockScreenActivity",
-      "requestCount": 4,
+      "requestCount": 5,
       "firstAppearance": 1784613518.0,
-      "lastRequested": 1784633318.0,
-      "roi_score": 44,
+      "lastRequested": 1798715580.0,
+      "roi_score": 121,
       "priority": "Low"
     },
     {
@@ -537,7 +537,7 @@
       "firstAppearance": 1784694557.0,
       "lastRequested": 1785649583.0,
       "installs": "5,000,000+",
-      "roi_score": 436,
+      "roi_score": 437,
       "priority": "Low"
     },
     {
@@ -907,12 +907,12 @@
       "drawable": "mi_video",
       "label": "Mi Video",
       "componentName": "com.miui.videoplayer/com.miui.video.global.app.LauncherAlias",
-      "requestCount": 4,
+      "requestCount": 5,
       "firstAppearance": 1784876456.0,
-      "lastRequested": 1784896256.0,
+      "lastRequested": 1798549840.0,
       "installs": "1,000,000,000+",
-      "roi_score": 4095,
-      "priority": "High"
+      "roi_score": 11039,
+      "priority": "Critical"
     },
     {
       "drawable": "mint_themes",
@@ -1025,10 +1025,10 @@
       "drawable": "phone_cloner",
       "label": "Phone Cloner",
       "componentName": "com.transsion.letswitch/com.transsion.letswitch.MainActivity",
-      "requestCount": 5,
+      "requestCount": 6,
       "firstAppearance": 1784949849.0,
-      "lastRequested": 1792011786.0,
-      "roi_score": 64,
+      "lastRequested": 1798328855.0,
+      "roi_score": 137,
       "priority": "Low"
     },
     {
@@ -1144,17 +1144,17 @@
       "firstAppearance": 1785618315.0,
       "lastRequested": 1785669383.0,
       "installs": "10,000,000+",
-      "roi_score": 577,
+      "roi_score": 578,
       "priority": "Medium"
     },
     {
       "drawable": "security",
       "label": "Security",
       "componentName": "com.miui.securitycenter/com.miui.securityscan.MainActivity",
-      "requestCount": 11,
+      "requestCount": 12,
       "firstAppearance": 1785547777.0,
-      "lastRequested": 1797605224.0,
-      "roi_score": 104,
+      "lastRequested": 1798549840.0,
+      "roi_score": 185,
       "priority": "Low"
     },
     {
@@ -1423,7 +1423,7 @@
       "firstAppearance": 1785353106.0,
       "lastRequested": 1798049114.0,
       "installs": "100,000,000+",
-      "roi_score": 4195,
+      "roi_score": 2477,
       "priority": "High"
     },
     {
@@ -1487,7 +1487,7 @@
       "firstAppearance": 1785547777.0,
       "lastRequested": 1798049114.0,
       "installs": "50,000+",
-      "roi_score": 216,
+      "roi_score": 127,
       "priority": "Low"
     },
     {
@@ -1616,7 +1616,7 @@
       "firstAppearance": 1785621424.0,
       "lastRequested": 1790458135.0,
       "installs": "10,000,000+",
-      "roi_score": 623,
+      "roi_score": 627,
       "priority": "Medium"
     },
     {
@@ -1698,10 +1698,10 @@
       "drawable": "snaptube",
       "label": "Snaptube",
       "componentName": "com.snaptube.premium/com.snaptube.premium.activity.MainExploreAlias",
-      "requestCount": 6,
+      "requestCount": 7,
       "firstAppearance": 1785621424.0,
-      "lastRequested": 1797474927.0,
-      "roi_score": 83,
+      "lastRequested": 1798448941.0,
+      "roi_score": 152,
       "priority": "Low"
     },
     {
@@ -1841,7 +1841,7 @@
       "firstAppearance": 1785649583.0,
       "lastRequested": 1785669383.0,
       "installs": "10,000,000+",
-      "roi_score": 453,
+      "roi_score": 454,
       "priority": "Low"
     },
     {
@@ -1862,7 +1862,7 @@
       "requestCount": 3,
       "firstAppearance": 1785771666.0,
       "lastRequested": 1785791466.0,
-      "roi_score": 38,
+      "roi_score": 40,
       "priority": "Low"
     },
     {
@@ -1873,7 +1873,7 @@
       "firstAppearance": 1785771666.0,
       "lastRequested": 1785791466.0,
       "installs": "10,000,000+",
-      "roi_score": 408,
+      "roi_score": 431,
       "priority": "Low"
     },
     {
@@ -1884,7 +1884,7 @@
       "firstAppearance": 1785771666.0,
       "lastRequested": 1785791466.0,
       "installs": "1,000,000+",
-      "roi_score": 155,
+      "roi_score": 164,
       "priority": "Low"
     },
     {
@@ -1894,7 +1894,7 @@
       "requestCount": 3,
       "firstAppearance": 1785771666.0,
       "lastRequested": 1785791466.0,
-      "roi_score": 38,
+      "roi_score": 40,
       "priority": "Low"
     },
     {
@@ -1905,7 +1905,7 @@
       "firstAppearance": 1785771666.0,
       "lastRequested": 1785791466.0,
       "installs": "1,000,000+",
-      "roi_score": 155,
+      "roi_score": 164,
       "priority": "Low"
     },
     {
@@ -1915,7 +1915,7 @@
       "requestCount": 3,
       "firstAppearance": 1785771666.0,
       "lastRequested": 1785791466.0,
-      "roi_score": 38,
+      "roi_score": 40,
       "priority": "Low"
     },
     {
@@ -1926,7 +1926,7 @@
       "firstAppearance": 1785771666.0,
       "lastRequested": 1785791466.0,
       "installs": "500+",
-      "roi_score": 54,
+      "roi_score": 57,
       "priority": "Low"
     },
     {
@@ -1937,7 +1937,7 @@
       "firstAppearance": 1785771666.0,
       "lastRequested": 1785791466.0,
       "installs": "10,000,000+",
-      "roi_score": 408,
+      "roi_score": 431,
       "priority": "Low"
     },
     {
@@ -1948,7 +1948,7 @@
       "firstAppearance": 1785771666.0,
       "lastRequested": 1785791466.0,
       "installs": "10,000,000+",
-      "roi_score": 408,
+      "roi_score": 431,
       "priority": "Low"
     },
     {
@@ -1958,7 +1958,7 @@
       "requestCount": 3,
       "firstAppearance": 1785771666.0,
       "lastRequested": 1785791466.0,
-      "roi_score": 49,
+      "roi_score": 52,
       "priority": "Low"
     },
     {
@@ -1968,7 +1968,7 @@
       "requestCount": 3,
       "firstAppearance": 1785771666.0,
       "lastRequested": 1785791466.0,
-      "roi_score": 38,
+      "roi_score": 40,
       "priority": "Low"
     },
     {
@@ -1978,7 +1978,7 @@
       "requestCount": 3,
       "firstAppearance": 1785771666.0,
       "lastRequested": 1785791466.0,
-      "roi_score": 38,
+      "roi_score": 40,
       "priority": "Low"
     },
     {
@@ -1989,7 +1989,7 @@
       "firstAppearance": 1785771666.0,
       "lastRequested": 1785791466.0,
       "installs": "100,000,000+",
-      "roi_score": 1205,
+      "roi_score": 1275,
       "priority": "Medium"
     },
     {
@@ -1999,7 +1999,7 @@
       "requestCount": 3,
       "firstAppearance": 1785771666.0,
       "lastRequested": 1785791466.0,
-      "roi_score": 38,
+      "roi_score": 40,
       "priority": "Low"
     },
     {
@@ -2010,7 +2010,7 @@
       "firstAppearance": 1785771666.0,
       "lastRequested": 1785791466.0,
       "installs": "100,000+",
-      "roi_score": 76,
+      "roi_score": 80,
       "priority": "Low"
     },
     {
@@ -2021,7 +2021,7 @@
       "firstAppearance": 1785771666.0,
       "lastRequested": 1785791466.0,
       "installs": "10,000,000+",
-      "roi_score": 408,
+      "roi_score": 431,
       "priority": "Low"
     },
     {
@@ -2031,7 +2031,7 @@
       "requestCount": 3,
       "firstAppearance": 1785771666.0,
       "lastRequested": 1785791466.0,
-      "roi_score": 38,
+      "roi_score": 40,
       "priority": "Low"
     },
     {
@@ -2042,7 +2042,7 @@
       "firstAppearance": 1785771666.0,
       "lastRequested": 1785791466.0,
       "installs": "1,000,000+",
-      "roi_score": 155,
+      "roi_score": 164,
       "priority": "Low"
     },
     {
@@ -2052,7 +2052,7 @@
       "requestCount": 3,
       "firstAppearance": 1785771666.0,
       "lastRequested": 1785791466.0,
-      "roi_score": 49,
+      "roi_score": 52,
       "priority": "Low"
     },
     {
@@ -2063,7 +2063,7 @@
       "firstAppearance": 1785771666.0,
       "lastRequested": 1785791466.0,
       "installs": "10,000,000+",
-      "roi_score": 408,
+      "roi_score": 431,
       "priority": "Low"
     },
     {
@@ -2095,7 +2095,7 @@
       "requestCount": 3,
       "firstAppearance": 1785795105.0,
       "lastRequested": 1785814905.0,
-      "roi_score": 51,
+      "roi_score": 52,
       "priority": "Low"
     },
     {
@@ -2106,7 +2106,7 @@
       "firstAppearance": 1785795105.0,
       "lastRequested": 1785814905.0,
       "installs": "5,000,000+",
-      "roi_score": 312,
+      "roi_score": 314,
       "priority": "Low"
     },
     {
@@ -2116,7 +2116,7 @@
       "requestCount": 3,
       "firstAppearance": 1785795105.0,
       "lastRequested": 1785814905.0,
-      "roi_score": 39,
+      "roi_score": 40,
       "priority": "Low"
     },
     {
@@ -2127,7 +2127,7 @@
       "firstAppearance": 1785837438.0,
       "lastRequested": 1785857238.0,
       "installs": "500,000+",
-      "roi_score": 121,
+      "roi_score": 122,
       "priority": "Low"
     },
     {
@@ -2148,7 +2148,7 @@
       "firstAppearance": 1785837438.0,
       "lastRequested": 1785857238.0,
       "installs": "100,000,000+",
-      "roi_score": 1200,
+      "roi_score": 1210,
       "priority": "Medium"
     },
     {
@@ -2179,7 +2179,7 @@
       "firstAppearance": 1785837438.0,
       "lastRequested": 1785857238.0,
       "installs": "1,000,000+",
-      "roi_score": 155,
+      "roi_score": 156,
       "priority": "Low"
     },
     {
@@ -2190,7 +2190,7 @@
       "firstAppearance": 1785837438.0,
       "lastRequested": 1785857238.0,
       "installs": "100,000,000+",
-      "roi_score": 1200,
+      "roi_score": 1210,
       "priority": "Medium"
     },
     {
@@ -2201,7 +2201,7 @@
       "firstAppearance": 1785837438.0,
       "lastRequested": 1785857238.0,
       "installs": "1,000,000+",
-      "roi_score": 155,
+      "roi_score": 156,
       "priority": "Low"
     },
     {
@@ -2529,7 +2529,7 @@
       "firstAppearance": 1784489449.0,
       "lastRequested": 1784489449.0,
       "installs": "5,000,000+",
-      "roi_score": 241,
+      "roi_score": 242,
       "priority": "Low"
     },
     {
@@ -2790,7 +2790,7 @@
       "firstAppearance": 1784569288.0,
       "lastRequested": 1798049114.0,
       "installs": "10,000+",
-      "roi_score": 209,
+      "roi_score": 123,
       "priority": "Low"
     },
     {
@@ -2811,7 +2811,7 @@
       "requestCount": 2,
       "firstAppearance": 1784569288.0,
       "lastRequested": 1784569288.0,
-      "roi_score": 136,
+      "roi_score": 137,
       "priority": "Low"
     },
     {
@@ -3060,7 +3060,7 @@
       "requestCount": 2,
       "firstAppearance": 1785602037.0,
       "lastRequested": 1797871642.0,
-      "roi_score": 78,
+      "roi_score": 46,
       "priority": "Low"
     },
     {
@@ -3087,11 +3087,11 @@
       "drawable": "auto_clicker",
       "label": "Auto Clicker",
       "componentName": "com.truedevelopersstudio.automatictap.autoclicker/com.truedevelopersstudio.autoclicker.activities.SplashActivity",
-      "requestCount": 4,
+      "requestCount": 5,
       "firstAppearance": 1785602037.0,
-      "lastRequested": 1796523847.0,
+      "lastRequested": 1798715580.0,
       "installs": "100,000,000+",
-      "roi_score": 2148,
+      "roi_score": 4235,
       "priority": "High"
     },
     {
@@ -3206,17 +3206,17 @@
       "firstAppearance": 1785602037.0,
       "lastRequested": 1797605224.0,
       "installs": "1,000,000+",
-      "roi_score": 224,
+      "roi_score": 225,
       "priority": "Low"
     },
     {
       "drawable": "contacts",
       "label": "Contacts",
       "componentName": "com.sh.smart.caller/com.android.dialer.ContactMainActivity",
-      "requestCount": 4,
+      "requestCount": 5,
       "firstAppearance": 1785602037.0,
-      "lastRequested": 1796846844.0,
-      "roi_score": 66,
+      "lastRequested": 1798328855.0,
+      "roi_score": 128,
       "priority": "Low"
     },
     {
@@ -3386,7 +3386,7 @@
       "firstAppearance": 1785649583.0,
       "lastRequested": 1785669383.0,
       "installs": "1,000,000+",
-      "roi_score": 139,
+      "roi_score": 140,
       "priority": "Low"
     },
     {
@@ -3430,7 +3430,7 @@
       "firstAppearance": 1785649583.0,
       "lastRequested": 1785669383.0,
       "installs": "1,000,000+",
-      "roi_score": 139,
+      "roi_score": 140,
       "priority": "Low"
     },
     {
@@ -3483,7 +3483,7 @@
       "firstAppearance": 1785649583.0,
       "lastRequested": 1785669383.0,
       "installs": "1,000,000+",
-      "roi_score": 139,
+      "roi_score": 140,
       "priority": "Low"
     },
     {
@@ -3559,7 +3559,7 @@
       "firstAppearance": 1785649583.0,
       "lastRequested": 1785669383.0,
       "installs": "10,000,000+",
-      "roi_score": 365,
+      "roi_score": 366,
       "priority": "Low"
     },
     {
@@ -3570,7 +3570,7 @@
       "firstAppearance": 1785649583.0,
       "lastRequested": 1785669383.0,
       "installs": "10,000,000+",
-      "roi_score": 365,
+      "roi_score": 366,
       "priority": "Low"
     },
     {
@@ -3592,7 +3592,7 @@
       "firstAppearance": 1785649583.0,
       "lastRequested": 1785669383.0,
       "installs": "1,000,000+",
-      "roi_score": 139,
+      "roi_score": 140,
       "priority": "Low"
     },
     {
@@ -3646,7 +3646,7 @@
       "firstAppearance": 1785649583.0,
       "lastRequested": 1785669383.0,
       "installs": "10,000,000+",
-      "roi_score": 365,
+      "roi_score": 366,
       "priority": "Low"
     },
     {
@@ -3701,7 +3701,7 @@
       "firstAppearance": 1785649583.0,
       "lastRequested": 1785669383.0,
       "installs": "1,000,000+",
-      "roi_score": 139,
+      "roi_score": 140,
       "priority": "Low"
     },
     {
@@ -4184,7 +4184,7 @@
       "firstAppearance": 1785649583.0,
       "lastRequested": 1785669383.0,
       "installs": "1,000,000+",
-      "roi_score": 139,
+      "roi_score": 140,
       "priority": "Low"
     },
     {
@@ -4217,7 +4217,7 @@
       "firstAppearance": 1785649583.0,
       "lastRequested": 1785669383.0,
       "installs": "50,000,000+",
-      "roi_score": 773,
+      "roi_score": 775,
       "priority": "Medium"
     },
     {
@@ -4293,7 +4293,7 @@
       "firstAppearance": 1785649583.0,
       "lastRequested": 1785669383.0,
       "installs": "10,000,000+",
-      "roi_score": 365,
+      "roi_score": 366,
       "priority": "Low"
     },
     {
@@ -4325,7 +4325,7 @@
       "firstAppearance": 1785649583.0,
       "lastRequested": 1785669383.0,
       "installs": "50,000,000+",
-      "roi_score": 773,
+      "roi_score": 775,
       "priority": "Medium"
     },
     {
@@ -4336,7 +4336,7 @@
       "firstAppearance": 1785649583.0,
       "lastRequested": 1785669383.0,
       "installs": "5,000,000+",
-      "roi_score": 268,
+      "roi_score": 269,
       "priority": "Low"
     },
     {
@@ -4347,7 +4347,7 @@
       "firstAppearance": 1785649583.0,
       "lastRequested": 1785669383.0,
       "installs": "5,000,000+",
-      "roi_score": 268,
+      "roi_score": 269,
       "priority": "Low"
     },
     {
@@ -4357,7 +4357,7 @@
       "requestCount": 3,
       "firstAppearance": 1785649583.0,
       "lastRequested": 1796362096.0,
-      "roi_score": 73,
+      "roi_score": 74,
       "priority": "Low"
     },
     {
@@ -4389,7 +4389,7 @@
       "firstAppearance": 1785649583.0,
       "lastRequested": 1785669383.0,
       "installs": "5,000,000+",
-      "roi_score": 268,
+      "roi_score": 269,
       "priority": "Low"
     },
     {
@@ -4422,7 +4422,7 @@
       "firstAppearance": 1785669383.0,
       "lastRequested": 1791015205.0,
       "installs": "5,000,000+",
-      "roi_score": 314,
+      "roi_score": 315,
       "priority": "Low"
     },
     {
@@ -4444,7 +4444,7 @@
       "firstAppearance": 1785669383.0,
       "lastRequested": 1785669383.0,
       "installs": "5,000,000+",
-      "roi_score": 177,
+      "roi_score": 178,
       "priority": "Low"
     },
     {
@@ -4499,7 +4499,7 @@
       "firstAppearance": 1783066505.0,
       "lastRequested": 1783086305.0,
       "installs": "10,000,000+",
-      "roi_score": 327,
+      "roi_score": 330,
       "priority": "Low"
     },
     {
@@ -4510,7 +4510,7 @@
       "firstAppearance": 1783066505.0,
       "lastRequested": 1783086305.0,
       "installs": "100,000,000+",
-      "roi_score": 968,
+      "roi_score": 976,
       "priority": "Medium"
     },
     {
@@ -4521,7 +4521,7 @@
       "firstAppearance": 1783066505.0,
       "lastRequested": 1783086305.0,
       "installs": "1,000,000+",
-      "roi_score": 125,
+      "roi_score": 126,
       "priority": "Low"
     },
     {
@@ -4651,7 +4651,7 @@
       "firstAppearance": 1786514390.0,
       "lastRequested": 1786534190.0,
       "installs": "50,000+",
-      "roi_score": 69,
+      "roi_score": 70,
       "priority": "Low"
     },
     {
@@ -4848,7 +4848,7 @@
       "requestCount": 3,
       "firstAppearance": 1787184542.0,
       "lastRequested": 1793310950.0,
-      "roi_score": 62,
+      "roi_score": 63,
       "priority": "Low"
     },
     {
@@ -5393,10 +5393,10 @@
       "drawable": "install_with_options",
       "label": "Install with Options",
       "componentName": "dev.zwander.installwithoptions/dev.zwander.installwithoptions.MainActivity",
-      "requestCount": 3,
+      "requestCount": 4,
       "firstAppearance": 1785582237.0,
-      "lastRequested": 1797894215.0,
-      "roi_score": 100,
+      "lastRequested": 1798485572.0,
+      "roi_score": 117,
       "priority": "Low"
     },
     {
@@ -5654,10 +5654,10 @@
       "drawable": "muzza",
       "label": "Muzza",
       "componentName": "com.maloy.muzza/com.maloy.muzza.MainActivity",
-      "requestCount": 1,
+      "requestCount": 2,
       "firstAppearance": 1785582237.0,
-      "lastRequested": 1785582237.0,
-      "roi_score": 23,
+      "lastRequested": 1798581918.0,
+      "roi_score": 82,
       "priority": "Low"
     },
     {
@@ -6517,7 +6517,7 @@
       "firstAppearance": 1789462855.0,
       "lastRequested": 1796076603.0,
       "installs": "50,000,000+",
-      "roi_score": 1336,
+      "roi_score": 1339,
       "priority": "Medium"
     },
     {
@@ -6528,7 +6528,7 @@
       "firstAppearance": 1789462855.0,
       "lastRequested": 1790458135.0,
       "installs": "500,000,000+",
-      "roi_score": 2288,
+      "roi_score": 2304,
       "priority": "High"
     },
     {
@@ -6601,7 +6601,7 @@
       "firstAppearance": 1789462855.0,
       "lastRequested": 1790458135.0,
       "installs": "1,000,000+",
-      "roi_score": 134,
+      "roi_score": 135,
       "priority": "Low"
     },
     {
@@ -6931,10 +6931,10 @@
       "drawable": "theme_park",
       "label": "Theme Park",
       "componentName": "com.samsung.android.themedesigner/com.samsung.android.themedesigner.ui.view.SplashComposeActivity",
-      "requestCount": 8,
+      "requestCount": 9,
       "firstAppearance": 1789756062.0,
-      "lastRequested": 1797894215.0,
-      "roi_score": 143,
+      "lastRequested": 1798485572.0,
+      "roi_score": 152,
       "priority": "Low"
     },
     {
@@ -6955,7 +6955,7 @@
       "firstAppearance": 1790904496.0,
       "lastRequested": 1790904496.0,
       "installs": "50,000,000+",
-      "roi_score": 459,
+      "roi_score": 462,
       "priority": "Low"
     },
     {
@@ -6998,7 +6998,7 @@
       "firstAppearance": 1790904496.0,
       "lastRequested": 1790904496.0,
       "installs": "5,000,000+",
-      "roi_score": 159,
+      "roi_score": 160,
       "priority": "Low"
     },
     {
@@ -7030,7 +7030,7 @@
       "firstAppearance": 1790904496.0,
       "lastRequested": 1790904496.0,
       "installs": "10,000,000+",
-      "roi_score": 217,
+      "roi_score": 218,
       "priority": "Low"
     },
     {
@@ -7041,7 +7041,7 @@
       "firstAppearance": 1790904496.0,
       "lastRequested": 1797265835.0,
       "installs": "50,000,000+",
-      "roi_score": 835,
+      "roi_score": 841,
       "priority": "Medium"
     },
     {
@@ -7409,7 +7409,7 @@
       "firstAppearance": 1790909757.0,
       "lastRequested": 1790909757.0,
       "installs": "10,000+",
-      "roi_score": 28,
+      "roi_score": 29,
       "priority": "Low"
     },
     {
@@ -7419,7 +7419,7 @@
       "requestCount": 1,
       "firstAppearance": 1790909757.0,
       "lastRequested": 1790909757.0,
-      "roi_score": 21,
+      "roi_score": 22,
       "priority": "Low"
     },
     {
@@ -7429,7 +7429,7 @@
       "requestCount": 1,
       "firstAppearance": 1790909757.0,
       "lastRequested": 1790909757.0,
-      "roi_score": 21,
+      "roi_score": 22,
       "priority": "Low"
     },
     {
@@ -7439,7 +7439,7 @@
       "requestCount": 1,
       "firstAppearance": 1790909757.0,
       "lastRequested": 1790909757.0,
-      "roi_score": 21,
+      "roi_score": 22,
       "priority": "Low"
     },
     {
@@ -7460,7 +7460,7 @@
       "requestCount": 1,
       "firstAppearance": 1790909757.0,
       "lastRequested": 1790909757.0,
-      "roi_score": 21,
+      "roi_score": 22,
       "priority": "Low"
     },
     {
@@ -7482,7 +7482,7 @@
       "firstAppearance": 1790909757.0,
       "lastRequested": 1790909757.0,
       "installs": "100,000+",
-      "roi_score": 55,
+      "roi_score": 56,
       "priority": "Low"
     },
     {
@@ -7504,7 +7504,7 @@
       "firstAppearance": 1790909757.0,
       "lastRequested": 1790909757.0,
       "installs": "10,000+",
-      "roi_score": 28,
+      "roi_score": 29,
       "priority": "Low"
     },
     {
@@ -7514,7 +7514,7 @@
       "requestCount": 1,
       "firstAppearance": 1790909757.0,
       "lastRequested": 1790909757.0,
-      "roi_score": 21,
+      "roi_score": 22,
       "priority": "Low"
     },
     {
@@ -7525,7 +7525,7 @@
       "firstAppearance": 1790909757.0,
       "lastRequested": 1790909757.0,
       "installs": "50,000+",
-      "roi_score": 47,
+      "roi_score": 48,
       "priority": "Low"
     },
     {
@@ -7611,7 +7611,7 @@
       "firstAppearance": 1790458135.0,
       "lastRequested": 1790458135.0,
       "installs": "1,000,000+",
-      "roi_score": 86,
+      "roi_score": 87,
       "priority": "Low"
     },
     {
@@ -7633,7 +7633,7 @@
       "firstAppearance": 1790458135.0,
       "lastRequested": 1790458135.0,
       "installs": "10,000,000+",
-      "roi_score": 226,
+      "roi_score": 228,
       "priority": "Low"
     },
     {
@@ -7716,7 +7716,7 @@
       "firstAppearance": 1790774100.0,
       "lastRequested": 1797107038.0,
       "installs": "10,000,000+",
-      "roi_score": 626,
+      "roi_score": 628,
       "priority": "Medium"
     },
     {
@@ -8364,7 +8364,7 @@
       "requestCount": 1,
       "firstAppearance": 1790926931.0,
       "lastRequested": 1790926931.0,
-      "roi_score": 21,
+      "roi_score": 22,
       "priority": "Low"
     },
     {
@@ -8374,18 +8374,18 @@
       "requestCount": 1,
       "firstAppearance": 1790926931.0,
       "lastRequested": 1790926931.0,
-      "roi_score": 21,
+      "roi_score": 22,
       "priority": "Low"
     },
     {
       "drawable": "dkb",
       "label": "DKB",
       "componentName": "com.dkbcodefactory.banking/com.dkbcodefactory.banking.RoutingDefault",
-      "requestCount": 2,
+      "requestCount": 3,
       "firstAppearance": 1790926931.0,
-      "lastRequested": 1796482734.0,
+      "lastRequested": 1798581918.0,
       "installs": "1,000,000+",
-      "roi_score": 156,
+      "roi_score": 352,
       "priority": "Low"
     },
     {
@@ -8396,7 +8396,7 @@
       "firstAppearance": 1790926931.0,
       "lastRequested": 1790926931.0,
       "installs": "500+",
-      "roi_score": 23,
+      "roi_score": 24,
       "priority": "Low"
     },
     {
@@ -8428,7 +8428,7 @@
       "firstAppearance": 1790926931.0,
       "lastRequested": 1790926931.0,
       "installs": "10,000+",
-      "roi_score": 28,
+      "roi_score": 29,
       "priority": "Low"
     },
     {
@@ -8449,7 +8449,7 @@
       "requestCount": 1,
       "firstAppearance": 1790926931.0,
       "lastRequested": 1790926931.0,
-      "roi_score": 21,
+      "roi_score": 22,
       "priority": "Low"
     },
     {
@@ -8467,12 +8467,12 @@
       "drawable": "opendocument_reader",
       "label": "OpenDocument Reader",
       "componentName": "at.tomtasche.reader/at.tomtasche.reader.ui.activity.MainActivity",
-      "requestCount": 2,
+      "requestCount": 3,
       "firstAppearance": 1790926931.0,
-      "lastRequested": 1791015205.0,
+      "lastRequested": 1798328855.0,
       "installs": "5,000,000+",
-      "roi_score": 332,
-      "priority": "Low"
+      "roi_score": 875,
+      "priority": "Medium"
     },
     {
       "drawable": "wifi_automatic",
@@ -8482,7 +8482,7 @@
       "firstAppearance": 1790926931.0,
       "lastRequested": 1790926931.0,
       "installs": "1,000,000+",
-      "roi_score": 603,
+      "roi_score": 604,
       "priority": "Medium"
     },
     {
@@ -8719,11 +8719,11 @@
       "drawable": "aplayer",
       "label": "APlayer",
       "componentName": "remix.myplayer/remix.myplayer.ui.activity.ComposeActivity",
-      "requestCount": 1,
+      "requestCount": 2,
       "firstAppearance": 1790969503.0,
-      "lastRequested": 1790969503.0,
+      "lastRequested": 1798549840.0,
       "installs": "50,000+",
-      "roi_score": 38,
+      "roi_score": 121,
       "priority": "Low"
     },
     {
@@ -8777,7 +8777,7 @@
       "firstAppearance": 1790969503.0,
       "lastRequested": 1798049114.0,
       "installs": "10,000,000+",
-      "roi_score": 1070,
+      "roi_score": 632,
       "priority": "Medium"
     },
     {
@@ -8815,10 +8815,10 @@
       "drawable": "kotatsu_redo",
       "label": "Kotatsu-Redo",
       "componentName": "io.github.kotatsuredo.kotatsu/org.koitharu.kotatsu.main.ui.MainActivity",
-      "requestCount": 1,
+      "requestCount": 2,
       "firstAppearance": 1790969503.0,
-      "lastRequested": 1790969503.0,
-      "roi_score": 22,
+      "lastRequested": 1798581918.0,
+      "roi_score": 71,
       "priority": "Low"
     },
     {
@@ -8869,7 +8869,7 @@
       "firstAppearance": 1790969503.0,
       "lastRequested": 1790969503.0,
       "installs": "100,000+",
-      "roi_score": 172,
+      "roi_score": 173,
       "priority": "Low"
     },
     {
@@ -9030,7 +9030,7 @@
       "firstAppearance": 1790930027.0,
       "lastRequested": 1793651021.0,
       "installs": "1,000+",
-      "roi_score": 103,
+      "roi_score": 104,
       "priority": "Low"
     },
     {
@@ -9094,7 +9094,7 @@
       "firstAppearance": 1791177406.0,
       "lastRequested": 1791177406.0,
       "installs": "5,000,000+",
-      "roi_score": 159,
+      "roi_score": 160,
       "priority": "Low"
     },
     {
@@ -9248,11 +9248,11 @@
       "drawable": "ludo_king_1",
       "label": "Ludo King",
       "componentName": "com.ludo.king/com.gametion.ludoking.LudoKingPlayerActivity",
-      "requestCount": 8,
+      "requestCount": 9,
       "firstAppearance": 1791501927.0,
-      "lastRequested": 1798049114.0,
+      "lastRequested": 1798406587.0,
       "installs": "1,000,000,000+",
-      "roi_score": 13541,
+      "roi_score": 14297,
       "priority": "Critical"
     },
     {
@@ -9338,8 +9338,8 @@
       "firstAppearance": 1791319401.0,
       "lastRequested": 1798144777.0,
       "installs": "1,000,000+",
-      "roi_score": 610,
-      "priority": "Medium"
+      "roi_score": 363,
+      "priority": "Low"
     },
     {
       "drawable": "finance",
@@ -9349,7 +9349,7 @@
       "firstAppearance": 1791319401.0,
       "lastRequested": 1798144777.0,
       "installs": "1,000,000+",
-      "roi_score": 320,
+      "roi_score": 190,
       "priority": "Low"
     },
     {
@@ -9360,7 +9360,7 @@
       "firstAppearance": 1791319401.0,
       "lastRequested": 1791319401.0,
       "installs": "100,000+",
-      "roi_score": 172,
+      "roi_score": 173,
       "priority": "Low"
     },
     {
@@ -9471,10 +9471,10 @@
       "drawable": "weather",
       "label": "Weather",
       "componentName": "com.vivo.weather/com.vivo.weather.WeatherMain",
-      "requestCount": 3,
+      "requestCount": 4,
       "firstAppearance": 1790962538.0,
-      "lastRequested": 1793721943.0,
-      "roi_score": 34,
+      "lastRequested": 1798715580.0,
+      "roi_score": 92,
       "priority": "Low"
     },
     {
@@ -9727,7 +9727,7 @@
       "firstAppearance": 1791078477.0,
       "lastRequested": 1791736229.0,
       "installs": "50,000,000+",
-      "roi_score": 739,
+      "roi_score": 744,
       "priority": "Medium"
     },
     {
@@ -10215,7 +10215,7 @@
       "firstAppearance": 1791015205.0,
       "lastRequested": 1791015205.0,
       "installs": "1,000,000+",
-      "roi_score": 474,
+      "roi_score": 477,
       "priority": "Low"
     },
     {
@@ -10226,7 +10226,7 @@
       "firstAppearance": 1791015205.0,
       "lastRequested": 1791015205.0,
       "installs": "1,000,000+",
-      "roi_score": 88,
+      "roi_score": 89,
       "priority": "Low"
     },
     {
@@ -10237,7 +10237,7 @@
       "firstAppearance": 1791015205.0,
       "lastRequested": 1791015205.0,
       "installs": "5,000+",
-      "roi_score": 34,
+      "roi_score": 35,
       "priority": "Low"
     },
     {
@@ -10259,7 +10259,7 @@
       "firstAppearance": 1791015205.0,
       "lastRequested": 1796641614.0,
       "installs": "10,000,000+",
-      "roi_score": 410,
+      "roi_score": 416,
       "priority": "Low"
     },
     {
@@ -10292,7 +10292,7 @@
       "firstAppearance": 1791015205.0,
       "lastRequested": 1791015205.0,
       "installs": "1,000,000+",
-      "roi_score": 88,
+      "roi_score": 89,
       "priority": "Low"
     },
     {
@@ -10324,7 +10324,7 @@
       "firstAppearance": 1791015205.0,
       "lastRequested": 1791015205.0,
       "installs": "1,000,000+",
-      "roi_score": 88,
+      "roi_score": 89,
       "priority": "Low"
     },
     {
@@ -10335,7 +10335,7 @@
       "firstAppearance": 1791015205.0,
       "lastRequested": 1791015205.0,
       "installs": "10,000,000+",
-      "roi_score": 230,
+      "roi_score": 233,
       "priority": "Low"
     },
     {
@@ -10346,7 +10346,7 @@
       "firstAppearance": 1791015205.0,
       "lastRequested": 1791015205.0,
       "installs": "1,000+",
-      "roi_score": 31,
+      "roi_score": 32,
       "priority": "Low"
     },
     {
@@ -10367,7 +10367,7 @@
       "requestCount": 1,
       "firstAppearance": 1791015205.0,
       "lastRequested": 1791015205.0,
-      "roi_score": 21,
+      "roi_score": 22,
       "priority": "Low"
     },
     {
@@ -10389,7 +10389,7 @@
       "firstAppearance": 1791015205.0,
       "lastRequested": 1791015205.0,
       "installs": "1,000,000+",
-      "roi_score": 88,
+      "roi_score": 89,
       "priority": "Low"
     },
     {
@@ -10410,7 +10410,7 @@
       "firstAppearance": 1791015205.0,
       "lastRequested": 1791015205.0,
       "installs": "10,000,000+",
-      "roi_score": 230,
+      "roi_score": 233,
       "priority": "Low"
     },
     {
@@ -10421,7 +10421,7 @@
       "firstAppearance": 1791015205.0,
       "lastRequested": 1791015205.0,
       "installs": "1,000,000+",
-      "roi_score": 88,
+      "roi_score": 89,
       "priority": "Low"
     },
     {
@@ -10487,7 +10487,7 @@
       "firstAppearance": 1791736229.0,
       "lastRequested": 1791736229.0,
       "installs": "1,000,000+",
-      "roi_score": 86,
+      "roi_score": 87,
       "priority": "Low"
     },
     {
@@ -10508,7 +10508,7 @@
       "firstAppearance": 1791736229.0,
       "lastRequested": 1791736229.0,
       "installs": "10,000,000+",
-      "roi_score": 226,
+      "roi_score": 228,
       "priority": "Low"
     },
     {
@@ -10519,7 +10519,7 @@
       "firstAppearance": 1791736229.0,
       "lastRequested": 1791736229.0,
       "installs": "500,000+",
-      "roi_score": 67,
+      "roi_score": 68,
       "priority": "Low"
     },
     {
@@ -10541,7 +10541,7 @@
       "firstAppearance": 1791736229.0,
       "lastRequested": 1791736229.0,
       "installs": "500,000,000+",
-      "roi_score": 1467,
+      "roi_score": 1477,
       "priority": "Medium"
     },
     {
@@ -10552,7 +10552,7 @@
       "firstAppearance": 1791736229.0,
       "lastRequested": 1791736229.0,
       "installs": "500,000+",
-      "roi_score": 67,
+      "roi_score": 68,
       "priority": "Low"
     },
     {
@@ -10584,7 +10584,7 @@
       "firstAppearance": 1791736229.0,
       "lastRequested": 1796523847.0,
       "installs": "10,000,000+",
-      "roi_score": 394,
+      "roi_score": 397,
       "priority": "Low"
     },
     {
@@ -10595,7 +10595,7 @@
       "firstAppearance": 1791736229.0,
       "lastRequested": 1791736229.0,
       "installs": "1,000,000+",
-      "roi_score": 86,
+      "roi_score": 87,
       "priority": "Low"
     },
     {
@@ -11015,7 +11015,7 @@
       "firstAppearance": 1792011786.0,
       "lastRequested": 1797474927.0,
       "installs": "10,000,000+",
-      "roi_score": 402,
+      "roi_score": 404,
       "priority": "Low"
     },
     {
@@ -12211,7 +12211,7 @@
       "requestCount": 1,
       "firstAppearance": 1793310950.0,
       "lastRequested": 1793310950.0,
-      "roi_score": 20,
+      "roi_score": 21,
       "priority": "Low"
     },
     {
@@ -12221,7 +12221,7 @@
       "requestCount": 1,
       "firstAppearance": 1793310950.0,
       "lastRequested": 1793310950.0,
-      "roi_score": 26,
+      "roi_score": 28,
       "priority": "Low"
     },
     {
@@ -12505,7 +12505,7 @@
       "requestCount": 1,
       "firstAppearance": 1793656880.0,
       "lastRequested": 1793656880.0,
-      "roi_score": 16,
+      "roi_score": 21,
       "priority": "Low"
     },
     {
@@ -12526,7 +12526,7 @@
       "firstAppearance": 1793656880.0,
       "lastRequested": 1793656880.0,
       "installs": "10,000,000+",
-      "roi_score": 174,
+      "roi_score": 228,
       "priority": "Low"
     },
     {
@@ -12537,7 +12537,7 @@
       "firstAppearance": 1793656880.0,
       "lastRequested": 1793656880.0,
       "installs": "500+",
-      "roi_score": 18,
+      "roi_score": 23,
       "priority": "Low"
     },
     {
@@ -12547,7 +12547,7 @@
       "requestCount": 2,
       "firstAppearance": 1793656880.0,
       "lastRequested": 1796823761.0,
-      "roi_score": 27,
+      "roi_score": 35,
       "priority": "Low"
     },
     {
@@ -13038,7 +13038,7 @@
       "firstAppearance": 1793649234.0,
       "lastRequested": 1793649234.0,
       "installs": "5,000,000+",
-      "roi_score": 159,
+      "roi_score": 160,
       "priority": "Low"
     },
     {
@@ -13092,7 +13092,7 @@
       "firstAppearance": 1793649234.0,
       "lastRequested": 1793649234.0,
       "installs": "500,000+",
-      "roi_score": 64,
+      "roi_score": 65,
       "priority": "Low"
     },
     {
@@ -13125,7 +13125,7 @@
       "firstAppearance": 1793649234.0,
       "lastRequested": 1793649234.0,
       "installs": "10,000,000+",
-      "roi_score": 217,
+      "roi_score": 218,
       "priority": "Low"
     },
     {
@@ -13136,7 +13136,7 @@
       "firstAppearance": 1793649234.0,
       "lastRequested": 1793649234.0,
       "installs": "5,000,000+",
-      "roi_score": 159,
+      "roi_score": 160,
       "priority": "Low"
     },
     {
@@ -13177,7 +13177,7 @@
       "firstAppearance": 1793649234.0,
       "lastRequested": 1793649234.0,
       "installs": "10,000,000+",
-      "roi_score": 217,
+      "roi_score": 218,
       "priority": "Low"
     },
     {
@@ -13199,7 +13199,7 @@
       "firstAppearance": 1793649234.0,
       "lastRequested": 1793649234.0,
       "installs": "100,000+",
-      "roi_score": 40,
+      "roi_score": 41,
       "priority": "Low"
     },
     {
@@ -13210,7 +13210,7 @@
       "firstAppearance": 1793649234.0,
       "lastRequested": 1793649234.0,
       "installs": "10,000,000+",
-      "roi_score": 217,
+      "roi_score": 218,
       "priority": "Low"
     },
     {
@@ -13221,7 +13221,7 @@
       "firstAppearance": 1793649234.0,
       "lastRequested": 1793649234.0,
       "installs": "10,000,000+",
-      "roi_score": 217,
+      "roi_score": 218,
       "priority": "Low"
     },
     {
@@ -13232,7 +13232,7 @@
       "firstAppearance": 1793649234.0,
       "lastRequested": 1793649234.0,
       "installs": "10,000,000+",
-      "roi_score": 217,
+      "roi_score": 218,
       "priority": "Low"
     },
     {
@@ -13265,7 +13265,7 @@
       "firstAppearance": 1793649234.0,
       "lastRequested": 1793649234.0,
       "installs": "100,000+",
-      "roi_score": 40,
+      "roi_score": 41,
       "priority": "Low"
     },
     {
@@ -13276,7 +13276,7 @@
       "firstAppearance": 1793649234.0,
       "lastRequested": 1793649234.0,
       "installs": "500,000+",
-      "roi_score": 64,
+      "roi_score": 65,
       "priority": "Low"
     },
     {
@@ -13298,7 +13298,7 @@
       "firstAppearance": 1793649234.0,
       "lastRequested": 1793649234.0,
       "installs": "500,000+",
-      "roi_score": 64,
+      "roi_score": 65,
       "priority": "Low"
     },
     {
@@ -13330,7 +13330,7 @@
       "firstAppearance": 1793649234.0,
       "lastRequested": 1793649234.0,
       "installs": "50,000,000+",
-      "roi_score": 459,
+      "roi_score": 462,
       "priority": "Low"
     },
     {
@@ -13351,7 +13351,7 @@
       "firstAppearance": 1793649234.0,
       "lastRequested": 1797871642.0,
       "installs": "1,000,000+",
-      "roi_score": 325,
+      "roi_score": 192,
       "priority": "Low"
     },
     {
@@ -13393,7 +13393,7 @@
       "firstAppearance": 1793649234.0,
       "lastRequested": 1793649234.0,
       "installs": "100,000+",
-      "roi_score": 40,
+      "roi_score": 41,
       "priority": "Low"
     },
     {
@@ -13404,7 +13404,7 @@
       "firstAppearance": 1793649234.0,
       "lastRequested": 1793649234.0,
       "installs": "10,000,000+",
-      "roi_score": 217,
+      "roi_score": 218,
       "priority": "Low"
     },
     {
@@ -13415,7 +13415,7 @@
       "firstAppearance": 1793649234.0,
       "lastRequested": 1793649234.0,
       "installs": "100,000+",
-      "roi_score": 40,
+      "roi_score": 41,
       "priority": "Low"
     },
     {
@@ -13436,7 +13436,7 @@
       "firstAppearance": 1793649234.0,
       "lastRequested": 1793649234.0,
       "installs": "10,000,000+",
-      "roi_score": 217,
+      "roi_score": 218,
       "priority": "Low"
     },
     {
@@ -13608,7 +13608,7 @@
       "firstAppearance": 1793651021.0,
       "lastRequested": 1798049114.0,
       "installs": "100,000+",
-      "roi_score": 161,
+      "roi_score": 95,
       "priority": "Low"
     },
     {
@@ -13629,7 +13629,7 @@
       "firstAppearance": 1793642187.0,
       "lastRequested": 1795545886.0,
       "installs": "50,000,000+",
-      "roi_score": 912,
+      "roi_score": 919,
       "priority": "Medium"
     },
     {
@@ -13640,17 +13640,17 @@
       "firstAppearance": 1793642187.0,
       "lastRequested": 1795545886.0,
       "installs": "1,000,000+",
-      "roi_score": 164,
+      "roi_score": 166,
       "priority": "Low"
     },
     {
       "drawable": "game_space",
       "label": "Game Space",
       "componentName": "com.coloros.gamespaceui/com.coloros.gamespaceui.activity.StartActivity",
-      "requestCount": 4,
+      "requestCount": 5,
       "firstAppearance": 1793642187.0,
-      "lastRequested": 1796637672.0,
-      "roi_score": 52,
+      "lastRequested": 1798448941.0,
+      "roi_score": 108,
       "priority": "Low"
     },
     {
@@ -13661,7 +13661,7 @@
       "firstAppearance": 1793642187.0,
       "lastRequested": 1795545886.0,
       "installs": "1,000,000+",
-      "roi_score": 164,
+      "roi_score": 166,
       "priority": "Low"
     },
     {
@@ -13672,7 +13672,7 @@
       "firstAppearance": 1793642187.0,
       "lastRequested": 1794859969.0,
       "installs": "10,000,000+",
-      "roi_score": 340,
+      "roi_score": 343,
       "priority": "Low"
     },
     {
@@ -13734,18 +13734,18 @@
       "firstAppearance": 1793659694.0,
       "lastRequested": 1793659694.0,
       "installs": "100,000+",
-      "roi_score": 40,
+      "roi_score": 41,
       "priority": "Low"
     },
     {
       "drawable": "namma_metro",
       "label": "Namma Metro",
       "componentName": "com.aum.nammametro/com.aum.nammametro.Activity.SplashScreen",
-      "requestCount": 1,
+      "requestCount": 2,
       "firstAppearance": 1793659694.0,
-      "lastRequested": 1793659694.0,
+      "lastRequested": 1798715580.0,
       "installs": "1,000,000+",
-      "roi_score": 83,
+      "roi_score": 248,
       "priority": "Low"
     },
     {
@@ -13756,7 +13756,7 @@
       "firstAppearance": 1793659694.0,
       "lastRequested": 1793659694.0,
       "installs": "5,000,000+",
-      "roi_score": 159,
+      "roi_score": 160,
       "priority": "Low"
     },
     {
@@ -13767,7 +13767,7 @@
       "firstAppearance": 1793659694.0,
       "lastRequested": 1793659694.0,
       "installs": "10,000,000+",
-      "roi_score": 217,
+      "roi_score": 218,
       "priority": "Low"
     },
     {
@@ -13778,7 +13778,7 @@
       "firstAppearance": 1793659694.0,
       "lastRequested": 1793659694.0,
       "installs": "10,000,000+",
-      "roi_score": 217,
+      "roi_score": 218,
       "priority": "Low"
     },
     {
@@ -13789,7 +13789,7 @@
       "firstAppearance": 1793659694.0,
       "lastRequested": 1793659694.0,
       "installs": "100,000+",
-      "roi_score": 40,
+      "roi_score": 41,
       "priority": "Low"
     },
     {
@@ -13800,7 +13800,7 @@
       "firstAppearance": 1793659694.0,
       "lastRequested": 1793659694.0,
       "installs": "5,000,000+",
-      "roi_score": 159,
+      "roi_score": 160,
       "priority": "Low"
     },
     {
@@ -14274,7 +14274,7 @@
       "firstAppearance": 1794916592.0,
       "lastRequested": 1794916592.0,
       "installs": "5,000,000+",
-      "roi_score": 159,
+      "roi_score": 160,
       "priority": "Low"
     },
     {
@@ -14315,7 +14315,7 @@
       "firstAppearance": 1794849205.0,
       "lastRequested": 1796076603.0,
       "installs": "10,000,000+",
-      "roi_score": 379,
+      "roi_score": 380,
       "priority": "Low"
     },
     {
@@ -14337,7 +14337,7 @@
       "firstAppearance": 1794849205.0,
       "lastRequested": 1796076603.0,
       "installs": "10,000,000+",
-      "roi_score": 379,
+      "roi_score": 380,
       "priority": "Low"
     },
     {
@@ -14381,7 +14381,7 @@
       "firstAppearance": 1794849205.0,
       "lastRequested": 1796076603.0,
       "installs": "50,000,000+",
-      "roi_score": 803,
+      "roi_score": 805,
       "priority": "Medium"
     },
     {
@@ -14392,7 +14392,7 @@
       "firstAppearance": 1794849205.0,
       "lastRequested": 1796076603.0,
       "installs": "10,000,000+",
-      "roi_score": 379,
+      "roi_score": 380,
       "priority": "Low"
     },
     {
@@ -14521,7 +14521,7 @@
       "firstAppearance": 1794666488.0,
       "lastRequested": 1794666488.0,
       "installs": "50,000,000+",
-      "roi_score": 479,
+      "roi_score": 482,
       "priority": "Low"
     },
     {
@@ -14627,7 +14627,7 @@
       "firstAppearance": 1795476550.0,
       "lastRequested": 1797871642.0,
       "installs": "1,000,000+",
-      "roi_score": 1366,
+      "roi_score": 807,
       "priority": "Medium"
     },
     {
@@ -14638,7 +14638,7 @@
       "firstAppearance": 1795476550.0,
       "lastRequested": 1797871642.0,
       "installs": "1,000,000+",
-      "roi_score": 248,
+      "roi_score": 147,
       "priority": "Low"
     },
     {
@@ -14649,7 +14649,7 @@
       "firstAppearance": 1795476550.0,
       "lastRequested": 1797871642.0,
       "installs": "5,000,000+",
-      "roi_score": 479,
+      "roi_score": 283,
       "priority": "Low"
     },
     {
@@ -14659,7 +14659,7 @@
       "requestCount": 2,
       "firstAppearance": 1795476550.0,
       "lastRequested": 1797871642.0,
-      "roi_score": 61,
+      "roi_score": 36,
       "priority": "Low"
     },
     {
@@ -14670,8 +14670,8 @@
       "firstAppearance": 1795476550.0,
       "lastRequested": 1797871642.0,
       "installs": "10,000,000+",
-      "roi_score": 651,
-      "priority": "Medium"
+      "roi_score": 385,
+      "priority": "Low"
     },
     {
       "drawable": "pockethost",
@@ -14769,10 +14769,10 @@
       "drawable": "killmyapps",
       "label": "KillMyApps",
       "componentName": "dedeadend.killmyapps/dedeadend.killmyapps.MainActivity",
-      "requestCount": 1,
+      "requestCount": 2,
       "firstAppearance": 1796362096.0,
-      "lastRequested": 1796362096.0,
-      "roi_score": 21,
+      "lastRequested": 1798448941.0,
+      "roi_score": 82,
       "priority": "Low"
     },
     {
@@ -15772,11 +15772,11 @@
       "drawable": "omnia",
       "label": "Omnia",
       "componentName": "com.rhmsoft.omnia/com.rhmsoft.omnia.MainActivity",
-      "requestCount": 1,
+      "requestCount": 2,
       "firstAppearance": 1796362152.0,
-      "lastRequested": 1796362152.0,
+      "lastRequested": 1798581918.0,
       "installs": "1,000,000+",
-      "roi_score": 84,
+      "roi_score": 238,
       "priority": "Low"
     },
     {
@@ -16560,7 +16560,7 @@
       "firstAppearance": 1795772127.0,
       "lastRequested": 1795772127.0,
       "installs": "100,000+",
-      "roi_score": 179,
+      "roi_score": 181,
       "priority": "Low"
     },
     {
@@ -16603,7 +16603,7 @@
       "firstAppearance": 1796392531.0,
       "lastRequested": 1796392531.0,
       "installs": "10,000,000+",
-      "roi_score": 217,
+      "roi_score": 218,
       "priority": "Low"
     },
     {
@@ -16614,7 +16614,7 @@
       "firstAppearance": 1796392531.0,
       "lastRequested": 1796392531.0,
       "installs": "10,000,000+",
-      "roi_score": 217,
+      "roi_score": 218,
       "priority": "Low"
     },
     {
@@ -16625,7 +16625,7 @@
       "firstAppearance": 1796392531.0,
       "lastRequested": 1796392531.0,
       "installs": "500,000+",
-      "roi_score": 64,
+      "roi_score": 65,
       "priority": "Low"
     },
     {
@@ -16636,7 +16636,7 @@
       "firstAppearance": 1796392531.0,
       "lastRequested": 1796392531.0,
       "installs": "100,000+",
-      "roi_score": 40,
+      "roi_score": 41,
       "priority": "Low"
     },
     {
@@ -16669,7 +16669,7 @@
       "firstAppearance": 1796392531.0,
       "lastRequested": 1796392531.0,
       "installs": "100,000+",
-      "roi_score": 40,
+      "roi_score": 41,
       "priority": "Low"
     },
     {
@@ -16680,7 +16680,7 @@
       "firstAppearance": 1796392531.0,
       "lastRequested": 1796392531.0,
       "installs": "1,000,000+",
-      "roi_score": 454,
+      "roi_score": 458,
       "priority": "Low"
     },
     {
@@ -16713,7 +16713,7 @@
       "firstAppearance": 1796392531.0,
       "lastRequested": 1796392531.0,
       "installs": "10,000,000+",
-      "roi_score": 217,
+      "roi_score": 218,
       "priority": "Low"
     },
     {
@@ -16891,7 +16891,7 @@
       "firstAppearance": 1796641614.0,
       "lastRequested": 1796641614.0,
       "installs": "500,000,000+",
-      "roi_score": 1406,
+      "roi_score": 1417,
       "priority": "Medium"
     },
     {
@@ -16923,7 +16923,7 @@
       "firstAppearance": 1796641614.0,
       "lastRequested": 1796641614.0,
       "installs": "100,000+",
-      "roi_score": 172,
+      "roi_score": 173,
       "priority": "Low"
     },
     {
@@ -16934,7 +16934,7 @@
       "firstAppearance": 1796641614.0,
       "lastRequested": 1796641614.0,
       "installs": "10,000,000+",
-      "roi_score": 217,
+      "roi_score": 218,
       "priority": "Low"
     },
     {
@@ -16945,7 +16945,7 @@
       "firstAppearance": 1796641614.0,
       "lastRequested": 1796641614.0,
       "installs": "1,000,000+",
-      "roi_score": 454,
+      "roi_score": 458,
       "priority": "Low"
     },
     {
@@ -16956,7 +16956,7 @@
       "firstAppearance": 1796641614.0,
       "lastRequested": 1796641614.0,
       "installs": "10,000,000+",
-      "roi_score": 217,
+      "roi_score": 218,
       "priority": "Low"
     },
     {
@@ -16967,7 +16967,7 @@
       "firstAppearance": 1796494317.0,
       "lastRequested": 1796641614.0,
       "installs": "1,000,000+",
-      "roi_score": 125,
+      "roi_score": 126,
       "priority": "Low"
     },
     {
@@ -16978,7 +16978,7 @@
       "firstAppearance": 1796494317.0,
       "lastRequested": 1796641614.0,
       "installs": "1,000,000+",
-      "roi_score": 125,
+      "roi_score": 126,
       "priority": "Low"
     },
     {
@@ -16999,7 +16999,7 @@
       "firstAppearance": 1796641614.0,
       "lastRequested": 1796641614.0,
       "installs": "10,000,000+",
-      "roi_score": 217,
+      "roi_score": 218,
       "priority": "Low"
     },
     {
@@ -17040,7 +17040,7 @@
       "firstAppearance": 1796641614.0,
       "lastRequested": 1796641614.0,
       "installs": "10,000,000+",
-      "roi_score": 217,
+      "roi_score": 218,
       "priority": "Low"
     },
     {
@@ -17091,7 +17091,7 @@
       "firstAppearance": 1796588188.0,
       "lastRequested": 1796726815.0,
       "installs": "10,000,000+",
-      "roi_score": 408,
+      "roi_score": 411,
       "priority": "Low"
     },
     {
@@ -17316,12 +17316,12 @@
       "drawable": "botim",
       "label": "botim",
       "componentName": "im.thebot.messenger/im.thebot.SplashAliasDefault",
-      "requestCount": 2,
+      "requestCount": 3,
       "firstAppearance": 1796588188.0,
-      "lastRequested": 1797812522.0,
+      "lastRequested": 1798715580.0,
       "installs": "100,000,000+",
-      "roi_score": 1899,
-      "priority": "Medium"
+      "roi_score": 2421,
+      "priority": "High"
     },
     {
       "drawable": "castle_busters",
@@ -17428,7 +17428,7 @@
       "firstAppearance": 1796588188.0,
       "lastRequested": 1796588188.0,
       "installs": "1,000,000+",
-      "roi_score": 454,
+      "roi_score": 458,
       "priority": "Low"
     },
     {
@@ -17491,7 +17491,7 @@
       "requestCount": 1,
       "firstAppearance": 1796588188.0,
       "lastRequested": 1796588188.0,
-      "roi_score": 86,
+      "roi_score": 87,
       "priority": "Low"
     },
     {
@@ -17512,7 +17512,7 @@
       "firstAppearance": 1796588188.0,
       "lastRequested": 1796588188.0,
       "installs": "5,000,000+",
-      "roi_score": 159,
+      "roi_score": 160,
       "priority": "Low"
     },
     {
@@ -18213,7 +18213,7 @@
       "firstAppearance": 1796482734.0,
       "lastRequested": 1796482734.0,
       "installs": "10,000,000+",
-      "roi_score": 298,
+      "roi_score": 303,
       "priority": "Low"
     },
     {
@@ -18235,7 +18235,7 @@
       "firstAppearance": 1796482734.0,
       "lastRequested": 1796482734.0,
       "installs": "100,000+",
-      "roi_score": 55,
+      "roi_score": 56,
       "priority": "Low"
     },
     {
@@ -18246,7 +18246,7 @@
       "firstAppearance": 1796482734.0,
       "lastRequested": 1796482734.0,
       "installs": "100,000+",
-      "roi_score": 55,
+      "roi_score": 56,
       "priority": "Low"
     },
     {
@@ -18257,7 +18257,7 @@
       "firstAppearance": 1796482734.0,
       "lastRequested": 1796482734.0,
       "installs": "500,000+",
-      "roi_score": 68,
+      "roi_score": 69,
       "priority": "Low"
     },
     {
@@ -18278,7 +18278,7 @@
       "firstAppearance": 1796482734.0,
       "lastRequested": 1796482734.0,
       "installs": "1,000,000+",
-      "roi_score": 87,
+      "roi_score": 89,
       "priority": "Low"
     },
     {
@@ -18289,7 +18289,7 @@
       "firstAppearance": 1796482734.0,
       "lastRequested": 1796482734.0,
       "installs": "1,000,000+",
-      "roi_score": 114,
+      "roi_score": 116,
       "priority": "Low"
     },
     {
@@ -18321,7 +18321,7 @@
       "firstAppearance": 1796482734.0,
       "lastRequested": 1796482734.0,
       "installs": "500,000+",
-      "roi_score": 68,
+      "roi_score": 69,
       "priority": "Low"
     },
     {
@@ -18332,7 +18332,7 @@
       "firstAppearance": 1796482734.0,
       "lastRequested": 1796482734.0,
       "installs": "100,000+",
-      "roi_score": 55,
+      "roi_score": 56,
       "priority": "Low"
     },
     {
@@ -18353,7 +18353,7 @@
       "requestCount": 1,
       "firstAppearance": 1796482734.0,
       "lastRequested": 1796482734.0,
-      "roi_score": 21,
+      "roi_score": 22,
       "priority": "Low"
     },
     {
@@ -18386,7 +18386,7 @@
       "firstAppearance": 1796482734.0,
       "lastRequested": 1796482734.0,
       "installs": "1,000,000+",
-      "roi_score": 87,
+      "roi_score": 89,
       "priority": "Low"
     },
     {
@@ -18450,7 +18450,7 @@
       "firstAppearance": 1796482734.0,
       "lastRequested": 1796482734.0,
       "installs": "5,000,000+",
-      "roi_score": 168,
+      "roi_score": 171,
       "priority": "Low"
     },
     {
@@ -18472,7 +18472,7 @@
       "firstAppearance": 1796482734.0,
       "lastRequested": 1796482734.0,
       "installs": "100+",
-      "roi_score": 29,
+      "roi_score": 30,
       "priority": "Low"
     },
     {
@@ -18483,7 +18483,7 @@
       "firstAppearance": 1796482734.0,
       "lastRequested": 1796482734.0,
       "installs": "50,000+",
-      "roi_score": 60,
+      "roi_score": 61,
       "priority": "Low"
     },
     {
@@ -18614,7 +18614,7 @@
       "firstAppearance": 1796650770.0,
       "lastRequested": 1796650770.0,
       "installs": "1,000,000+",
-      "roi_score": 474,
+      "roi_score": 477,
       "priority": "Low"
     },
     {
@@ -18709,7 +18709,7 @@
       "firstAppearance": 1796650770.0,
       "lastRequested": 1796650770.0,
       "installs": "100,000,000+",
-      "roi_score": 668,
+      "roi_score": 673,
       "priority": "Medium"
     },
     {
@@ -18736,10 +18736,10 @@
       "drawable": "cache_cleaner",
       "label": "Cache Cleaner",
       "componentName": "com.github.bmx666.appcachecleaner/com.github.bmx666.appcachecleaner.ui.activity.AppCacheCleanerActivity",
-      "requestCount": 2,
+      "requestCount": 3,
       "firstAppearance": 1796494317.0,
-      "lastRequested": 1797894215.0,
-      "roi_score": 81,
+      "lastRequested": 1798485572.0,
+      "roi_score": 102,
       "priority": "Low"
     },
     {
@@ -18783,7 +18783,7 @@
       "firstAppearance": 1796494317.0,
       "lastRequested": 1798049114.0,
       "installs": "100,000+",
-      "roi_score": 119,
+      "roi_score": 70,
       "priority": "Low"
     },
     {
@@ -19281,12 +19281,12 @@
       "drawable": "hi_translate",
       "label": "Hi Translate",
       "componentName": "com.zaz.translate/com.zaz.translate.WelcomeActivity",
-      "requestCount": 1,
+      "requestCount": 2,
       "firstAppearance": 1796846844.0,
-      "lastRequested": 1796846844.0,
+      "lastRequested": 1798328855.0,
       "installs": "500,000,000+",
-      "roi_score": 1620,
-      "priority": "Medium"
+      "roi_score": 4058,
+      "priority": "High"
     },
     {
       "drawable": "kawaii_animes",
@@ -19844,7 +19844,7 @@
       "firstAppearance": 1796857810.0,
       "lastRequested": 1796857810.0,
       "installs": "50,000,000+",
-      "roi_score": 479,
+      "roi_score": 482,
       "priority": "Low"
     },
     {
@@ -19927,7 +19927,7 @@
       "firstAppearance": 1796857810.0,
       "lastRequested": 1796857810.0,
       "installs": "10,000,000+",
-      "roi_score": 226,
+      "roi_score": 228,
       "priority": "Low"
     },
     {
@@ -19959,7 +19959,7 @@
       "requestCount": 2,
       "firstAppearance": 1797089723.0,
       "lastRequested": 1797971399.0,
-      "roi_score": 39,
+      "roi_score": 23,
       "priority": "Low"
     },
     {
@@ -19969,7 +19969,7 @@
       "requestCount": 2,
       "firstAppearance": 1797089723.0,
       "lastRequested": 1797871642.0,
-      "roi_score": 58,
+      "roi_score": 34,
       "priority": "Low"
     },
     {
@@ -20213,11 +20213,11 @@
       "drawable": "lark_player",
       "label": "Lark Player",
       "componentName": "com.dywx.larkplayer/com.dywx.larkplayer.main.MainActivity",
-      "requestCount": 2,
+      "requestCount": 3,
       "firstAppearance": 1797287225.0,
-      "lastRequested": 1797474927.0,
+      "lastRequested": 1798406587.0,
       "installs": "500,000,000+",
-      "roi_score": 2463,
+      "roi_score": 5325,
       "priority": "High"
     },
     {
@@ -20822,7 +20822,7 @@
       "firstAppearance": 1797605224.0,
       "lastRequested": 1797605224.0,
       "installs": "100,000,000+",
-      "roi_score": 668,
+      "roi_score": 673,
       "priority": "Medium"
     },
     {
@@ -20843,7 +20843,7 @@
       "firstAppearance": 1797605224.0,
       "lastRequested": 1797605224.0,
       "installs": "100,000,000+",
-      "roi_score": 668,
+      "roi_score": 673,
       "priority": "Medium"
     },
     {
@@ -20854,7 +20854,7 @@
       "firstAppearance": 1797605224.0,
       "lastRequested": 1797605224.0,
       "installs": "10,000,000+",
-      "roi_score": 226,
+      "roi_score": 228,
       "priority": "Low"
     },
     {
@@ -20865,7 +20865,7 @@
       "firstAppearance": 1797605224.0,
       "lastRequested": 1797605224.0,
       "installs": "1,000,000+",
-      "roi_score": 86,
+      "roi_score": 87,
       "priority": "Low"
     },
     {
@@ -20958,7 +20958,7 @@
       "firstAppearance": 1797605224.0,
       "lastRequested": 1797605224.0,
       "installs": "1,000,000+",
-      "roi_score": 86,
+      "roi_score": 87,
       "priority": "Low"
     },
     {
@@ -21000,7 +21000,7 @@
       "firstAppearance": 1797605224.0,
       "lastRequested": 1797605224.0,
       "installs": "5,000,000+",
-      "roi_score": 166,
+      "roi_score": 167,
       "priority": "Low"
     },
     {
@@ -21011,7 +21011,7 @@
       "firstAppearance": 1797605224.0,
       "lastRequested": 1797605224.0,
       "installs": "10,000,000+",
-      "roi_score": 226,
+      "roi_score": 228,
       "priority": "Low"
     },
     {
@@ -21042,7 +21042,7 @@
       "firstAppearance": 1797605224.0,
       "lastRequested": 1797605224.0,
       "installs": "5,000,000+",
-      "roi_score": 166,
+      "roi_score": 167,
       "priority": "Low"
     },
     {
@@ -21053,7 +21053,7 @@
       "firstAppearance": 1797605224.0,
       "lastRequested": 1797605224.0,
       "installs": "50,000,000+",
-      "roi_score": 479,
+      "roi_score": 482,
       "priority": "Low"
     },
     {
@@ -21114,11 +21114,11 @@
       "drawable": "gander",
       "label": "Gander",
       "componentName": "com.arjun.gander/com.arjun.gander.MainActivity",
-      "requestCount": 1,
+      "requestCount": 2,
       "firstAppearance": 1797468139.0,
-      "lastRequested": 1797468139.0,
+      "lastRequested": 1798448941.0,
       "installs": "10,000+",
-      "roi_score": 31,
+      "roi_score": 82,
       "priority": "Low"
     },
     {
@@ -21368,10 +21368,10 @@
       "drawable": "vidmate",
       "label": "VidMate",
       "componentName": "com.video.fun.app/com.nemo.vidmate.host.WelcomeActivity",
-      "requestCount": 1,
+      "requestCount": 2,
       "firstAppearance": 1797265835.0,
-      "lastRequested": 1797265835.0,
-      "roi_score": 23,
+      "lastRequested": 1798549840.0,
+      "roi_score": 44,
       "priority": "Low"
     },
     {
@@ -21849,6 +21849,1073 @@
       "firstAppearance": 1797871642.0,
       "lastRequested": 1797871642.0,
       "roi_score": 22,
+      "priority": "Low"
+    },
+    {
+      "drawable": "firsty",
+      "label": "Firsty",
+      "componentName": "com.firsty.app/com.firsty.bamboo1.MainActivity",
+      "requestCount": 1,
+      "firstAppearance": 1798581918.0,
+      "lastRequested": 1798581918.0,
+      "installs": "100,000+",
+      "roi_score": 42,
+      "priority": "Low"
+    },
+    {
+      "drawable": "lu_k__patcher",
+      "label": "Lu\u0441k\u0443~Patcher",
+      "componentName": "ru.akltkmdk.zlhaycouw/ru.akltkmdk.zlhaycouw.MainActivity1",
+      "requestCount": 1,
+      "firstAppearance": 1798581918.0,
+      "lastRequested": 1798581918.0,
+      "roi_score": 90,
+      "priority": "Low"
+    },
+    {
+      "drawable": "tabs_lite",
+      "label": "Tabs Lite",
+      "componentName": "com.gbros.tabslite/com.gbros.tabslite.HomeActivity",
+      "requestCount": 1,
+      "firstAppearance": 1798581918.0,
+      "lastRequested": 1798581918.0,
+      "installs": "50,000+",
+      "roi_score": 36,
+      "priority": "Low"
+    },
+    {
+      "drawable": "clock_you",
+      "label": "Clock You",
+      "componentName": "com.bnyro.clock/com.bnyro.clock.ui.MainActivityDefault",
+      "requestCount": 1,
+      "firstAppearance": 1798558185.0,
+      "lastRequested": 1798558185.0,
+      "roi_score": 22,
+      "priority": "Low"
+    },
+    {
+      "drawable": "s_pass",
+      "label": "S-Pass",
+      "componentName": "com.schubec.projects.spass.jugendkarte/com.schubec.projects.spass.jugendkarte.MainActivity",
+      "requestCount": 1,
+      "firstAppearance": 1798558185.0,
+      "lastRequested": 1798558185.0,
+      "installs": "50,000+",
+      "roi_score": 37,
+      "priority": "Low"
+    },
+    {
+      "drawable": "sparda_bank",
+      "label": "SPARDA-BANK",
+      "componentName": "at.sparda.mobilebanking/at.sparda.mobilebanking.MainActivity",
+      "requestCount": 1,
+      "firstAppearance": 1798558185.0,
+      "lastRequested": 1798558185.0,
+      "installs": "50,000+",
+      "roi_score": 47,
+      "priority": "Low"
+    },
+    {
+      "drawable": "sparda_id",
+      "label": "SPARDA-ID",
+      "componentName": "at.sparda.id/at.sparda.id.MainActivity",
+      "requestCount": 1,
+      "firstAppearance": 1798558185.0,
+      "lastRequested": 1798558185.0,
+      "installs": "10,000+",
+      "roi_score": 29,
+      "priority": "Low"
+    },
+    {
+      "drawable": "salzburg_verkehr",
+      "label": "Salzburg Verkehr",
+      "componentName": "de.hafas.android.svv/de.hafas.main.HafasApp",
+      "requestCount": 1,
+      "firstAppearance": 1798558185.0,
+      "lastRequested": 1798558185.0,
+      "installs": "100,000+",
+      "roi_score": 176,
+      "priority": "Low"
+    },
+    {
+      "drawable": "usagi",
+      "label": "Usagi",
+      "componentName": "org.draken.usagi/org.draken.usagi.main.ui.MainActivity",
+      "requestCount": 1,
+      "firstAppearance": 1798558185.0,
+      "lastRequested": 1798558185.0,
+      "installs": "100+",
+      "roi_score": 23,
+      "priority": "Low"
+    },
+    {
+      "drawable": "arc_player",
+      "label": "Arc Player",
+      "componentName": "com.videoplayer.arcplayer/com.teeter.videoplayer.SplashActivity",
+      "requestCount": 1,
+      "firstAppearance": 1798448941.0,
+      "lastRequested": 1798448941.0,
+      "installs": "5,000,000+",
+      "roi_score": 183,
+      "priority": "Low"
+    },
+    {
+      "drawable": "bkash",
+      "label": "bKash",
+      "componentName": "com.bKash.customerapp/com.bKash.customerapp.MainActivity",
+      "requestCount": 1,
+      "firstAppearance": 1798448941.0,
+      "lastRequested": 1798448941.0,
+      "installs": "100,000,000+",
+      "roi_score": 738,
+      "priority": "Medium"
+    },
+    {
+      "drawable": "brilliant",
+      "label": "Brilliant",
+      "componentName": "com.brilliant.connect.com.bd/com.beint.project.MainActivity",
+      "requestCount": 1,
+      "firstAppearance": 1798448941.0,
+      "lastRequested": 1798448941.0,
+      "installs": "5,000,000+",
+      "roi_score": 183,
+      "priority": "Low"
+    },
+    {
+      "drawable": "bvr",
+      "label": "BVR",
+      "componentName": "com.droidnova.backgroundcamera/com.droidnova.backgroundcamera.launcher.LauncherDefault",
+      "requestCount": 1,
+      "firstAppearance": 1798448941.0,
+      "lastRequested": 1798448941.0,
+      "installs": "500,000+",
+      "roi_score": 74,
+      "priority": "Low"
+    },
+    {
+      "drawable": "cinnamon",
+      "label": "Cinnamon",
+      "componentName": "com.sosauce.cinnamon/com.sosauce.cinnamon.app.MainActivity",
+      "requestCount": 1,
+      "firstAppearance": 1798448941.0,
+      "lastRequested": 1798448941.0,
+      "roi_score": 23,
+      "priority": "Low"
+    },
+    {
+      "drawable": "dadzhunt",
+      "label": "DADZHUNT",
+      "componentName": "com.dadzhunt.app/com.dadzhunt.app.MainActivity",
+      "requestCount": 1,
+      "firstAppearance": 1798448941.0,
+      "lastRequested": 1798448941.0,
+      "roi_score": 23,
+      "priority": "Low"
+    },
+    {
+      "drawable": "exteraless",
+      "label": "exteraless",
+      "componentName": "com.exteraless.app/org.telegram.messenger.NyaIcon",
+      "requestCount": 1,
+      "firstAppearance": 1798448941.0,
+      "lastRequested": 1798448941.0,
+      "roi_score": 23,
+      "priority": "Low"
+    },
+    {
+      "drawable": "fu_ck",
+      "label": "Fu-cK",
+      "componentName": "ru.iuuaijej.cuqgwaedc/ru.iuuaijej.cuqgwaedc.MainActivity1",
+      "requestCount": 1,
+      "firstAppearance": 1798448941.0,
+      "lastRequested": 1798448941.0,
+      "roi_score": 90,
+      "priority": "Low"
+    },
+    {
+      "drawable": "game",
+      "label": "Game",
+      "componentName": "com.xlxijgd/com.xlxijgd.MainActivity",
+      "requestCount": 1,
+      "firstAppearance": 1798448941.0,
+      "lastRequested": 1798448941.0,
+      "roi_score": 23,
+      "priority": "Low"
+    },
+    {
+      "drawable": "game_1",
+      "label": "Game",
+      "componentName": "com.xlxijgd/com.xlxijgd.ActivityMain",
+      "requestCount": 1,
+      "firstAppearance": 1798448941.0,
+      "lastRequested": 1798448941.0,
+      "roi_score": 23,
+      "priority": "Low"
+    },
+    {
+      "drawable": "instaeclipse",
+      "label": "InstaEclipse",
+      "componentName": "ps.reso.instaeclipse/ps.reso.instaeclipse.MainActivity",
+      "requestCount": 1,
+      "firstAppearance": 1798448941.0,
+      "lastRequested": 1798448941.0,
+      "roi_score": 99,
+      "priority": "Low"
+    },
+    {
+      "drawable": "karigori_pathsala",
+      "label": "Karigori Pathsala",
+      "componentName": "com.nextive.karigoripathsala/com.nextive.karigoripathsala.MainActivity",
+      "requestCount": 1,
+      "firstAppearance": 1798448941.0,
+      "lastRequested": 1798448941.0,
+      "installs": "10,000+",
+      "roi_score": 31,
+      "priority": "Low"
+    },
+    {
+      "drawable": "keygenrt",
+      "label": "KEYGENRT",
+      "componentName": "com.dadzhunt.keygen.partner/com.dadzhunt.keygen.partner.MainActivity",
+      "requestCount": 1,
+      "firstAppearance": 1798448941.0,
+      "lastRequested": 1798448941.0,
+      "roi_score": 23,
+      "priority": "Low"
+    },
+    {
+      "drawable": "kitsune_mask",
+      "label": "Kitsune Mask",
+      "componentName": "io.github.x0eg0.magisk/com.topjohnwu.magisk.ui.MainActivityCompose",
+      "requestCount": 1,
+      "firstAppearance": 1798448941.0,
+      "lastRequested": 1798448941.0,
+      "roi_score": 23,
+      "priority": "Low"
+    },
+    {
+      "drawable": "messenger",
+      "label": "Messenger",
+      "componentName": "com.facebook.orca/com.facebook.orca.LauncherAliasChill",
+      "requestCount": 1,
+      "firstAppearance": 1798448941.0,
+      "lastRequested": 1798448941.0,
+      "installs": "5,000,000,000+",
+      "roi_score": 5071,
+      "priority": "High"
+    },
+    {
+      "drawable": "messengereclipse",
+      "label": "MessengerEclipse",
+      "componentName": "ps.reso.messengereclipse/ps.reso.messengereclipse.MainActivity",
+      "requestCount": 1,
+      "firstAppearance": 1798448941.0,
+      "lastRequested": 1798448941.0,
+      "roi_score": 99,
+      "priority": "Low"
+    },
+    {
+      "drawable": "mukto_keyboard",
+      "label": "Mukto Keyboard",
+      "componentName": "com.mukto.keyboard/com.mukto.keyboard.MainActivity",
+      "requestCount": 1,
+      "firstAppearance": 1798448941.0,
+      "lastRequested": 1798448941.0,
+      "installs": "10,000+",
+      "roi_score": 31,
+      "priority": "Low"
+    },
+    {
+      "drawable": "nagad",
+      "label": "Nagad",
+      "componentName": "com.konasl.nagad/com.konasl.dfs.ui.splash.SplashActivity",
+      "requestCount": 1,
+      "firstAppearance": 1798448941.0,
+      "lastRequested": 1798448941.0,
+      "installs": "50,000,000+",
+      "roi_score": 529,
+      "priority": "Medium"
+    },
+    {
+      "drawable": "prime_now",
+      "label": "Prime Now",
+      "componentName": "com.primenow.app/com.primenow.app.MainActivity",
+      "requestCount": 1,
+      "firstAppearance": 1798448941.0,
+      "lastRequested": 1798448941.0,
+      "installs": "50,000+",
+      "roi_score": 40,
+      "priority": "Low"
+    },
+    {
+      "drawable": "russia_vpn",
+      "label": "RUSSIA VPN",
+      "componentName": "free.vpnrussia.secure.unlimited.turbo.unblock.proxy/free.vpnrussia.secure.unlimited.turbo.unblock.proxy.MainActivity",
+      "requestCount": 1,
+      "firstAppearance": 1798448941.0,
+      "lastRequested": 1798448941.0,
+      "installs": "5,000,000+",
+      "roi_score": 183,
+      "priority": "Low"
+    },
+    {
+      "drawable": "skitto",
+      "label": "skitto",
+      "componentName": "com.skitto/com.skitto.activity.SplashActivity",
+      "requestCount": 1,
+      "firstAppearance": 1798448941.0,
+      "lastRequested": 1798448941.0,
+      "installs": "10,000,000+",
+      "roi_score": 250,
+      "priority": "Low"
+    },
+    {
+      "drawable": "softmax",
+      "label": "Softmax",
+      "componentName": "com.soslearning.softmax/com.soslearning.softmax.MainActivity",
+      "requestCount": 1,
+      "firstAppearance": 1798448941.0,
+      "lastRequested": 1798448941.0,
+      "installs": "100,000+",
+      "roi_score": 46,
+      "priority": "Low"
+    },
+    {
+      "drawable": "soul",
+      "label": "Soul",
+      "componentName": "com.mycompany.app.soulbrowser/com.mycompany.app.web.WebViewActivity",
+      "requestCount": 1,
+      "firstAppearance": 1798448941.0,
+      "lastRequested": 1798448941.0,
+      "installs": "1,000,000+",
+      "roi_score": 95,
+      "priority": "Low"
+    },
+    {
+      "drawable": "telegraph",
+      "label": "Telegraph",
+      "componentName": "ir.ilmili.telegraph/org.telegram.messenger.NoxIcon",
+      "requestCount": 1,
+      "firstAppearance": 1798448941.0,
+      "lastRequested": 1798448941.0,
+      "installs": "10,000,000+",
+      "roi_score": 228,
+      "priority": "Low"
+    },
+    {
+      "drawable": "warevamp",
+      "label": "WaRevamp",
+      "componentName": "app.djzrevamp.wa/app.djzrevamp.wa.app.ui.main.MainActivity",
+      "requestCount": 1,
+      "firstAppearance": 1798448941.0,
+      "lastRequested": 1798448941.0,
+      "roi_score": 23,
+      "priority": "Low"
+    },
+    {
+      "drawable": "webmoney_keeper",
+      "label": "WebMoney Keeper",
+      "componentName": "com.webmoney.my/com.webmoney.my.v3.screen.main.MasterActivity",
+      "requestCount": 1,
+      "firstAppearance": 1798448941.0,
+      "lastRequested": 1798448941.0,
+      "installs": "10,000,000+",
+      "roi_score": 250,
+      "priority": "Low"
+    },
+    {
+      "drawable": "auralis",
+      "label": "Auralis",
+      "componentName": "com.aeri.android/com.aeri.android.MainActivity",
+      "requestCount": 1,
+      "firstAppearance": 1798549840.0,
+      "lastRequested": 1798549840.0,
+      "roi_score": 16,
+      "priority": "Low"
+    },
+    {
+      "drawable": "cpu_x",
+      "label": "CPU X",
+      "componentName": "com.abs.cpu_z_advance/com.abs.cpu_z_advance.MainActivity",
+      "requestCount": 1,
+      "firstAppearance": 1798549840.0,
+      "lastRequested": 1798549840.0,
+      "installs": "10,000,000+",
+      "roi_score": 177,
+      "priority": "Low"
+    },
+    {
+      "drawable": "moon__reader",
+      "label": "Moon+ Reader",
+      "componentName": "com.flyersoft.moonreader/com.flyersoft.moonreader.ActivityMain",
+      "requestCount": 1,
+      "firstAppearance": 1798549840.0,
+      "lastRequested": 1798549840.0,
+      "installs": "10,000,000+",
+      "roi_score": 177,
+      "priority": "Low"
+    },
+    {
+      "drawable": "poco_community",
+      "label": "Poco Community",
+      "componentName": "com.mi.global.pocobbs/com.mi.global.pocobbs.ui.SplashActivity",
+      "requestCount": 1,
+      "firstAppearance": 1798549840.0,
+      "lastRequested": 1798549840.0,
+      "installs": "100,000+",
+      "roi_score": 33,
+      "priority": "Low"
+    },
+    {
+      "drawable": "transfermovil",
+      "label": "Transferm\u00f3vil",
+      "componentName": "cu.etecsa.cubacel.tr.tm/cu.etecsa.cubacel.tr.tm.c8hFBubLGKn",
+      "requestCount": 1,
+      "firstAppearance": 1798549840.0,
+      "lastRequested": 1798549840.0,
+      "roi_score": 70,
+      "priority": "Low"
+    },
+    {
+      "drawable": "altare",
+      "label": "Altare",
+      "componentName": "gg.altare.verify/gg.altare.verify.MainActivity",
+      "requestCount": 1,
+      "firstAppearance": 1798328855.0,
+      "lastRequested": 1798328855.0,
+      "roi_score": 22,
+      "priority": "Low"
+    },
+    {
+      "drawable": "anibiplay",
+      "label": "AnibiPlay",
+      "componentName": "com.hxcorp.anibiplay/com.hxcorp.anibiplay.MainActivity",
+      "requestCount": 1,
+      "firstAppearance": 1798328855.0,
+      "lastRequested": 1798328855.0,
+      "installs": "500,000+",
+      "roi_score": 69,
+      "priority": "Low"
+    },
+    {
+      "drawable": "bima",
+      "label": "bima+",
+      "componentName": "com.linkit.bimatri/com.digitral.modules.splash.SplashActivity",
+      "requestCount": 1,
+      "firstAppearance": 1798328855.0,
+      "lastRequested": 1798328855.0,
+      "installs": "50,000,000+",
+      "roi_score": 494,
+      "priority": "Low"
+    },
+    {
+      "drawable": "gojek",
+      "label": "Gojek",
+      "componentName": "com.gojek.app/com.gojek.app.home.GojekHomeActivityAlias",
+      "requestCount": 1,
+      "firstAppearance": 1798328855.0,
+      "lastRequested": 1798328855.0,
+      "installs": "100,000,000+",
+      "roi_score": 689,
+      "priority": "Medium"
+    },
+    {
+      "drawable": "gopay",
+      "label": "GoPay",
+      "componentName": "com.gojek.gopay/com.gojek.gopay.MainActivity",
+      "requestCount": 1,
+      "firstAppearance": 1798328855.0,
+      "lastRequested": 1798328855.0,
+      "installs": "100,000,000+",
+      "roi_score": 689,
+      "priority": "Medium"
+    },
+    {
+      "drawable": "my_health_1",
+      "label": "My Health",
+      "componentName": "com.transsion.healthlife.lite/com.transsion.healthlife.view.WelcomeActivity",
+      "requestCount": 1,
+      "firstAppearance": 1798328855.0,
+      "lastRequested": 1798328855.0,
+      "roi_score": 22,
+      "priority": "Low"
+    },
+    {
+      "drawable": "mysmartfren",
+      "label": "MySmartfren",
+      "componentName": "com.smartfren/com.smartfren.MainActivity",
+      "requestCount": 1,
+      "firstAppearance": 1798328855.0,
+      "lastRequested": 1798328855.0,
+      "installs": "50,000,000+",
+      "roi_score": 494,
+      "priority": "Low"
+    },
+    {
+      "drawable": "pln_mobile",
+      "label": "PLN Mobile",
+      "componentName": "com.icon.pln123/com.icon.pln123.MainActivity",
+      "requestCount": 1,
+      "firstAppearance": 1798328855.0,
+      "lastRequested": 1798328855.0,
+      "installs": "10,000,000+",
+      "roi_score": 233,
+      "priority": "Low"
+    },
+    {
+      "drawable": "recorderx",
+      "label": "RecorderX",
+      "componentName": "com.zygisk_enc.RecorderX/com.zygisk_enc.RecorderX.MainActivity",
+      "requestCount": 1,
+      "firstAppearance": 1798328855.0,
+      "lastRequested": 1798328855.0,
+      "roi_score": 22,
+      "priority": "Low"
+    },
+    {
+      "drawable": "seabank",
+      "label": "SeaBank",
+      "componentName": "id.co.bankbkemobile.digitalbank/com.shopee.bke.digitalbank.ui.aaahesn1136912392",
+      "requestCount": 1,
+      "firstAppearance": 1798328855.0,
+      "lastRequested": 1798328855.0,
+      "installs": "50,000,000+",
+      "roi_score": 487,
+      "priority": "Low"
+    },
+    {
+      "drawable": "shopee",
+      "label": "Shopee",
+      "componentName": "com.shopee.id/com.shopee.app.biz.home.ui.home.HomeActivity",
+      "requestCount": 1,
+      "firstAppearance": 1798328855.0,
+      "lastRequested": 1798328855.0,
+      "installs": "100,000,000+",
+      "roi_score": 689,
+      "priority": "Medium"
+    },
+    {
+      "drawable": "tokopedia",
+      "label": "Tokopedia",
+      "componentName": "com.tokopedia.tkpd/com.ss.android.ugc.aweme.splash.SplashActivity",
+      "requestCount": 1,
+      "firstAppearance": 1798328855.0,
+      "lastRequested": 1798328855.0,
+      "roi_score": 22,
+      "priority": "Low"
+    },
+    {
+      "drawable": "trebedit",
+      "label": "TrebEdit",
+      "componentName": "com.teejay.trebedit/com.teejay.trebedit.StartingActivity",
+      "requestCount": 1,
+      "firstAppearance": 1798328855.0,
+      "lastRequested": 1798328855.0,
+      "installs": "1,000,000+",
+      "roi_score": 89,
+      "priority": "Low"
+    },
+    {
+      "drawable": "voyager",
+      "label": "Voyager",
+      "componentName": "com.voyagerfiles/com.voyagerfiles.app.MainActivity",
+      "requestCount": 1,
+      "firstAppearance": 1798328855.0,
+      "lastRequested": 1798328855.0,
+      "roi_score": 22,
+      "priority": "Low"
+    },
+    {
+      "drawable": "widgeet",
+      "label": "Widgeet",
+      "componentName": "art.widgeet.android/com.leaves.MainActivity",
+      "requestCount": 1,
+      "firstAppearance": 1798328855.0,
+      "lastRequested": 1798328855.0,
+      "installs": "10,000,000+",
+      "roi_score": 233,
+      "priority": "Low"
+    },
+    {
+      "drawable": "zalith_launcher",
+      "label": "Zalith Launcher",
+      "componentName": "com.movtery.zalithlauncher.v2/com.movtery.zalithlauncher.ui.activities.SplashActivity",
+      "requestCount": 1,
+      "firstAppearance": 1798328855.0,
+      "lastRequested": 1798328855.0,
+      "roi_score": 22,
+      "priority": "Low"
+    },
+    {
+      "drawable": "bible_torch",
+      "label": "Bible Torch",
+      "componentName": "com.soulcloud.torch/com.soulcloud.torch.SplashScreen",
+      "requestCount": 1,
+      "firstAppearance": 1798715580.0,
+      "lastRequested": 1798715580.0,
+      "installs": "100,000+",
+      "roi_score": 41,
+      "priority": "Low"
+    },
+    {
+      "drawable": "calendar",
+      "label": "Calendar",
+      "componentName": "com.bbk.calendar/com.bbk.calendar.MainActivity",
+      "requestCount": 1,
+      "firstAppearance": 1798715580.0,
+      "lastRequested": 1798715580.0,
+      "roi_score": 20,
+      "priority": "Low"
+    },
+    {
+      "drawable": "easyshare",
+      "label": "EasyShare",
+      "componentName": "com.vivo.easyshare/com.vivo.easyshare.activity.SplashScreenActivity",
+      "requestCount": 1,
+      "firstAppearance": 1798715580.0,
+      "lastRequested": 1798715580.0,
+      "installs": "1,000,000,000+",
+      "roi_score": 1995,
+      "priority": "Medium"
+    },
+    {
+      "drawable": "fastrack_smart",
+      "label": "Fastrack Smart",
+      "componentName": "com.titan.fastrack.reflex/fastrack.reflex.DefaultIconAlias",
+      "requestCount": 1,
+      "firstAppearance": 1798715580.0,
+      "lastRequested": 1798715580.0,
+      "installs": "10,000,000+",
+      "roi_score": 218,
+      "priority": "Low"
+    },
+    {
+      "drawable": "forcelte",
+      "label": "ForceLTE",
+      "componentName": "com.xsquarestudio.forcelte/com.xsquarestudio.forcelte.MainActivity",
+      "requestCount": 1,
+      "firstAppearance": 1798715580.0,
+      "lastRequested": 1798715580.0,
+      "installs": "10,000,000+",
+      "roi_score": 218,
+      "priority": "Low"
+    },
+    {
+      "drawable": "gamecenter_1",
+      "label": "GameCenter",
+      "componentName": "com.vivo.game/com.vivo.game.gamecenter.ui.LogoActivity",
+      "requestCount": 1,
+      "firstAppearance": 1798715580.0,
+      "lastRequested": 1798715580.0,
+      "roi_score": 20,
+      "priority": "Low"
+    },
+    {
+      "drawable": "justvend",
+      "label": "Justvend",
+      "componentName": "com.justvend/com.justvend.MainActivity",
+      "requestCount": 1,
+      "firstAppearance": 1798715580.0,
+      "lastRequested": 1798715580.0,
+      "installs": "100,000+",
+      "roi_score": 41,
+      "priority": "Low"
+    },
+    {
+      "drawable": "multi_lingual_songbook",
+      "label": "Multi Lingual Songbook",
+      "componentName": "com.breakforthTechnologies.MultiLingualSongBook/com.breakforthTechnologies.MultiLingualSongBook.MainActivity",
+      "requestCount": 1,
+      "firstAppearance": 1798715580.0,
+      "lastRequested": 1798715580.0,
+      "installs": "1,000+",
+      "roi_score": 23,
+      "priority": "Low"
+    },
+    {
+      "drawable": "muse",
+      "label": "Muse",
+      "componentName": "com.facebook.aura/com.facebook.aura.main.AuraMainActivity",
+      "requestCount": 1,
+      "firstAppearance": 1798715580.0,
+      "lastRequested": 1798715580.0,
+      "installs": "50,000,000+",
+      "roi_score": 462,
+      "priority": "Low"
+    },
+    {
+      "drawable": "music",
+      "label": "Music",
+      "componentName": "com.android.bbkmusic/com.android.bbkmusic.WidgetToTrackActivity",
+      "requestCount": 1,
+      "firstAppearance": 1798715580.0,
+      "lastRequested": 1798715580.0,
+      "roi_score": 20,
+      "priority": "Low"
+    },
+    {
+      "drawable": "namma_bmtc_2_0",
+      "label": "Namma BMTC 2.0",
+      "componentName": "com.bmtc.bmtcavls.two/app.chalo.android.MainActivity",
+      "requestCount": 1,
+      "firstAppearance": 1798715580.0,
+      "lastRequested": 1798715580.0,
+      "installs": "500,000+",
+      "roi_score": 65,
+      "priority": "Low"
+    },
+    {
+      "drawable": "parent_app",
+      "label": "Parent App",
+      "componentName": "com.nskparent/com.nskparent.MainActivity",
+      "requestCount": 1,
+      "firstAppearance": 1798715580.0,
+      "lastRequested": 1798715580.0,
+      "installs": "1,000,000+",
+      "roi_score": 83,
+      "priority": "Low"
+    },
+    {
+      "drawable": "rbl_bank_prepaid_card",
+      "label": "RBL Bank Prepaid Card",
+      "componentName": "in.paycraftsol.metro.rblprepaid/in.paycraftsol.metro.rblprepaid.MainActivity",
+      "requestCount": 1,
+      "firstAppearance": 1798715580.0,
+      "lastRequested": 1798715580.0,
+      "installs": "100,000+",
+      "roi_score": 173,
+      "priority": "Low"
+    },
+    {
+      "drawable": "rajcop_citizen",
+      "label": "RajCop Citizen",
+      "componentName": "com.datainfosys.rajasthanpolice.publicapp/com.datainfosys.rajasthanpolice.publicapp.MainActivity",
+      "requestCount": 1,
+      "firstAppearance": 1798715580.0,
+      "lastRequested": 1798715580.0,
+      "installs": "1,000,000+",
+      "roi_score": 83,
+      "priority": "Low"
+    },
+    {
+      "drawable": "scrl",
+      "label": "SCRL",
+      "componentName": "com.appostrophe.scrl/com.appostrophe.scrl.MainActivity",
+      "requestCount": 1,
+      "firstAppearance": 1798715580.0,
+      "lastRequested": 1798715580.0,
+      "installs": "10,000,000+",
+      "roi_score": 218,
+      "priority": "Low"
+    },
+    {
+      "drawable": "sib_mirror",
+      "label": "SIB Mirror+",
+      "componentName": "com.SIBMobile/com.SIBMobile.SibOnBoarding",
+      "requestCount": 1,
+      "firstAppearance": 1798715580.0,
+      "lastRequested": 1798715580.0,
+      "installs": "5,000,000+",
+      "roi_score": 160,
+      "priority": "Low"
+    },
+    {
+      "drawable": "titan_smart",
+      "label": "Titan Smart",
+      "componentName": "com.titan.smartworld/fastrack.reflex.DefaultIconAlias",
+      "requestCount": 1,
+      "firstAppearance": 1798715580.0,
+      "lastRequested": 1798715580.0,
+      "installs": "1,000,000+",
+      "roi_score": 83,
+      "priority": "Low"
+    },
+    {
+      "drawable": "uber_lite",
+      "label": "Uber Lite",
+      "componentName": "com.ubercab.uberlite/com.ubercab.uberlite.feature.RootActivity",
+      "requestCount": 1,
+      "firstAppearance": 1798715580.0,
+      "lastRequested": 1798715580.0,
+      "installs": "10,000,000+",
+      "roi_score": 218,
+      "priority": "Low"
+    },
+    {
+      "drawable": "wamr",
+      "label": "WAMR",
+      "componentName": "com.drilens.wamr/com.drilens.wamr.MainActivity",
+      "requestCount": 1,
+      "firstAppearance": 1798715580.0,
+      "lastRequested": 1798715580.0,
+      "installs": "100,000,000+",
+      "roi_score": 645,
+      "priority": "Medium"
+    },
+    {
+      "drawable": "zangi",
+      "label": "Zangi",
+      "componentName": "com.beint.zangi/com.beint.project.MainActivity",
+      "requestCount": 1,
+      "firstAppearance": 1798715580.0,
+      "lastRequested": 1798715580.0,
+      "installs": "50,000,000+",
+      "roi_score": 462,
+      "priority": "Low"
+    },
+    {
+      "drawable": "imanager_1",
+      "label": "iManager",
+      "componentName": "com.iqoo.secure/com.iqoo.secure.MainGuideActivity",
+      "requestCount": 1,
+      "firstAppearance": 1798715580.0,
+      "lastRequested": 1798715580.0,
+      "roi_score": 20,
+      "priority": "Low"
+    },
+    {
+      "drawable": "vivocloud",
+      "label": "vivoCloud",
+      "componentName": "com.bbk.cloud/com.bbk.cloud.ui.BBKCloudHomeScreen",
+      "requestCount": 1,
+      "firstAppearance": 1798715580.0,
+      "lastRequested": 1798715580.0,
+      "roi_score": 20,
+      "priority": "Low"
+    },
+    {
+      "drawable": "as_multiverse",
+      "label": "AS MULTIVERSE",
+      "componentName": "com.asmultiverse.ABhi.Dev/com.asmultiverse.ABhi.Dev.MainActivity",
+      "requestCount": 1,
+      "firstAppearance": 1798406587.0,
+      "lastRequested": 1798406587.0,
+      "roi_score": 23,
+      "priority": "Low"
+    },
+    {
+      "drawable": "as_multiverse_1",
+      "label": "AS MULTIVERSE",
+      "componentName": "com.asmultiverse.infinity.ABhi/com.asmultiverse.infinity.ABhi.MainActivity",
+      "requestCount": 1,
+      "firstAppearance": 1798406587.0,
+      "lastRequested": 1798406587.0,
+      "roi_score": 23,
+      "priority": "Low"
+    },
+    {
+      "drawable": "aurex_browser",
+      "label": "Aurex Browser",
+      "componentName": "com.aurex.browser/com.aurex.browser.MainActivity",
+      "requestCount": 1,
+      "firstAppearance": 1798406587.0,
+      "lastRequested": 1798406587.0,
+      "roi_score": 23,
+      "priority": "Low"
+    },
+    {
+      "drawable": "aurex_player",
+      "label": "Aurex Player",
+      "componentName": "com.aurex.browser/com.aurex.browser.MediaPlayerAlias",
+      "requestCount": 1,
+      "firstAppearance": 1798406587.0,
+      "lastRequested": 1798406587.0,
+      "roi_score": 23,
+      "priority": "Low"
+    },
+    {
+      "drawable": "dashhub_companion",
+      "label": "DashHub Companion",
+      "componentName": "com.dashhub.companion/com.dashhub.companion.MainActivity",
+      "requestCount": 1,
+      "firstAppearance": 1798406587.0,
+      "lastRequested": 1798406587.0,
+      "roi_score": 23,
+      "priority": "Low"
+    },
+    {
+      "drawable": "euphony",
+      "label": "Euphony",
+      "componentName": "com.mhdni.euphony/com.mhdni.euphony.MainActivity",
+      "requestCount": 1,
+      "firstAppearance": 1798406587.0,
+      "lastRequested": 1798406587.0,
+      "roi_score": 23,
+      "priority": "Low"
+    },
+    {
+      "drawable": "free_fire_india",
+      "label": "Free Fire India",
+      "componentName": "com.garena.game.ffi/com.dts.freefireth.FFMainActivity",
+      "requestCount": 1,
+      "firstAppearance": 1798406587.0,
+      "lastRequested": 1798406587.0,
+      "installs": "50,000,000+",
+      "roi_score": 529,
+      "priority": "Medium"
+    },
+    {
+      "drawable": "frosted_hd_dark_2_iconpack_from_g1itched",
+      "label": "Frosted HD Dark 2 IconPack from G1itched",
+      "componentName": "com.frostglass.dark108/com.frostglass.dark108.MainActivity",
+      "requestCount": 1,
+      "firstAppearance": 1798406587.0,
+      "lastRequested": 1798406587.0,
+      "roi_score": 23,
+      "priority": "Low"
+    },
+    {
+      "drawable": "him_apps",
+      "label": "HIM APPS",
+      "componentName": "com.mycomapny.mywebaplvv/com.venter.shellapp.SplashActivity",
+      "requestCount": 1,
+      "firstAppearance": 1798406587.0,
+      "lastRequested": 1798406587.0,
+      "roi_score": 23,
+      "priority": "Low"
+    },
+    {
+      "drawable": "khare_classes",
+      "label": "Khare Classes",
+      "componentName": "com.arise.student/com.arise.student.MainActivity",
+      "requestCount": 1,
+      "firstAppearance": 1798406587.0,
+      "lastRequested": 1798406587.0,
+      "installs": "10,000,000+",
+      "roi_score": 250,
+      "priority": "Low"
+    },
+    {
+      "drawable": "kiebord",
+      "label": "Kiebord",
+      "componentName": "com.codepotro.borno.kiebord/com.codepotro.borno.kiebord.MainActivity",
+      "requestCount": 1,
+      "firstAppearance": 1798406587.0,
+      "lastRequested": 1798406587.0,
+      "roi_score": 23,
+      "priority": "Low"
+    },
+    {
+      "drawable": "neonbrowser",
+      "label": "NeonBrowser",
+      "componentName": "com.saeedbz.neonbrowser/com.saeedbz.neonbrowser.MainActivity",
+      "requestCount": 1,
+      "firstAppearance": 1798406587.0,
+      "lastRequested": 1798406587.0,
+      "roi_score": 23,
+      "priority": "Low"
+    },
+    {
+      "drawable": "next_toppers",
+      "label": "Next Toppers",
+      "componentName": "com.nexttoppers.app/com.appsquadz.educrypt.splash.SplashActivity",
+      "requestCount": 1,
+      "firstAppearance": 1798406587.0,
+      "lastRequested": 1798406587.0,
+      "installs": "5,000,000+",
+      "roi_score": 183,
+      "priority": "Low"
+    },
+    {
+      "drawable": "pwconnect",
+      "label": "PWConnect",
+      "componentName": "xyz.penpencil.pwconnect/com.penpencil.pw.connect.MainActivity",
+      "requestCount": 1,
+      "firstAppearance": 1798406587.0,
+      "lastRequested": 1798406587.0,
+      "installs": "100,000+",
+      "roi_score": 46,
+      "priority": "Low"
+    },
+    {
+      "drawable": "prolearn",
+      "label": "ProLearn",
+      "componentName": "app.prolearn/app.prolearn.MainActivity",
+      "requestCount": 1,
+      "firstAppearance": 1798406587.0,
+      "lastRequested": 1798406587.0,
+      "installs": "1,000,000+",
+      "roi_score": 95,
+      "priority": "Low"
+    },
+    {
+      "drawable": "rays_store",
+      "label": "RAYS STORE",
+      "componentName": "com.raysduniya.raysstore/com.raysduniya.raysstore.MainActivity",
+      "requestCount": 1,
+      "firstAppearance": 1798406587.0,
+      "lastRequested": 1798406587.0,
+      "roi_score": 23,
+      "priority": "Low"
+    },
+    {
+      "drawable": "sentinel",
+      "label": "Sentinel",
+      "componentName": "dev.tachyon.sentinel/dev.tachyon.sentinel.MainActivity",
+      "requestCount": 1,
+      "firstAppearance": 1798406587.0,
+      "lastRequested": 1798406587.0,
+      "roi_score": 23,
+      "priority": "Low"
+    },
+    {
+      "drawable": "spectra",
+      "label": "Spectra",
+      "componentName": "com.spectra.tweaker/app.spectra.tweaker.IconPinwheel",
+      "requestCount": 1,
+      "firstAppearance": 1798406587.0,
+      "lastRequested": 1798406587.0,
+      "roi_score": 23,
+      "priority": "Low"
+    },
+    {
+      "drawable": "standbymode",
+      "label": "StandByMode",
+      "componentName": "com.mrbastim.standbymode/com.mrbastim.standbymode.MainActivity",
+      "requestCount": 1,
+      "firstAppearance": 1798406587.0,
+      "lastRequested": 1798406587.0,
+      "roi_score": 23,
+      "priority": "Low"
+    },
+    {
+      "drawable": "study_sagar_pw",
+      "label": "Study Sagar PW",
+      "componentName": "team.studyocean.trmspw/team.studyocean.trmspw.SplashactivityActivity",
+      "requestCount": 1,
+      "firstAppearance": 1798406587.0,
+      "lastRequested": 1798406587.0,
+      "roi_score": 23,
+      "priority": "Low"
+    },
+    {
+      "drawable": "universal_downloader",
+      "label": "Universal Downloader",
+      "componentName": "com.universaldownloader.universal_downloader_mobile/com.universaldownloader.universal_downloader_mobile.MainActivity",
+      "requestCount": 1,
+      "firstAppearance": 1798406587.0,
+      "lastRequested": 1798406587.0,
+      "roi_score": 23,
+      "priority": "Low"
+    },
+    {
+      "drawable": "wallwidgy",
+      "label": "Wallwidgy",
+      "componentName": "com.notayan.wallwidgy/com.notayan.wallwidgy.MainActivity",
+      "requestCount": 1,
+      "firstAppearance": 1798406587.0,
+      "lastRequested": 1798406587.0,
+      "roi_score": 23,
+      "priority": "Low"
+    },
+    {
+      "drawable": "studymods_hrry",
+      "label": "studymods.hrry",
+      "componentName": "com.aistudio.studymodshrry.kxmpzq/com.example.MainActivity",
+      "requestCount": 1,
+      "firstAppearance": 1798406587.0,
+      "lastRequested": 1798406587.0,
+      "roi_score": 23,
       "priority": "Low"
     }
   ]

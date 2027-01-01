@@ -10711,6 +10711,7 @@
   <item component="ComponentInfo{org.xbmc.kodi/org.xbmc.kodi.Main}" drawable="kodi" name="Kodi" />
   <item component="ComponentInfo{ca.koho/ca.koho.MainActivity}" drawable="koho" name="KOHO" />
   <item component="ComponentInfo{ca.koho/ca.koho.LauncherActivity}" drawable="koho" name="KOHO" />
+  <item component="ComponentInfo{pwa.package/kofi.activity}" drawable="ko_fi" name="Ko-fi" />
   <item component="ComponentInfo{pl.koleo/pl.astarium.koleo.ui.startscreen.StartScreenActivity}" drawable="koleo" name="KOLEO" />
   <item component="ComponentInfo{pl.koleo/pl.astarium.koleo.ui.main.MainActivity}" drawable="koleo" name="KOLEO" />
   <item component="ComponentInfo{com.chooloo.www.koler/com.chooloo.www.koler.ui.main.MainActivity}" drawable="generic_dialer" name="Koler" />
@@ -16011,6 +16012,12 @@
   <item component="ComponentInfo{com.imaginstudio.imagetools.pixelkurd/com.imaginstudio.imagetools.pixellab.MainActivity}" drawable="pixellab" name="PixelLab" />
   <item component="ComponentInfo{com.imaginstudio.imagetools.pixellac/com.imaginstudio.imagetools.pixellac.MainActivity}" drawable="pixellab" name="PixelLab" />
   <item component="ComponentInfo{com.theveloper.pixelplay/com.theveloper.pixelplay.MainActivity}" drawable="pixelplay" name="PixelPlay" />
+  <item component="ComponentInfo{com.pixel.player/com.pixel.player.AppIconDefault}" drawable="pixelplay" name="PixelPlayer" />
+  <item component="ComponentInfo{com.pixel.player/com.pixel.player.AppIconMonochrome}" drawable="pixelplay" name="PixelPlayer" />
+  <item component="ComponentInfo{com.pixel.player/com.pixel.player.AppIconMidnight}" drawable="pixelplay" name="PixelPlayer" />
+  <item component="ComponentInfo{com.pixel.player/com.pixel.player.AppIconAmoled}" drawable="pixelplay" name="PixelPlayer" />
+  <item component="ComponentInfo{com.pixel.player/com.pixel.player.AppIconRetro}" drawable="pixelplay" name="PixelPlayer" />
+  <item component="ComponentInfo{com.pixel.player/com.pixel.player.AppIconVinyl}" drawable="pixelplay" name="PixelPlayer" />
   <item component="ComponentInfo{com.lostf1sh.pixelplayeross/com.lostf1sh.pixelplayeross.MainActivity}" drawable="pixelplay" name="PixelPlayerOSS" />
   <item component="ComponentInfo{com.tribalfs.pixels/com.tribalfs.pixels.ui.resoList.ResolutionsListActivity}" drawable="pixels" name="Pixels" />
   <item component="ComponentInfo{com.tribalfs.pixels/com.tribalfs.pixels.ui.main.MainActivity}" drawable="pixels" name="Pixels" />
@@ -25121,4 +25128,12 @@
   <item component="ComponentInfo{kr.co.hkfire.cyber/kr.co.hkfire.cyber.activity.IntroActivity}" drawable="heungkuk_fire" name="흥국화재 ~~ Heungkuk Fire" />
   <item component="ComponentInfo{com.nttdocomo.android.dmenu2/com.nttdocomo.android.docomo_market.ui.StartupActivity}" drawable="d_menu" name="ｄメニュー ~~ d menu" />
   <item component="ComponentInfo{space.takashima.keypo/org.mozc.android.inputmethod.japanese.LauncherActivity}" drawable="generic_keyboard" name="ﾀｸﾄ ｷｰﾎﾞｰﾄﾞ ~~ Takt keyboard" />
+  <item component="ComponentInfo{com.aia.vitality.mypage.th/com.paloit.minerva.MainActivity}" drawable="aia_plus" name="AIA+" />
+  <item component="ComponentInfo{com.doublea.fastprint/com.doublea.fastprint.guest.SplashScreenActivity}" drawable="double_a_fastprint" name="Double A Fastprint" />
+  <item component="ComponentInfo{com.ais.mimo.eservice/com.ais.mimo.eservice.MainActivity}" drawable="myais" name="myAIS" />
+  <item component="ComponentInfo{jp.co.yamaha_motor.yamahamotoron/jp.co.yamaha_motor.sccu.MainActivity}" drawable="yamaha_motor_on" name="Yamaha Motor On" />
+  <item component="ComponentInfo{com.arlec.gridconnect/com.smart.ThingSplashActivity}" drawable="grid_connect" name="Grid Connect" />
+  <item component="ComponentInfo{com.nothing.glyph/com.nothing.glyph.MainActivity}" drawable="glyph" name="Glyph" />
+  <item component="ComponentInfo{com.shihab.diplay/com.shilapi.xcertplay.DiPlayActivity}" drawable="diplay" name="DiPlay" />
+  <item component="com.dbinfrago.dbinfo/com.dbinfrago.dbinfo.MainActivity" drawable="db_info" name="DB Info" />
 </resources>
